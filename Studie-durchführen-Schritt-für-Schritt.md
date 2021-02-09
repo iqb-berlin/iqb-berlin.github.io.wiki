@@ -3,9 +3,7 @@ Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereit
 
 * Soll ein System-Check durchgeführt werden?
 * Wie genau erfolgt die Anmeldung der Testperson (durch die Testaufsicht, oder nur teilweise, oder nur durch Link usw., siehe [hier](https://github.com/iqb-berlin/testcenter-frontend/wiki/Varianten-der-Anmeldung-einer-Testperson))
-
-
-Folgende Dokumente sollten verfasst werden, um diese Festlegungen den Beteiligten 
+* Soll der Testablauf einer Testgruppe beobachtet oder gesteuert werden (Testleitungskonsole)?
 
 # 2. Units gestalten mit IQB-Teststudio
 ## Vorbereitung
@@ -55,7 +53,6 @@ Folgende Dokumente sollten verfasst werden, um diese Festlegungen den Beteiligte
 
 # 4. Studie durchführen
 ## Logins für Durchführung hochladen
-* Diese Logins
 
 
 # 4. Ergebnisse verarbeiten
