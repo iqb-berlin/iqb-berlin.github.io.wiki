@@ -26,14 +26,27 @@
 * (Stand Februar 2021) Xml nachbearbeiten (s. [hier](https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/Workaround-%22Fehlerhafte-Unit-Xml%22))
 
 # 2. Teststudio einrichten
+## Vorbereitung
+* Zugangsdaten erhalten
+* Neuen Arbeitsbereich (Workspace) anlegen lassen
+* *System-Check*: Wenn ein System-Check eingerichtet werden soll, dann muss man frühzeitig die Unit und die Fragen dazu entwickeln sowie den System-Check freischalten, da die Anweisungen und der Link hierzu zu einem frühen Zeitpunkt an die Kontakte in den Schulen zu schicken sind
+
 ## Units hochladen
+* (Stand Februar 2021) Xml nachbearbeiten (s. [hier](https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/Workaround-%22Fehlerhafte-Unit-Xml%22))
+* Erst die voud-Dateien, dann die Xml-Dateien hochladen. Es könnte sonst passieren, dass eine Xml abgewiesen wird, wenn sie auf eine nicht vorhandene Voud-Datei verweist.
 
 ## Testhefte hochladen
+* Eine [xlsx-Datei für die ict-Toolbox](https://github.com/iqb-berlin/itc-toolbox/blob/master/docs/manual-booklet.md) kann helfen, das Testdesign transparent zu planen: Units, Blöcke, Testhefte sind hier einzutragen und dann die daraus erzeugten Xml-Dateien hochzuladen.
+* Sollten Units im Testheft mehrfach auftauchen (z. B. Fragen zur Motivation) bitte darauf achten, dass die Units unterschiedliche Aliase bekommen!
 
-## Logins für Review hochladen
+## Review
+* Allgemein bitte [diese Hinweise](https://github.com/iqb-berlin/itc-toolbox/blob/master/docs/manual-logins.md) zu Logins beachten.
+* Die Xml zu Testteilnehmern (sog. Testtaker) ersteinmal nur für Review-Modus anlegen für alle Verantwortlichen der Studie hochladen.
+* Nach jeder Review-Schleife die Kommentare aus dem testcenter-Admin-Portal herunterladen und auswerten, Änderungen an den Units vornehmen, neu exportieren und NUR DIE neuen VOUD-Dateien ins Testcenter hochladen (sonst überschreibt man die Xml-Änderungen).
+
+# 3. Studie durchführen
 
 ## Logins für Durchführung hochladen
 
-# 3. Studie durchführen
 
 # 4. Ergebnisse verarbeiten
