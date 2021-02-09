@@ -4,6 +4,12 @@ Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereit
 * Soll ein System-Check durchgeführt werden?
 * Wie genau erfolgt die Anmeldung der Testperson (durch die Testaufsicht, oder nur teilweise, oder nur durch Link usw., siehe [hier](https://github.com/iqb-berlin/testcenter-frontend/wiki/Varianten-der-Anmeldung-einer-Testperson))?
 * Soll der Testablauf einer Testgruppe beobachtet oder gesteuert werden (Testleitungskonsole)?
+* Erhalten die Schulen eine Rückmeldung? Wie sieht die aus?
+* Welche Zusatzmaterialien werden vor Ort benötigt: Taschenrechner, Lineal, Notizpapier, Kopfhörer?
+* Stehen für die Durchführung Testleiterinnen oder Testleiter oder zumindest Coaches zur Verfügung?
+* Soll es eine Hotline geben? Für welchen Zeitraum?
+* Wie hoch ist das Risiko für technische Probleme? Soll jemand aus der Systemadministration oder Programmierung ständig greifbar sein?
+* Wie lautet die genaue Internet-Adresse für die Testung bzw. Befragung?
 
 # 2. Units gestalten mit IQB-Teststudio
 ## Vorbereitung
@@ -36,7 +42,7 @@ Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereit
 ## Vorbereitung
 * Zugangsdaten erhalten
 * Neuen Arbeitsbereich (Workspace) anlegen lassen
-* **System-Check**: Wenn ein System-Check eingerichtet werden soll, dann muss man frühzeitig die Unit und die Fragen dazu entwickeln sowie den System-Check freischalten, da die Anweisungen und der Link hierzu normalerweise zu einem frühen Zeitpunkt an die Kontakte in den Schulen zu schicken sind
+* System-Check ggf. einrichten und freigeben
 
 ## Units hochladen
 * (Stand Februar 2021) Xml nachbearbeiten (s. [hier](https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/Workaround-%22Fehlerhafte-Unit-Xml%22))
@@ -46,13 +52,19 @@ Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereit
 * Eine [xlsx-Datei für die ict-Toolbox](https://github.com/iqb-berlin/itc-toolbox/blob/master/docs/manual-booklet.md) kann helfen, das Testdesign transparent zu planen: Units, Blöcke, Testhefte sind hier einzutragen und dann die daraus erzeugten Xml-Dateien hochzuladen.
 * Sollten Units im Testheft mehrfach auftauchen (z. B. Fragen zur Motivation) bitte darauf achten, dass die Units unterschiedliche Aliase bekommen!
 
-## Review-Logins
+# 4. Review und Probelauf
 * Allgemein bitte [diese Hinweise](https://github.com/iqb-berlin/itc-toolbox/blob/master/docs/manual-logins.md) zu Logins beachten.
 * Die Xml zu Testteilnehmern (sog. Testtaker) ersteinmal nur für [Review-Modus](https://github.com/iqb-berlin/testcenter-frontend/wiki/Modi-der-Testdurchf%C3%BChrung) anlegen für alle Verantwortlichen der Studie hochladen.
-* Nach jeder Review-Schleife die Kommentare aus dem testcenter-Admin-Portal herunterladen und auswerten, Änderungen an den Units vornehmen, neu exportieren und NUR DIE neuen VOUD-Dateien ins Testcenter hochladen (sonst überschreibt man die Xml-Änderungen).
+* Nach jeder Review-Schleife die Kommentare aus dem Testcenter-Admin-Portal herunterladen und auswerten, Änderungen an den Units vornehmen, neu exportieren und NUR DIE neuen VOUD-Dateien ins Testcenter hochladen (sonst überschreibt man die Xml-Änderungen).
+* Auch Logins im hot-restart-Modus anlegen, Real-Time-Tests durchführen und sorgfältig auswerten
 
 # 4. Studie durchführen
-## Logins für Durchführung hochladen
-* psojc spodjc psdocj psdocj s **poajc saoj cpaso** aic oaishc osaih caios *poajc apsjcosa*  poj ps spovj spovj spjv
+* Logins für Durchführung hochladen, ggf. Zeitfenster gut dokumentieren
+* täglich Antworten und Logs ziehen und speichern
+* Probeauswertungen vornehmen: Nur so erkennt man früh, wenn bestimmmte Variablen nicht ankommen
+* Hotline auswerten, auch erste Testprotokolle analysieren
 
-# 4. Ergebnisse verarbeiten
+# 5. Auswertung, Evaluation
+* Daten wie vorgesehen auswerten, Berichte schreiben, Rückmeldung an Schulen geben
+* Evaluieren: Dabei hilft die Vorstellung, dass man die gleiche Studie nächste Woche nochmal durchführen soll
+* Feiern...
