@@ -1,4 +1,13 @@
-# 1. Units gestalten mit IQB-Teststudio
+# 1. Planung
+Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereitet, durchgeführt und ausgewertet wird. Hierzu sind zunächst eine Reihe von Fragen zu beantworten und ggf. bestimmte Schritte vorzuziehen. Mitunter müssen die Festlegungen in Dokumenten festgehalten und verschickt werden: allg. Handreichungen, Manual für die Testleitung, Anschreiben für System-Check, Anträge beim Datenschutz, Elternanschreiben, usw.
+
+* Soll ein System-Check durchgeführt werden?
+* Wie genau erfolgt die Anmeldung der Testperson (durch die Testaufsicht, oder nur teilweise, oder nur durch Link usw., siehe [hier](https://github.com/iqb-berlin/testcenter-frontend/wiki/Varianten-der-Anmeldung-einer-Testperson))
+
+
+Folgende Dokumente sollten verfasst werden, um diese Festlegungen den Beteiligten 
+
+# 2. Units gestalten mit IQB-Teststudio
 ## Vorbereitung
 * Zugangsdaten erhalten
 * Neuen Arbeitsbereich (Workspace) anlegen lassen
@@ -25,7 +34,7 @@
 * Units exportieren mit Xml und Voud
 * (Stand Februar 2021) Xml nachbearbeiten (s. [hier](https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/Workaround-%22Fehlerhafte-Unit-Xml%22))
 
-# 2. Teststudio einrichten
+# 3. Teststudio einrichten
 ## Vorbereitung
 * Zugangsdaten erhalten
 * Neuen Arbeitsbereich (Workspace) anlegen lassen
@@ -41,10 +50,10 @@
 
 ## Review-Logins
 * Allgemein bitte [diese Hinweise](https://github.com/iqb-berlin/itc-toolbox/blob/master/docs/manual-logins.md) zu Logins beachten.
-* Die Xml zu Testteilnehmern (sog. Testtaker) ersteinmal nur für Review-Modus anlegen für alle Verantwortlichen der Studie hochladen.
+* Die Xml zu Testteilnehmern (sog. Testtaker) ersteinmal nur für [Review-Modus](https://github.com/iqb-berlin/testcenter-frontend/wiki/Modi-der-Testdurchf%C3%BChrung) anlegen für alle Verantwortlichen der Studie hochladen.
 * Nach jeder Review-Schleife die Kommentare aus dem testcenter-Admin-Portal herunterladen und auswerten, Änderungen an den Units vornehmen, neu exportieren und NUR DIE neuen VOUD-Dateien ins Testcenter hochladen (sonst überschreibt man die Xml-Änderungen).
 
-# 3. Studie durchführen
+# 4. Studie durchführen
 ## Logins für Durchführung hochladen
 * Diese Logins
 
