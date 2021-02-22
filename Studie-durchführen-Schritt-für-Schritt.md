@@ -1,3 +1,9 @@
+[![Back Home](https://img.shields.io/badge/back--EinführungHauptseite-iqb@github-blueviolet)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/CBA-Einf%C3%BChrung-Startseite)
+
+
+*aktuelles Wiki: CBA Einführung*
+
+---
 # 1. Planung
 Die Beteiligten brauchen rechtzeitig klare Anweisungen, wie die Studie vorbereitet, durchgeführt und ausgewertet wird. Hierzu sind zunächst eine Reihe von Fragen zu beantworten und ggf. bestimmte Schritte vorzuziehen. Mitunter müssen die Festlegungen in Dokumenten festgehalten und verschickt werden: allg. Handreichungen, Manual für die Testleitung, Anschreiben für System-Check, Anträge beim Datenschutz, Elternanschreiben, usw.
 
