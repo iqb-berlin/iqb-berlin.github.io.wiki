@@ -1,7 +1,7 @@
 [![Back Home](https://img.shields.io/badge/nav--home-iqb@github-blueviolet)](https://iqb-berlin.github.io/)
 
 ***Computerbasiertes Testen am IQB***
-# Einführung zum technischen Instrumentarium
+# Einführung
 
 Nach zahlreichen Vorarbeiten arbeitet seit 2018 das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) gezielt im Auftrag der Ländern an der Umstellung papierbasierter Kompetenzerhebungen auf technologiebasierte Durchführung. Details zu den Projekten bzw. zu weiteren Planungen entnehmen Sie bitte hier:
 * [TBA-Projekt 2018-2020](https://www.iqb.hu-berlin.de/research/dm/tba/)
