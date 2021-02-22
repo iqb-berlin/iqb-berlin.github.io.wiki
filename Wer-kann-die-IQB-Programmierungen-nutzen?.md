@@ -1,6 +1,6 @@
 [![Back Home](https://img.shields.io/badge/Zurück--CBAEinführungHauptseite-blue)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/CBA-Einf%C3%BChrung-Startseite)
 
-![Back Home](https://img.shields.io/badge/Aktuelles--Wiki-CPAEinführung-brightgreen)
+![Back Home](https://img.shields.io/badge/Aktuelles--Wiki-CBAEinführung-brightgreen)
 
 ---
 # Der Auftrag
