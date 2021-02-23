@@ -1,6 +1,6 @@
 [CBA Einführung Startseie](CBA-Einführung-Startseite)
 * [2.CBA Module Aufbau](2.CBA-Module-Aufbau)
 * [3.Aktueller Entwicklungsstand](3.Aktueller-Entwicklungsstand)
-* [4.Studie durchführen Schritt für Schritt](4.Studie-durchführen-Schritt-für-Schritt)
-* [5.Wer kann die IQB Programmierungen nutzen?](5.Wer-kann-die-IQB-Programmierungen-nutzen%3F)
+* [4.Studiendurchführung](4.Studiendurchführung)
+* [5.Verfügbarkeit IQB Programmierung](5.Verfügbarkeit-IQB-Programmierung)
 * [6.Was macht VERA so speziell?](6.Was-macht-VERA-so-speziell%3F)
