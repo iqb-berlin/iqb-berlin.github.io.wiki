@@ -4,4 +4,4 @@
 * [1.3 Studiendurchführung](1.3-Studiendurchführung)
 * [1.4 Verfügbarkeit IQB Programmierung](1.4-Verfügbarkeit-IQB-Programmierung)
 * [1.5 Was macht VERA so speziell?](1.5-Was-macht-VERA-so-speziell%3F)
-* [1.6 Struktur der Testaufgaben](1.6-Struktur-der-Testaufgaben)
+* [1.6 Datenerzeugung Datenhandshake](1.6-Datenerzeugung-Datenhandshake)
