@@ -6,4 +6,4 @@
   * [Verfügbarkeit IQB Programmierung](1.1.4-Verfügbarkeit-IQB-Programmierung)
   * [Was macht VERA so speziell?](1.1.5-Was-macht-VERA-so-speziell%3F)
   * [Datenerzeugung Datenhandshake](1.1.6-Datenerzeugung-Datenhandshake)
-* [1.2 Testcenter Frontend[(1.2-Testcenter-Frontend)
+* [1.2 Testcenter Frontend](1.2-Testcenter-Frontend)
