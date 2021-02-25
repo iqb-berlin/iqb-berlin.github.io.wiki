@@ -1,4 +1,4 @@
-[1.Computerbasiertes Testen[(1.-Computerbasiertes-Testen)
+[1.Computerbasiertes Testen](1.-Computerbasiertes-Testen)
 * [1.1 CBA Einführung](1.1-CBA-Einführung)
   * [1.1.1 CBA Module Aufbau](1.1.1-CBA-Module-Aufbau)
   * [1.1.2 Aktueller Entwicklungsstand](1.1.2-Aktueller-Entwicklungsstand)
