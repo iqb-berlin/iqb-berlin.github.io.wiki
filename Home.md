@@ -11,6 +11,6 @@ Wiki Benutzung->Bedienung
 
 Verlinkung zu den IQB Repositories
 
-| :----: | :----: | :----: | :----: |
-| [Computerbasiertes Testen](#cba) | [Metadaten-Kataloge](#metadata) | [R-Programmierungen zur Datenanalyse](#rcode) | [Übergreifende Programmierungen/ Spezifikationen](#components) | 
+Eventuell detailiertes Inhaltsverzeichnis???
 
+Weitere Bearbeitung notwendig! 25.02.21 T.Huste
