@@ -5,7 +5,7 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 Dieses Wiki soll einen grundsätzlichen Überblick über unsere Anwendungen verschaffen und eine Hilfestellung bieten. 
 Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und Foren oder zu einer Videopräsentation zum jeweiligen Thema.
 
-Diese Seite befindet sich derzeitig in Bearbeitung.
+**Diese Seite befindet sich derzeitig in Bearbeitung.**
 Bearbeiter: Tobias Huste
 Stand: 01.03.21
 
