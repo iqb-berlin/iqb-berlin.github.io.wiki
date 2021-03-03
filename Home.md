@@ -11,9 +11,11 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 **Diese Seite befindet sich derzeitig in Bearbeitung.**
 
 *Ansprechpartner*
-| *Name* | *Mail* | 
-| ---- | ---- |
-| *Tobias Huste* | *tobias.huste@hu-berlin.de* |
+
+| Wiki Betreuung |
+| ---- |
+*Tobias Huste* 
+*tobias.huste@hu-berlin.de* 
 
 
 Bearbeiter: Tobias Huste
