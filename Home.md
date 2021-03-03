@@ -16,15 +16,7 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 | ---- | ---- |
 | *Tobias Huste* | *Martin Mechtel* |
 
-
-Bearbeiter: Tobias Huste
-
-Stand: 01.03.21
-
-
 Ideen für den weiteren Inhalt:
-
-* Ansprechpartner
 
 * Wiki Benutzung->Bedienung
 
