@@ -7,12 +7,14 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 
 Dieses Wiki soll einen grundsätzlichen Überblick über unsere Anwendungen verschaffen und eine Hilfestellung bieten. 
 Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und Foren oder zu einer Videopräsentation zum jeweiligen Thema.
+---
 
 **Ansprechpartner**
 
 | *Wiki Betreuung* | *Code Betreuung* |
 | ---- | ---- |
 | *Tobias Huste* | *Martin Mechtel* |
+---
 
 * Wiki Benutzung->Bedienung
 
