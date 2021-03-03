@@ -10,6 +10,10 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 
 **Diese Seite befindet sich derzeitig in Bearbeitung.**
 
+| :----: | :----: | :----: | :----: |
+| Tobias Huste | tobias.huste@hu-berlin.de|
+
+
 Bearbeiter: Tobias Huste
 
 Stand: 01.03.21
