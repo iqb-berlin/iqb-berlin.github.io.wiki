@@ -16,7 +16,13 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 | *Tobias Huste* | *Martin Mechtel* |
 ---
 
-* Wiki Benutzung->Bedienung
+**Wiki Benutzung**
+Auf der rechten Seite finden Sie ein grobes Inhaltsverzeichnis, welches die Hauptkapitel auflistet.
+Über dieses Inhaltsverzeichnis können Sie direkt in die Kapitel springen.
+Auf den Seiten der Hauptkapitel (2.Überschriftsebene) ist eine weitere Inhaltsauflistung zum jeweiligen Kapitel zu finden.
+Sie finden auf jeder Kapitelseite im oberen Bereich eine Kennzeichnung in welchem Hauptkapitel Sie sich derzeitig befinden.
+Des Weiteren können Sie mittels Button im oberen Bereich in die nächst höhere Kapitelebene zurückwechseln.
+Natürlich können Sie auch die Zurückfunktion Ihres Browsers nutzen. 
 
 * Verlinkung zu den IQB Repositories
 
