@@ -14,8 +14,8 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 
 | Wiki Betreuung |
 | ---- |
-*Tobias Huste* 
-*tobias.huste@hu-berlin.de* 
+| *Tobias Huste* 
+*tobias.huste@hu-berlin.de* |
 
 
 Bearbeiter: Tobias Huste
