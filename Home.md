@@ -12,7 +12,7 @@ Hier finden Sie Anleitungen und Informationen zu den TBA-Bestandteilen und Ablä
 
 **Wiki Stand**
 
-Diese Wiki befindet sich in der Entstehungsphase und wird Stück für Stück aufgebaut.
+Diese Wiki befindet sich in der Entstehungsphase und wird Stück für Stück aufgebaut.                   
 Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen entsprechenden Vermerk.
 
 ---
