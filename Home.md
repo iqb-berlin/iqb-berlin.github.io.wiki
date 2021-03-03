@@ -5,6 +5,7 @@
 
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
 
+![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Info.png) 
 Dieses Wiki soll einen grundsätzlichen Überblick über das Computerbasierte Testen TBA verschaffen.                                       
 Hier finden Sie Anleitungen und Informationen zu den TBA-Bestandteilen und Abläufen. 
              
