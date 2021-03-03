@@ -1,1 +1,1 @@
-Startseite IQB Wiki
+IQB Wiki
