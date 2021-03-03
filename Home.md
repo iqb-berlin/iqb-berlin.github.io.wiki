@@ -1,6 +1,4 @@
-[iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png)
-
-# **Das IQB auf GitHub: Code, Wissen, Dialog** 
+![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png) # **Das IQB auf GitHub: Code, Wissen, Dialog** 
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
