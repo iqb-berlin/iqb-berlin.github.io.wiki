@@ -12,9 +12,9 @@ Mit einem Klick auf die Links begeben Sie sich in Wikis, Code-Repositorien und F
 
 *Ansprechpartner*
 
-| Wiki Betreuung | Code Betreuung |
+| *Wiki Betreuung* | *Code Betreuung* |
 | ---- | ---- |
-| *Tobias Huste* *tobias.huste@hu-berlin.de* | martin.mechtel
+| *Tobias Huste* | *Martin Mechtel* |
 
 
 Bearbeiter: Tobias Huste
