@@ -1,4 +1,4 @@
-![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png)
+[iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png)
 
 # **Das IQB auf GitHub: Code, Wissen, Dialog** 
 
