@@ -8,11 +8,7 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 Dieses Wiki soll einen grundsätzlichen Überblick über das Computerbasierte Testen TBA verschaffen.                                       
 Hier finden Sie Anleitungen und Informationen zu den TBA-Bestandteilen und Abläufen. 
 
-![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Info.png) 
-             
-Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf das Computerbasierte Testen nur die Abkürzung TBA (Technologie basierte Aufgaben) verwendet! Es sind weitere Abkürzungen im Umlauf z.B.: CBA, CBT.                  
-             
-                      
+![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Info.png) Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf das Computerbasierte Testen nur die Abkürzung TBA (Technologie basierte Aufgaben) verwendet! Es sind weitere Abkürzungen im Umlauf z.B.: CBA, CBT.                  
 
 ---
 
