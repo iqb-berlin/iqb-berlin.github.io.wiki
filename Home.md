@@ -40,3 +40,5 @@ was fehlt noch?
 
 * Eventuell detailiertes Inhaltsverzeichnis???
 
+* wie sollen fehler gemeldet werden, Vorgehensweise etc.
+
