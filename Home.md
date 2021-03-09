@@ -34,11 +34,13 @@ Natürlich können Sie auch die Zurückfunktion Ihres Browsers nutzen.
 ---
 **In Bearbeitung**
 
-was fehlt noch?
+T.Huste
+
+Stand: 09.03.2021
+
+Was fehlt noch?
 
 * Verlinkung zu den IQB Repositories
 
-* Eventuell detailiertes Inhaltsverzeichnis???
-
-* wie sollen fehler gemeldet werden, Vorgehensweise etc.
+* Wie sollen Fehler und Änderungsvorschläge gemeldet werden (Erklärung für die Anwender)? 
 
