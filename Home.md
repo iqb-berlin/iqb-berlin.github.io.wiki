@@ -7,7 +7,7 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 
 Dieses Wiki bietet einen groben Überblick über das IQB Angebot. Hier finden Sie anwendungsabhängig Anleitungen und andere Hilfestellungen.
 
-> Dieses Wiki richtet sich vorwiegend an die Anwender_innen und geht nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) ein.
+Dieses Wiki richtet sich vorwiegend an die **Anwender_innen** und geht nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) ein.
 
 ---
 
