@@ -4,6 +4,6 @@
 [1. Computerbasiertes Testen](1.--Computerbasiertes-Testen)
 * [1.1 TBA Einführung](1.1-TBA-Einführung)
 * [1.2 Testcenter Frontend](1.2-Testcenter-Frontend)
-* [1.3 Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.3-Teststudio)
+* [1.3 Teststudio Lite](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.3-Teststudio-Lite)
 * [1.4 ITC Toolbox](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.4-ITC-Toolbox)
 * [1.5 Verona](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Verona)
