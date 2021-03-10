@@ -1,4 +1,4 @@
 ### List of possible replacements
-| Key      | Bedeutung     | Wert     |
+| Parameter         | Bedeutung     | Wert     |
 | :-----------------| :---------- | :----------- |
 |`loading mode`|Ladeverhalten beim Start| "LAZY" (default): Start sobald wie möglich, Laden im Hintergrund fortsetzen "EAGER": Testheft erst dann starten, wenn alle Inhalte geladen sind
