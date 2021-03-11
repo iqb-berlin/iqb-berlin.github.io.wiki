@@ -5,7 +5,7 @@
 
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
 
-Dieses Wiki soll Anwender&ast*innen bietet einen groben Überblick über das IQB Angebot. Hier finden Sie anwendungsabhängig Anleitungen und andere Hilfestellungen.
+Dieses Wiki soll Anwender*innen bietet einen groben Überblick über das IQB Angebot. Hier finden Sie anwendungsabhängig Anleitungen und andere Hilfestellungen.
 
 Dieses Wiki richtet sich vorwiegend an die **Anwender_innen** und geht nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) ein.
 
