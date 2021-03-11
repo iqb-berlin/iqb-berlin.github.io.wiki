@@ -28,6 +28,10 @@
 
 ### [3. Teststudio Lite](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.-Teststudio-Lite)
 
+---
+
 ### [4. ITC Toolbox](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/4.-ITC-Toolbox)
+
+---
 
 ### [5. Verona Player](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/5.-Verona-Player)
