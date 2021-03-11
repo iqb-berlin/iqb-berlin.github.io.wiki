@@ -9,7 +9,8 @@
 [1.3 Aktueller Entwicklungsstand](1.3-Aktueller-Entwicklungsstand)<br>
 [1.4 Studiendurchführung](1.4-Studiendurchführung)<br>
 [1.5 Verfügbarkeit IQB Programmierung](1.5-Verfügbarkeit-IQB-Programmierung)<br>
-[1.6 Was macht VERA so speziell?](1.6-Was-macht-VERA-so-speziell%3F)<br>
+[1.6 Was macht VERA so speziell?](1.6-Was-macht-VERA-so-speziell%3F)
+
 ---
 
 ### [2. Testcenter](2.-Testcenter)
