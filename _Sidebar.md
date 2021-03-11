@@ -1,7 +1,5 @@
 ## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
----
-
 ### [1. TBA Einführung](1.-TBA-Einführung)
 
 [1.1 TBA Module Aufbau](1.1-TBA-Module-Aufbau)<br>
