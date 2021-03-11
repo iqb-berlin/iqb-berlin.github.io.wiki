@@ -1,6 +1,6 @@
 
 [**Startseite IQB Wiki**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
-
+---
 **[1. TBA Einführung](1.-TBA-Einführung)**
 
 [1.1 TBA Module Aufbau](1.1-TBA-Module-Aufbau)<br>
@@ -9,7 +9,7 @@
 [1.4 Studiendurchführung](1.4-Studiendurchführung)<br>
 [1.5 Verfügbarkeit IQB Programmierung](1.5-Verfügbarkeit-IQB-Programmierung)<br>
 [1.6 Was macht VERA so speziell?](1.6-Was-macht-VERA-so-speziell%3F)
-
+---
 **[2. Testcenter](2.-Testcenter)**
 
 [2.1 Testcenter Einführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Testcenter-Einführung)<br>
