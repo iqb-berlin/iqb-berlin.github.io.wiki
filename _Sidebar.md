@@ -1,4 +1,4 @@
-[![button](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
+## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
 ### [1. TBA Einführung](1.-TBA-Einführung)
 
