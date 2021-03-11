@@ -5,7 +5,7 @@
 
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
 
-Dieses Wiki soll Anwender*innen&ast eine Übersicht und Hilfestellung zum Thema Computerbasiertes Testen bieten.
+Dieses Wiki soll Anwender*innen &ast eine Übersicht und Hilfestellung zum Thema Computerbasiertes Testen bieten.
 Da der Fokus vorwiegend auf die Unterstützung der **Anwender*innen** gerichtet ist, wird nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) eingegangen.
 
 ---
