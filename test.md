@@ -20,7 +20,7 @@
 
 | Parameter_A<br>(Metadaten) |   Beschreibung        |
 | :-----------| :--------- |
-| Id | Frei wählbare ID. Die Booklet.xml wird über die Testtakers.xml aufgerufen.In der Testtakers.xml<br>muss somit zwingend die gewählte Booklet ID unter Beachtung der Groß-/Kleinschreibweise angegeben werden |
+| Id | Frei wählbare ID. Die Booklet.xml wird über die Testtakers.xml aufgerufen. In der Testtakers.xml<br>muss somit zwingend die gewählte Booklet ID unter Beachtung der Groß-/Kleinschreibweise angegeben werden |
 | Label| Frei wählbar |
 | Describtion| Frei wählbar |
 ---
