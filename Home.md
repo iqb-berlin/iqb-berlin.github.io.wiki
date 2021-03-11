@@ -1,12 +1,12 @@
 ![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png) 
-# **Startseite des IQB TBA Anwender*innen Wiki auf GitHub** 
+# **Startseite des IQB TBA Anwender\*innen Wiki auf GitHub** 
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
 
 Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Computerbasiertes Testen (TBA) bieten.<br>
-Da dieses Wiki vorwiegend an die Anwender&ast*&astinnen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) eingegangen.
+Da dieses Wiki vorwiegend an die Anwender\*innen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe (Programmierung und administrative Verwaltung) eingegangen.
 
 Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf das Computerbasierte Testen nur die Abkürzung **TBA** (Technologie basierte Aufgaben) verwendet! Es sind weitere Abkürzungen im Umlauf z.B.: CBA, CBT.**                  
 
