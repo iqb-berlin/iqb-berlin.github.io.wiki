@@ -14,3 +14,14 @@
 |pw| Das Passwort ist frei wählbar und wird zusammen mit dem Namen im Testcenter angegeben |
 |booklet| Hier wird das Booklet gewählt, welches für den entsprechenden Test (angelegter User) verwendet.<br>Dabei ist zu beachten, dass der Name der ID in der Booklet.xml entspricht (Achten Sie auf Groß-Kleinschreibung!!!)|
 
+
+
+
+
+| Parameter_A<br> (Metadaten) |   Beschreibung        |
+| :-----------| :--------- |
+| Id | Frei wählbare ID. Die Booklet.xml wird über die Testtakers.xml aufgerufen.<br>In der Testtakers.xml muss somit zwingend die gewählte Booklet ID unter Beachtung der Groß-/Kleinschreibweise angegeben werden |
+
+
+
+
