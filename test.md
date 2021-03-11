@@ -26,7 +26,7 @@
 ---
 | Parameter_B<br>(BookletConfig) |   Beschreibung        |
 | :-----------| :--------- |
-| Config| Welche Parameter genutzt werden können entnehmen Sie bitte dem Kapitel: *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)* |
+| Config| Welche Parameter genutzt werden können, entnehmen Sie bitte dem nachfolgenden Kapitel: *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)* |
 ---
 | Parameter_C<br>(Units) |   Beschreibung        |
 | :-----------| :--------- |
