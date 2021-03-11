@@ -3,6 +3,16 @@
 | :-----------| :--------- |
 |             |            |
 
-| Parameter_B |   Beschreibung        |         
+| Parameter_B<br>CustomTexts|   Beschreibung        |         
 | :-----------| :--------- |
 | CustomText | Welche Parameter genutzt werden können entnehmen Sie bitte dem Kapitel:<br> *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)*|
+
+| Parameter_C<br> (Group) |   Beschreibung        |
+| :-----------| :--------- |
+|name| Username ist frei wählbar und ist zusammen mit dem Passwort im Testcenter einzugeben |
+|mode| Es dürfen nur vordefinierte Modi verwendet werden.<br>Welche Modi das sind, entnehmen Sie bitte dem Kapitel:<br>
+*[Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.4-Modi-der-Testdurchf%C3%BChrung)*          |
+|pw|            |
+|booklet|            |
+
+
