@@ -1,5 +1,5 @@
 
-| Parameter_A<br> (Metadaten) |   Beschreibung        |
+| Parameter_A<br>(Metadaten) |   Beschreibung        |
 | :-----------| :--------- |
 |             |            |
 ---
@@ -7,7 +7,7 @@
 | :-----------| :--------- |
 | CustomText | Welche Parameter genutzt werden können entnehmen Sie bitte dem Kapitel:<br> *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)*|
 ---
-| Parameter_C<br> (Group) |   Beschreibung        |
+| Parameter_C<br>(Group) |   Beschreibung        |
 | :-----------| :--------- |
 |name| Username ist frei wählbar und ist zusammen mit dem Passwort im Testcenter einzugeben |
 |mode| Es dürfen nur vordefinierte Modi verwendet werden.Welche Modi das sind,<br>entnehmen Sie bitte dem Kapitel: *[Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.4-Modi-der-Testdurchf%C3%BChrung)*|
@@ -18,9 +18,19 @@
 
 
 
-| Parameter_A<br> (Metadaten) |   Beschreibung        |
+| Parameter_A<br>(Metadaten) |   Beschreibung        |
 | :-----------| :--------- |
 | Id | Frei wählbare ID. Die Booklet.xml wird über die Testtakers.xml aufgerufen.In der Testtakers.xml<br>muss somit zwingend die gewählte Booklet ID unter Beachtung der Groß-/Kleinschreibweise angegeben werden |
+| Label| Frei wählbar |
+| Describtion| Frei wählbar |
+---
+| Parameter_B<br>(BookletConfig) |   Beschreibung        |
+| :-----------| :--------- |
+| Config| Welche Parameter genutzt werden können entnehmen Sie bitte dem Kapitel: *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)* |
+---
+| Parameter_C<br>(Units) |   Beschreibung        |
+| :-----------| :--------- |
+| Config| Welche Parameter genutzt werden können entnehmen Sie bitte dem Kapitel: *[Testcenter Frontend -> Konfiguration der Testanwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2.5-Konfiguration-der-Testdurchf%C3%BChrung)* |
 
 
 
