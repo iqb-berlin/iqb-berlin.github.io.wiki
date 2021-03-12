@@ -28,17 +28,19 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 
 **Wiki Benutzung**
 
-Auf der rechten Seite finden Sie ein grobes Inhaltsverzeichnis, welches die Hauptkapitel auflistet. Über dieses Inhaltsverzeichnis können Sie direkt in die Kapitel springen.
-Auf den Seiten der Hauptkapitel (2.Überschriftsebene) ist eine weitere Inhaltsauflistung zum jeweiligen Kapitel zu finden.
-Sie finden auf jeder Kapitelseite im oberen Bereich eine Kennzeichnung in welchem Hauptkapitel Sie sich derzeitig befinden.
-Eine Navigation zu vorherigen oder nachfolgenden Seiten ist sowohl über die bekannten Browserfunktionen, als auch über entsprechende Button in den Kapiteln möglich.
+Auf der rechten Seite finden Sie ein Inhaltsverzeichnis. Die Navigation kann über dieses Verzeichnis erfolgen.<br>
+Am Ende einer jeder Seite ist es möglich auf die Startseite zu wechseln. Des Weiteren ist es möglich auf die nächste oder vorherige Seite zu wechseln. Eine Navigation kann natürlich auch mittels der üblichen Browserfunktionen (vor/ zurück) erfolgen.
 
 ---
-**In Bearbeitung**
 
-T.Huste
+> **In Bearbeitung**
+> 
+> T.Huste
+> 
+> Stand: 09.03.2021
+> 
 
-Stand: 09.03.2021
+---
 
 Was fehlt noch?
 
