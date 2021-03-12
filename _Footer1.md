@@ -2,6 +2,6 @@
 
 
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.1-TBA-Module-Aufbau">
-  <img  align="right"  src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png" alt="">
+  <img  align="midle"  src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png" alt="">
 </a>
 
