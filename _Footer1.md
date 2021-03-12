@@ -5,4 +5,6 @@
   <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png" align="middle">
 </a>
 
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png" alt="" width="100" height="100" align="right">
+<p align="center">
+  <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png" />
+</p>
