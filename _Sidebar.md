@@ -21,7 +21,7 @@
 [2.6 Anmeldeoptionen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.6-Anmeldeoptionen)<br>
 [2.7 ITC-Toolbox]()<br>
 [2.8 Verona IQB Daten-Spezifikationen]()<br>
-[2.9 Verona]()<br>
+[2.9 Verona Player](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Verona-Player)<br>
 [2.10 Versionsstand]()
 
 ---
