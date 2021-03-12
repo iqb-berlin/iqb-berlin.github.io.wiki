@@ -20,7 +20,7 @@
 [2.5 Konfiguration der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Konfiguration-der-Testdurchf%C3%BChrung)<br>
 [2.6 Anmeldeoptionen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.6-Anmeldeoptionen)<br>
 [2.7 ITC-Toolbox](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-ITC-Toolbox)<br>
-[2.8 Verona IQB Daten-Spezifikationen]()<br>
+[2.8 IQB Daten-Spezifikationen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-IQB-Daten-Spezifikationen)<br>
 [2.9 Verona Player](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Verona-Player)<br>
 [2.10 Versionsstand]()
 
