@@ -1,6 +1,6 @@
 
 ---
 
-IQB WIKI TBA auf GitHub
+*IQB WIKI TBA auf GitHub*
 
 ---
