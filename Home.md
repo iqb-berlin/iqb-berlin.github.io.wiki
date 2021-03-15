@@ -8,7 +8,7 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Technologiebasierte Aufgaben (TBA) bieten.<br>
 Da dieses Wiki vorwiegend an die Anwender\*innen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe, wie Programmierung und administrative Verwaltung, eingegangen.
 
-**Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf Technologiebasierte Aufgaben nur die Abkürzung TBA verwendet!<br> 
+**Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf Technologiebasierte Aufgaben nur die Abkürzung TBA verwendet! 
 Es sind weitere Abkürzungen im Umlauf wie z.B.: CBA (Computerbasierte Aufgaben, CBT (Computerbasiertes Testen).**                  
 
 ---
