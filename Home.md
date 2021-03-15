@@ -30,7 +30,7 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 **Wiki Benutzung**
 
 Auf der rechten Seite finden Sie ein Inhaltsverzeichnis. Die Navigation kann über dieses Verzeichnis erfolgen.<br>
-Am Ende einer jeder Seite ist es möglich auf die Startseite, Folgeseite oder die vorherige Seite zu wechseln.
+Am Ende einer jeder Seite ist es möglich auf die Startseite, Folgeseite oder die vorherige Seite zu wechseln.<br>
 Eine Navigation kann natürlich auch mittels der üblichen Browserfunktionen (Vor/Zurück) erfolgen.
 
 ---
