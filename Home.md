@@ -8,7 +8,7 @@ Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-ber
 Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Computerbasiertes Testen (TBA) bieten.<br>
 Da dieses Wiki vorwiegend an die Anwender\*innen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe wie Programmierung und administrative Verwaltung eingegangen.
 
-Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf das Computerbasierte Testen nur die Abkürzung **TBA** (Technologie basierte Aufgaben) verwendet! Es sind weitere Abkürzungen im Umlauf z.B.: CBA, CBT.**                  
+Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf das Computerbasierte Testen nur die Abkürzung **TBA** (**Technologiebasierte Aufgaben**) verwendet! Es sind weitere Abkürzungen im Umlauf z.B.: CBA, CBT.**                  
 
 ---
 
