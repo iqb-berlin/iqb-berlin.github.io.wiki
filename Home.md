@@ -9,7 +9,7 @@ Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Tec
 Da dieses Wiki vorwiegend an die Anwender\*innen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe, wie Programmierung und administrative Verwaltung, eingegangen.
 
 **Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf Technologiebasierte Aufgaben nur die Abkürzung TBA verwendet! 
-Es sind weitere Abkürzungen im Umlauf wie z.B.: CBA (Computerbasierte Aufgaben, CBT (Computerbasiertes Testen).**                  
+Es sind weitere Abkürzungen im Umlauf wie z.B.: CBA (Computerbasierte Aufgaben), CBT (Computerbasiertes Testen).**                  
 
 ---
 
