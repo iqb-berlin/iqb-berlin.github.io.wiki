@@ -6,7 +6,7 @@ Ausgabe: Sprunganker (https://github.com/iqb-berlin/iqb-berlin.github.io/blob/ma
 
 ```bash
 
-roter text
+roter text red
 "123"
 
 ```
