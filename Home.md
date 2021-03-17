@@ -3,6 +3,17 @@
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
+---
+
+```yaml
+Dokumentstatus: Entwurf (Tobias Huste)
+Stand: 17.03.2021
+todo:
+  - setzen: Verlinkung zu den IQB Repos?
+  - setzen: Wie können Änderungsvorschläge und Fehler gemeldet werden?
+```
+---
+
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
 
 Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Technologiebasierte Aufgaben (TBA) bieten.<br>
@@ -32,21 +43,3 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 Auf der rechten Seite finden Sie ein Inhaltsverzeichnis. Die Navigation kann über dieses Verzeichnis erfolgen.<br>
 Am Ende einer jeder Seite ist es möglich auf die Startseite, Folgeseite oder die vorherige Seite zu wechseln.<br>
 Eine Navigation kann natürlich auch mittels der üblichen Browserfunktionen (Vor/Zurück) erfolgen.
-
----
-
-> **In Bearbeitung**
-> 
-> T.Huste
-> 
-> Stand: 09.03.2021
-> 
-
----
-
-Was fehlt noch?
-
-* Verlinkung zu den IQB Repositories
-
-* Wie sollen Fehler und Änderungsvorschläge gemeldet werden (Erklärung für die Anwender)? 
-
