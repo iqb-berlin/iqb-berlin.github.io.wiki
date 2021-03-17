@@ -5,7 +5,8 @@ Ausgabe: Sprunganker (https://github.com/iqb-berlin/iqb-berlin.github.io/blob/ma
 * [{{ repository.name }}]({{ repository.html_url }}) {% endif %}{% endfor %}
 
 ```diff
-- roter text
+
+roter text
 + grüner text
 --- grauer text
 ! grüner text
