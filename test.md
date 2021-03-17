@@ -4,7 +4,7 @@ Ausgabe: Sprunganker (https://github.com/iqb-berlin/iqb-berlin.github.io/blob/ma
 {% for repository in site.github.public_repositories %}{% if repository.archived == false %}
 * [{{ repository.name }}]({{ repository.html_url }}) {% endif %}{% endfor %}
 
-```css
+```bash
 
 roter text
 123
