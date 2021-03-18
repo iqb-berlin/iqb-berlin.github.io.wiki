@@ -32,11 +32,10 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 
 ---
 
+**Ansprechpartner**
+
 <table>
 
-<tr>
-    <td colspan="2"><b>Ansprechpartner</b></td>
-</tr>
 <tr>
     <td>Wiki Betreuung</td>
     <td>Code Betreuung</td>
