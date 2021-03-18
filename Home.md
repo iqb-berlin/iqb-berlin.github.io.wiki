@@ -8,9 +8,10 @@
 ```yaml
 Dokumentstatus: Entwurf (Tobias Huste)
 Stand: 17.03.2021
-todo:
-  - setzen: Verlinkung zu den IQB Repos?
-  - setzen: Wie können Änderungsvorschläge und Fehler gemeldet werden?
+to do:
+  - Verlinkung zu den IQB Repos?
+  - Wie können Änderungsvorschläge und Fehler gemeldet werden?
+  - Ansprechpartner TBA Team benennen?
 ```
 ---
 
