@@ -31,25 +31,22 @@ Diese Wiki befindet sich in der Entstehungsphase und wird Stück für Stück auf
 Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen entsprechenden Bearbeitungsvermerk.
 
 ---
+
 <table>
 
 <tr>
     <td colspan="2"><b>Ansprechpartner</b></td>
 </tr>
 <tr>
-    <td>Wiki Betreuung:</td>
+    <td>Wiki Betreuung</td>
     <td>Code Betreuung</td>
 </tr>
 <tr>
-    <td>Tobias Huste:</td>
-    <td>Martin Mechtel</td>
+    <td><i>Tobias Huste</i></td>
+    <td><i>Martin Mechtel</i></td>
 </tr>
 
 </table>
----
-
-
-
 
 ---
 
