@@ -32,6 +32,17 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 
 ---
 
+<tr>
+    <td>Wiki Betreuung:</td>
+    <td>Code Betreuung</td>
+</tr>
+<tr>
+    <td>Tobias Huste:</td>
+    <td>Martin Mechtel</td>
+</tr>
+
+---
+
 **Ansprechpartner**
 
 | *Wiki Betreuung* | *Code Betreuung* |
