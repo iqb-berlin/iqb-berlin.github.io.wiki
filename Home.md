@@ -31,6 +31,7 @@ Diese Wiki befindet sich in der Entstehungsphase und wird Stück für Stück auf
 Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen entsprechenden Bearbeitungsvermerk.
 
 ---
+<table>
 
 <tr>
     <td>Wiki Betreuung:</td>
@@ -41,6 +42,7 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
     <td>Martin Mechtel</td>
 </tr>
 
+</table>
 ---
 
 **Ansprechpartner**
