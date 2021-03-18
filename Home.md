@@ -34,6 +34,9 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 <table>
 
 <tr>
+    <td colspan="2"><b>Ansprechpartner</b></td>
+</tr>
+<tr>
     <td>Wiki Betreuung:</td>
     <td>Code Betreuung</td>
 </tr>
@@ -45,11 +48,8 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 </table>
 ---
 
-**Ansprechpartner**
 
-| *Wiki Betreuung* | *Code Betreuung* |
-| ---- | ---- |
-| *Tobias Huste* | *Martin Mechtel* |
+
 
 ---
 
