@@ -37,11 +37,11 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 <table>
 
 <tr>
-    <td>Wiki Betreuung</td>
-    <td>Code Betreuung</td>
+    <td>Wiki Betreuung:</td>
+    <td>Tobias Huste</td>
 </tr>
 <tr>
-    <td><i>Tobias Huste</i></td>
+    <td><i>Codebetreuung:</i></td>
     <td><i>Martin Mechtel</i></td>
 </tr>
 
