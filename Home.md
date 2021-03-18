@@ -38,10 +38,10 @@ Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen
 
 <tr>
     <td>Wiki Betreuung:</td>
-    <td>Tobias Huste</td>
+    <td><i>Tobias Huste</i></td>
 </tr>
 <tr>
-    <td><i>Codebetreuung:</i></td>
+    <td>Codebetreuung:</td>
     <td><i>Martin Mechtel</i></td>
 </tr>
 
