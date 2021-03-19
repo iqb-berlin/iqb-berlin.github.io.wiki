@@ -4,11 +4,11 @@
 
 [1.1 TBA Module Aufbau](1.1-TBA-Module-Aufbau)<br>
 [1.2 Bestandteile eines Tests](1.2-Bestandteile-eines-Tests)<br>
-[1.3 Ablauf Entwurf und Durchführung](1.2-Ablauf-Entwurf-und-Durchführung)<br>
-[1.4 Aktueller Entwicklungsstand](1.3-Aktueller-Entwicklungsstand)<br>
-[1.5 Studiendurchführung](1.4-Studiendurchführung)<br>
-[1.6 Verfügbarkeit IQB Programmierung](1.5-Verfügbarkeit-IQB-Programmierung)<br>
-[1.7 Was macht VERA so speziell?](1.6-Was-macht-VERA-so-speziell%3F)
+[1.3 Ablauf Entwurf und Durchführung](1.3-Ablauf-Entwurf-und-Durchführung)<br>
+[1.4 Aktueller Entwicklungsstand](1.4-Aktueller-Entwicklungsstand)<br>
+[1.5 Studiendurchführung](1.5-Studiendurchführung)<br>
+[1.6 Verfügbarkeit IQB Programmierung](1.6-Verfügbarkeit-IQB-Programmierung)<br>
+[1.7 Was macht VERA so speziell?](1.7-Was-macht-VERA-so-speziell%3F)
 
 ---
 
