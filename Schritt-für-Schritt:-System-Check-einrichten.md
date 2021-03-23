@@ -22,6 +22,8 @@ Der genaue Aufbau und die möglichen Parameter der System-Check-XML sind in eine
 		<Description>Version 4.2.2021</Description>
 	</Metadata>
 	<Config unit="SC3" savekey="fichtelgebirge">
+		<UploadSpeed min="1024" good="2048" maxDevianceBytesPerSecond="10000" maxErrorsPerSequence="0" maxSequenceRepetitions="15">100000, 200000, 400000, 800000</UploadSpeed>
+		<DownloadSpeed min="1024" good="2048" maxDevianceBytesPerSecond="200000" maxErrorsPerSequence="0" maxSequenceRepetitions="15">400000, 800000, 1600000, 3200000</DownloadSpeed>		
 		<Q id="1" type="header">Abschnitt I: Computerübergreifende Fragen – diese müssen nur einmal online eingegeben werden.</Q>
 		<Q id="2" type="radio" prompt="1. Wer ist an der Schule die Ansprechperson für technische Fragen?">der Schulkoordinator/die Schulkoordinatorin selbst#eine andere Person (Eingabe nächstes Feld)#es gibt keine Ansprechperson</Q>
 		<Q id="2a" type="text" prompt="Weitere Informationen zur Ansprechperson"/>
