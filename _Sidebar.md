@@ -1,6 +1,6 @@
 ## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
-### [1. TBA Einführung](1.-Einführung)
+### [1. Einführung](1.-Einführung)
 
 [1.1 Überblick](1.1-Überblick)<br>
 [1.2 Stand der Entwicklung](1.2-Stand-der-Entwicklung)<br>
