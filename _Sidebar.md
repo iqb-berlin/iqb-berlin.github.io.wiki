@@ -7,11 +7,7 @@
 [1.3 Glossar](1.3-Glossar)<br>
 [1.4 Studie durchführen Schritt für Schritt](1.4-Studie-durchführen-Schritt-für-Schritt)<br>
 [1.5 Copyright, Lizenz](1.5-Copyright,-Lizenz)<br>
-[1.5 Studiendurchführung](1.5-Studiendurchführung)<br>
-[1.6 Verfügbarkeit IQB Programmierung](1.6-Verfügbarkeit-IQB-Programmierung)<br>
-[1.7 Was macht VERA so speziell?](1.7-Was-macht-VERA-so-speziell%3F)
-
----
+[1.6 Herausforderung VERA](1.6-Herausforderung-VERA)
 
 ### [2. Testcenter](2.-Testcenter)
 
