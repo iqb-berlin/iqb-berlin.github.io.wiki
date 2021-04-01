@@ -1,10 +1,10 @@
 ## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
-### [1. TBA Einführung](1.-TBA-Einführung)
+### [1. TBA Einführung](1.-Einführung)
 
-[1.1 TBA Module Aufbau](1.1-TBA-Module-Aufbau)<br>
-[1.2 Ablauf Entwurf und Durchführung](1.2-Ablauf-Entwurf-und-Durchführung)<br>
-[1.3 Bestandteile eines Tests](1.3-Bestandteile-eines-Tests)<br>
+[1.1 Überblick](1.1-Überblick)<br>
+[1.2 Stand der Entwicklung](1.2-Stand-der-Entwicklung)<br>
+[1.3 Studie durchführen Schritt für Schritt](1.3-Studie-durchführen-Schritt-für-Schritt)<br>
 [1.4 Aktueller Entwicklungsstand](1.4-Aktueller-Entwicklungsstand)<br>
 [1.5 Studiendurchführung](1.5-Studiendurchführung)<br>
 [1.6 Verfügbarkeit IQB Programmierung](1.6-Verfügbarkeit-IQB-Programmierung)<br>
