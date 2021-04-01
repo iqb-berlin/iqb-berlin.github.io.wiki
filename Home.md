@@ -1,56 +1,22 @@
 ![iqb online assessment applications with relations: Startseite Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/IQB-LogoA.png) 
-# **Startseite des IQB TBA Anwender\*innen Wiki auf GitHub** 
+# **Computerbasiertes Testen am IQB - Verstehen und Anwenden** 
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
----
-
 ```yaml
-Dokumentstatus: Entwurf (Tobias Huste)
-Stand: 17.03.2021
-to do:
-  - Verlinkung zu den IQB Repos?
-  - Wie können Änderungsvorschläge und Fehler gemeldet werden?
-  - Ansprechpartner TBA Team benennen?
+Dokumentstatus: Review
+Stand: 1.4.2021
 ```
----
 
-Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) nutzt GitHub für die Veröffentlichung von Programmcode. Zusätzlich pflegen wir hier Dokumentationen zu diesen Programmierungen, die es Interessierten erleichtern, mit diesen Anwendungen zu arbeiten und diese zu installieren und anzupassen. Außerdem geben wir an vielen Stellen die Möglichkeit, mit uns in den Dialog zu treten. 
+Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) veröffentlicht mit diesem Wiki Informationen und Anleitungen zur Nutzung der IQB-Webanwendungen zum computerbasierten Testen. Diese Anwendungen sind im Quellcode veröffentlicht und können über die Lizenz [MIT](https://opensource.org/licenses/MIT) genutzt werden. Die Installation und Nutzung ist also kostenfrei und ohne Zustimmung des IQB möglich. 
 
-Dieses Wiki soll Anwender\*innen eine Übersicht und Hilfestellung zum Thema Technologiebasierte Aufgaben (TBA) bieten.<br>
-Da dieses Wiki vorwiegend an Anwender\*innen gerichtet ist, wird nur wenig auf technische Hintergrundabläufe, wie Programmierung und administrative Verwaltung, eingegangen.
+Die Seiten dieses Wikis sind gegenwärtig im Aufbau. Sollten Seiten noch einen vorläufigen Status haben, wird im Kopfbereich des Dokumentes darauf hingewiesen.
 
-**Um Verwirrungen zu vermeiden, wird in diesem Wiki bezogen auf Technologiebasierte Aufgaben nur die Abkürzung TBA verwendet! 
-Es sind weitere Abkürzungen im Umlauf wie z.B.: CBA (Computerbasierte Aufgaben), CBT (Computerbasiertes Testen).**                  
+Bitte nutzen Sie die Navigationsliste im rechten Seitenbereich, um die gewünschten Themen zu finden. Diese Liste bleibt stets geöffnet, so dass Sie gut zu anderen Seiten zurückfinden. Jeweils im Seitenfuß finden Sie Pfeile, mit denen Sie zu weiteren Themen geleitet werden.
 
----
+Die Installation der IQB-Anwendungen unterstützt das IQB durch die Veröffentichung sog. Docker-Setups. Diese werden nicht in diesem Wiki beschrieben, sondern direkt an den Orten der Veröffentlichung auf GitHub. Auch viele Details der Programmierung und von Programmschnittstellen sind nicht hier dokumentiert. Bitte nutzen Sie die [GitHub-Startseite des IQB](https://iqb-berlin.github.io/), um derartige Informationen zu finden.
 
-**Wiki Stand**
-
-Diese Wiki befindet sich in der Entstehungsphase und wird Stück für Stück aufgebaut.                   
-Auf den Seiten (Kapiteln) die noch nicht final bearbeitet sind, finden Sie einen entsprechenden Bearbeitungsvermerk.
-
----
-
-**Ansprechpartner**
-
-<table>
-
-<tr>
-    <td>Wiki Betreuung:</td>
-    <td><i>Tobias Huste</i></td>
-</tr>
-<tr>
-    <td>Codebetreuung:</td>
-    <td><i>Martin Mechtel</i></td>
-</tr>
-
-</table>
-
----
-
-**Wiki Benutzung**
-
-Auf der rechten Seite finden Sie ein Inhaltsverzeichnis. Die Navigation kann über dieses Verzeichnis erfolgen.<br>
-Am Ende einer jeder Seite ist es möglich auf die Startseite, Folgeseite oder die vorherige Seite zu wechseln.<br>
-Eine Navigation kann natürlich auch mittels der üblichen Browserfunktionen (Vor/Zurück) erfolgen.
+## Kontakt
+* Für Anfragen zur Nutzung der IQB-Web-Anwendungen wenden Sie sich bitte an die Support-Adresse [iqb-tbadev-support@hu-berlin.de](mailto:iqb-tbadev-support@hu-berlin.de). Wir sind auch dankbar für Hinweise zu diesen Dokumentationen und fügen auch gern Erfahrungen Dritter hier ein.
+* Für Probleme, die offensichtlich durch eine fehlerhafte Programmierung verursacht werden, können Sie sich auch direkt an das Entwickler-Team wenden über die Adresse [iqb-tbadev@hu-berlin.de](mailto:iqb-tbadev@hu-berlin.de)
+* Wenn Sie über Neuigkeiten zu den Themen des Wikis informiert werden wollen, können Sie über [eine E-Mail](http://lists.hu-berlin.de/?subject=subscribe%20iqb-tbadev-news) einen Newsletter abonnieren.
