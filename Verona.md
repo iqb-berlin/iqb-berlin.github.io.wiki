@@ -1,9 +1,7 @@
-[![Back Home](https://img.shields.io/badge/Zurück--KapVeronaPlayer-blue)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Verona-Player)
-
-![Aktuelles Kapitel](https://img.shields.io/badge/Haupt--Kapitel-VeronaPlayer-brightgreen)
-
----
-
+```yaml
+Dokumentstatus: Standby
+Stand: 6.4.2021
+```
 In Deutschland gibt es für internationale (z. B. PISA) und einheitliche nationale 
 Erhebungen (z. B. Bildungstrend) jeweils zentrale Einrichtungen oder Firmen zur 
 Durchführung. Da für die Bildungspolitik aber jedes Bundesland einzeln zuständig ist, 
