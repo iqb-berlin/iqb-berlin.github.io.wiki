@@ -17,7 +17,7 @@
 [2.4 Testinhalte hochladen](2.4-Testinhalte-hochladen)<br>
 [2.5 Player (Verona)](2.5-Player-(Verona))<br>
 [2.6 Ergebnisse herunterladen](2.6-Ergebnisse-herunterladen)<br>
-[2.7 System-Check](2.7-System-Check)<br>
+[2.7 System-Check](2.7-System‐Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
 [2.9 System Check](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-System-Check)<br>
 [2.10 Versionsstand](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.10-Versionsstand)
