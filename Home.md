@@ -3,11 +3,6 @@
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-```yaml
-Dokumentstatus: Review
-Stand: 1.4.2021
-```
-
 Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) veröffentlicht mit diesem Wiki Informationen und Anleitungen zur Nutzung der IQB-Webanwendungen zum computerbasierten Testen. Diese Anwendungen sind im Quellcode veröffentlicht und können über die Lizenz [MIT](https://opensource.org/licenses/MIT) genutzt werden. Die Installation und Nutzung ist also kostenfrei und ohne Zustimmung des IQB möglich. 
 
 Die Seiten dieses Wikis sind gegenwärtig im Aufbau. Sollten Seiten noch einen vorläufigen Status haben, wird im Kopfbereich des Dokumentes darauf hingewiesen.
