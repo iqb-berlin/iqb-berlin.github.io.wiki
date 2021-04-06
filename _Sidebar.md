@@ -23,7 +23,7 @@
 [2.10 Versionsstand](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.10-Versionsstand)
 
 ### [3 Teststudio](3-Teststudio)
-[3.1 Stand der Entwicklung: Teststudio-Lite](3.1-Stand-der-Entwicklung:-Teststudio-Lite)<br>
+[3.1 Stand der Entwicklung: Teststudio-Lite](3.1-Stand-der-Entwicklung\:-Teststudio-Lite)<br>
 [3.2 Portal zur Verwaltung](3.2-Portal-zur-Verwaltung)<br>
 [3.3 Allgemeine Arbeitsweise](3.3-Allgemeine-Arbeitsweise)<br>
 [3.4 Wahl des Editors (Verona)](3.4-Wahl-des-Editors-(Verona))<br>
