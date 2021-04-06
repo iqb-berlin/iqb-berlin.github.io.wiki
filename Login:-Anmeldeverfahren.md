@@ -1,11 +1,7 @@
 ```yaml
-Dokumentstatus: Entwurf (T.Huste)
-Stand: 21.03.2021
-Prio: low
-todo: - Was gehört hier noch her?
+Dokumentstatus: Standby
+Stand: 6.4.2021
 ```
----
-
 Für eine Testdurchführung erlaubt das IQB-Testcenter verschiedene Arten der Anmeldung der Testperson:
 
 ### Klassisch: Anmeldename, Kennwort
@@ -39,24 +35,3 @@ wenn auf jedem Computer schon Anmeldename und Kennwort eingegeben werden kann un
 Anmeldename und Kennwort sind dann für die Gruppe gleich. Es reicht dann anschließend die Eingabe eines kurzen Personencodes durch die Testperson, 
 um eine eindeutige Identifizierung sicherzustellen. Man spart so Testzeit und vermeidet Fehleingaben. Dieses Szenario bietet sich z. B. an, 
 wenn man den Test nicht in der Schule, sondern in dem eigenen oder einem angemieteten Computer-Lab durchführt.
-
----
-
-<!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-IQB-Daten-Spezifikationen">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
-</a>
-</div>
-<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Konfiguration-der-Testdurchführung">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bw_Button_final.png" align="left">
-</a>
-</div>
-<!--+++++++++++++++++++++++++++++++++++++++++++++++++home+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<div align='center'>
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
-</a>
-</div>
-
----
