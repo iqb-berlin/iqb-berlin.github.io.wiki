@@ -19,7 +19,6 @@
 [2.6 Ergebnisse herunterladen](2.6-Ergebnisse-herunterladen)<br>
 [2.7 System-Check](2.7-System‐Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
-[2.9 System Check](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-System-Check)<br>
 
 ### [3 Teststudio](3-Teststudio)
 [3.1 Stand der Entwicklung: Teststudio-Lite](3.1-Stand-der-Entwicklung%3A-Teststudio‐Lite)<br>
