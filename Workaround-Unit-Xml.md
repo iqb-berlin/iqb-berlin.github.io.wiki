@@ -1,3 +1,7 @@
+```yaml
+Dokumentstatus: Interim, noch einzubinden
+Stand: 6.4.2021
+```
 [![Back Home](https://img.shields.io/badge/Zurück--KapTestStudioLite-blue)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.3-Teststudio-Lite-Frontend)
 
 ![Back Home](https://img.shields.io/badge/Haupt--Kapitel-TeststudioLite-brightgreen)
