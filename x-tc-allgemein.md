@@ -1,5 +1,5 @@
 ```yaml
-Dokumentstatus: Review
+Dokumentstatus: Löschkandidat
 Stand: 6.4.2021
 ```
 ### Anmeldung am Testcenter
