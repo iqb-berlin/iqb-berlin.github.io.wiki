@@ -1,9 +1,7 @@
-[![Back Home](https://img.shields.io/badge/Zurück--KapVeronaPlayer-blue)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Verona-Player)
-
-![Aktuelles Kapitel](https://img.shields.io/badge/Haupt--Kapitel-VeronaPlayer-brightgreen)
-
-
----
+```yaml
+Dokumentstatus: Standby
+Stand: 6.4.2021
+```
 
 Die folgenden Grundsätze bestimmen aktuell die Entwicklung von Verona-Playern am IQB. Sie sind nicht mit anderen Partnern bzw. Institutionen abgestimmt. Die Grundsätze sind teilweise noch nicht umgesetzt, sondern werden bei künftigen Änderungen implementiert.
 
