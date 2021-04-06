@@ -12,7 +12,7 @@
 ### [2 Testcenter](2-Testcenter)
 
 [2.1 Daten und Prozesse](2.1-Daten-und-Prozesse)<br>
-[2.2 Durchführung aus der Sicht der Testperson](2.2-Durchführung-aus-der-Sicht-der-Testperson)<br>
+[2.2 Die Sicht der Testperson](2.2-Die-Sicht-der-Testperson)<br>
 [2.3 Portal zur Verwaltung](2.3-Portal-zur-Verwaltung)<br>
 [2.4 Testinhalte hochladen](2.4-Testinhalte-hochladen)<br>
 [2.5 Player (Verona)](2.5-Player-(Verona))<br>
