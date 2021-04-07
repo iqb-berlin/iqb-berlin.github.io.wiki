@@ -1,8 +1,4 @@
-Die Windows-Software **itc-Toolbox** konvertiert Antwortdaten. 
-Das Tool steht zur freien Verfügung und kann über folgenden Link heruntergeladen werden:
-https://www.iqb.hu-berlin.de/institut/ab/it/itc-ToolBox
-
-In Csv-Dateien werden Werte in einer bestimmten Art und Weise aufgelistet und voneinander abgegrenzt. Die Abgrenzung erfolgt mittels
+In Csv-Dateien, die aus dem IQB-Testcenter heruntergeladen werden, sind Werte in einer bestimmten Art und Weise aufgelistet und voneinander abgegrenzt. Die Abgrenzung erfolgt mittels
 Semikolon, Hochkommata und Komma. Tabellenkalkulationsprogramme, wie bspw. Excel, können dieses Format lesen und erkennen über die 
 entsprechende Zeichensetzung, welche Werte bspw. in den Tabellenkopf, in eine bestimmte Zeile oder Spalte gehören. 
 Eine Csv-Datei ist vorwiegend als Werteransportmittel gedacht und ist daher nur schlecht für den Menschen lesbar. 
