@@ -1,5 +1,5 @@
 ```yaml
-Dokumentstatus: Standby
+Dokumentstatus: Löschkandidat
 Stand: 6.4.2021
 ```
 
