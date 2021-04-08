@@ -14,8 +14,8 @@ Nachfolgend sehen Sie die entsprechend benötigte Struktur in der Booklet.xml:
   </Metadata>
 
   `<BookletConfig>`
-      <Config key="force_responses_complete">OFF</CustomText>
-      <Config key="unit_navibuttons">ARROWS_ONLY</CustomText>
+      <Config key="force_responses_complete">OFF</Config>
+      <Config key="unit_navibuttons">ARROWS_ONLY</Config>
       ...
   </BookletConfig>
 
@@ -27,7 +27,7 @@ Nachfolgend sehen Sie die entsprechend benötigte Struktur in der Booklet.xml:
 ```
 ---
 
-### Booklet Konfiguration
+### Booklet Config
 
 Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und deren Bedeutung. 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
