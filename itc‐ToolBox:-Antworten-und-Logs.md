@@ -28,7 +28,7 @@ die Sie frei bezeichnen können.
 
 Wie sind die Inhalte in diesen 3 Tabellen zu deuten?
 
-**Tabelle Anworten:**
+### Tabelle Anworten
 
 ```yaml
 Dokumentstatus: Entwurf (Tobias Huste)
@@ -51,7 +51,7 @@ todo:
 Die Zeilen dieser Tabelle sind nach ID sortiert. Sollte eine Testperson den Test nur gestartet, aber keine Antwortdaten abgeschickt haben, erscheint sie nicht in der Liste.
 
 
-**Tabelle Logs:**
+### Tabelle Logs
 
 ```yaml
 Dokumentstatus: Entwurf (Tobias Huste)
@@ -89,7 +89,7 @@ Unitdaten bis der Player "Responses Progress: Some" meldet
 * `Responses Complete Time`: Zeit in Millisekunden nach Laden des Players und der 
 Unitdaten bis der Player "Responses Progress: Complete" meldet
 
-**Tabelle Syscheck:**
+### Tabelle Syscheck
 
 ```yaml
 Dokumentstatus: Entwurf (Tobias Huste)
@@ -115,15 +115,82 @@ aufgelistet:
 
 ---
 
-```yaml
-Dokumentstatus: Entwurf (Tobias Huste)
-Stand: 21.03.2021
-Prio: high
-todo:
-  - Im alten Text würde jetzt hier noch etwas über die Konfiguration mittel Yaml-Datei stehen. 
-  Muss hier noch folgen!
-    
+### Konfiguration über YAML-Datei
+
+Eine YAML-Datei ist eine einfache Textdatei, in der über eine spezielle Syntax Informationen 
+hinterlegt sind. Es können drei Konfigurationseinträge `bookletSizes`, `omitUnits`und `variables` definiert werden. 
+Hier ein Beispiel:
+
 ```
+bookletSizes:
+  THETLK: 19138814
+omitUnits:
+- Ex_MC
+- Ex_SA
+- Ex_MM
+- Ex_Audio
+variables:
+  EL639v2:
+    EL639v201:
+    - canvasElement10
+    - canvasElement11
+    - canvasElement12
+    - canvasElement13
+    EL639v202:
+    - canvasElement14
+    - canvasElement15
+    - canvasElement16
+    - canvasElement17
+    __omit__:
+    - canvasElement3
+    - canvasElement4
+    - pagesViewed
+    - responsesGiven
+  EL666:
+    EL66601:
+    - canvasElement18
+    EL66602:
+    - canvasElement19
+    EL66604:
+    - canvasElement20
+    EL66605:
+    - canvasElement21
+    EL66606:
+    - canvasElement22
+    __omit__:
+    - canvasElement17
+    - canvasElement34
+    - canvasElement51
+    - canvasElement37
+    - pagesViewed
+    - responsesGiven
+```
+
+#### bookletSizes
+
+Hier wird eine ID eines Testheftes erwartet, Doppelpunkt, und dahinter die Größe des Testheftes in Bytes.
+Die Größe der Testhefte erhält man im IQB-Testcenter über die Admin-Funktion `Arbeitsbereich prüfen`. Bitte 
+vor dem Übertragen jeweils die Punkte aus der Zahl entfernen. Mit Hilfe der Testheftgröße kann die 
+Download-Geschwindigkeit berechnet werden (s. oben).
+
+#### omitUnits
+
+Die hier aufgeführten Units werden bei der Berichtstransformation ignoriert. Normalerweise sind den eigentlichen 
+Testaufgaben Probe- bzw. Trainingsaufgaben vorgeschaltet, die der Einstellung der Lautstärke usw. dienen. Deren 
+Ergebnisse interessieren üblicherweise nicht.
+
+#### variables
+
+Für jede Unit (Angabe der ID) werden neue Variablen definiert. Die darunter jeweils aufgeführten Bezeichner 
+entsprechen IDs von Daten, die in den Csv zu finden sind. Hier gibt es die Fälle
+* Umbenennen: Wenn nur eine einzige Csv-ID genannt ist, erhält die neue Variable deren Wert
+* Transformation von Radiobutton-Gruppen: Wenn mehrere Csv-IDs aufgeführt sind geht der Transformator davon aus, dass 
+es sich um Radiobuttons handelt, bei denen nur ein Wert true (also ausgewählt) ist. Dann wird der neuen Variable 
+eine Zahl zugewiesen, die der Position der Csv-ID in der Liste entspricht. Eine 0 oder leer zeigt an, dass 
+keine Option ausgewählt wurde.
+* Ignorieren: Wenn das Schlüsselwort `__omit__` verwendet wird, dann ignoriert der Transformator die hier gelisteten 
+IDs. Damit kann man z. B. Audioelemente oder Beispielitems entfernen, deren Wert nicht interessiert.
+
 ---
 
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
