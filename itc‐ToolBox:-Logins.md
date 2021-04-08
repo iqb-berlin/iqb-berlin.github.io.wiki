@@ -2,7 +2,17 @@ Die Windows-Software **itc-Toolbox** erzeugt Zufallsworte, die für Logins verwe
 Das Tool steht zur freien Verfügung und kann über folgenden Link heruntergeladen werden:
 https://www.iqb.hu-berlin.de/institut/ab/it/itc-ToolBox
 
-# Anforderungen an Login-Daten
+Nach der Installation und dem Start der **itc-Toolbox** können Sie zwischen verschiedenen Optionen wählen:
+
+* Booklet-Xlsx
+* Login-Xlsx
+* SysCheck csv- > xlsx
+* Antworten und Logs csv -> xlsx
+
+Hier interessiert uns vor allenm der Punkt: *Login-Xlsx*.
+
+### Anforderungen an Login-Daten
+
 Über den Admin-Bereich des Testcenters sind die Zugangsdaten für 
 Testpersonen, aber auch für Reviewer und die Testleitung zu hinterlegen. Strukturiert 
 in Gruppen, bestehen diese meist aus Benutzername und Kennwort, ggf. auch ergänzt 
@@ -29,7 +39,8 @@ sind eine Reihe von Kriterien zu beachten:
   darf es keine Fehler geben.
 * Es sollte keine Gefahr stehen, dass durch nicht erkannte Zeichenkodierung von Dateien Probleme mit Sonderzeichen (Umlaute!) auftreten.
 
-# Nutzung der itc-ToolBox
+### Nutzung der itc-ToolBox
+
 Über die Funktion "Logins-Xlsx" erzeugt die itc-ToolBox eine Excel-Tabelle mit vier 
 Spalten: Zweistellige, dreistellige, vierstellige und fünfstellige Codes. Das IQB 
 verwendet eine Auswahl aus Kleinbuchstaben und Ziffern - keine Sonderzeichen und Umlaute. 
