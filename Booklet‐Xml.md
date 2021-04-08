@@ -27,6 +27,7 @@ Nachfolgend sehen Sie die entsprechend benötigte Struktur in der Booklet.xml:
 ```
 ---
 
+### Booklet Konfiguration
 
 Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und deren Bedeutung. 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
