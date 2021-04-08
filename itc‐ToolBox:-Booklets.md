@@ -16,9 +16,7 @@ Nach der Installation und dem Start der **ITC-Toolbox** können Sie zwischen ver
 * SysCheck csv- > xlsx
 * Antworten und Logs csv -> xlsx
 
-In diesem Kapitel interessieren uns vor allem die beiden Punkte *Booklet-Xlsx* (erzeugt eine Booklet.xml) 
-und *Login-Xlsx* (unterstützt bei der Login-Datenverwaltung). Die letzten beiden Punkte sind für die Nachbearbeitung, 
-sprich die Bearbeitung nach Abschluss eines Tests, bestimmt und werden daher im nachfolgenden Kapitel behandelt: [Testcenter / Nachbearbeitung der Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Nachbearbeitung-der-Testdateien)
+In diesem Kapitel interessiert uns vor allem der erste Punkt *Booklet-Xlsx* (erzeugt eine Booklet.xml).
 
 **Erzeugen / Bearbeiten der Booklet.xml**
 
