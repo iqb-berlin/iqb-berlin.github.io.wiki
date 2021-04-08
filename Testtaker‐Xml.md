@@ -1,6 +1,6 @@
 ```yaml
-Dokumentstatus: Überarbeitung MM
-Stand: 7.4.2021
+Dokumentstatus: Überarbeitung THuste
+Stand: 8.4.2021
 ```
 Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
@@ -82,7 +82,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
     <td>mode</td>
     <td>Attribut</td>
     <td>Vordefinierter Wert. Bestimmt wie ein Test ablaufen soll (finaler Test oder Probetest etc.).
-	Siehe: <a href="Login:-Modi-der-Testdurchführung">Modi der Testdurchführung</a></td>
+	Siehe: <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung">Modi der Testdurchführung</a></td>
 </tr>
 <tr>
     <td>Login:</td>
