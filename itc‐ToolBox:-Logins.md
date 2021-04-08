@@ -9,7 +9,7 @@ Nach der Installation und dem Start der **itc-Toolbox** können Sie zwischen ver
 * SysCheck csv- > xlsx
 * Antworten und Logs csv -> xlsx
 
-Hier interessiert uns vor allenm der Punkt: *Login-Xlsx*.
+Hier interessiert uns vor allem der Punkt: *Login-Xlsx*.
 
 ### Anforderungen an Login-Daten
 
