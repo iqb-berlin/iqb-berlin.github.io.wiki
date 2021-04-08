@@ -15,18 +15,12 @@ Nach dem Öffnen des Programms stehen folgende Optionen zur Auswahl:
 * SysCheck csv- > xlsx
 * Antworten und Logs csv -> xlsx
 
-Mittels der ersten beiden Punkte ist es zum einen möglich aus einer Excel-Tabelle eine *Booklet.xml* zu erzeugen und zum 
-anderen die Logindaten übersichtlicher zu organisieren. Näheres dazu entnehmen Sie bitte dem Kapitel:<br>
-[Testcenter / Vorbearbeitung Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.3-Vorbearbeitung-der-Testdateien)
-
-Mittels der letzten beiden Punkte können Csv-Dateien in Exceldateien (xlsx-Dateien) konvertiert werden. 
+Mittels des letzten Punktes können Csv-Dateien in Exceldateien (xlsx-Dateien) konvertiert werden. 
 Wenn Sie zuvor heruntergeladenen Antworten und Logs eines Probanden in ein Xlsx-Format konvertieren möchten, 
 betätigen Sie einfach den Button: *Antworten und Logs csv -> xlsx*. Anschließend wählen Sie den Ort aus an welchem sich die 
 Dateien befinden und wählen einen Namen und einen Speicherort für die zu generierende Excel-Tabelle aus. 
-Selbiges können Sie auch für zuvor heruntergeladene SysCheck-Dateien tun. Am Ende werden somit 3 Excel-Tabellen erzeugt, 
-die Sie frei bezeichnen können.
 
-Wie sind die Inhalte in diesen 3 Tabellen zu deuten?
+Wie sind die Inhalte in diesen 2 Tabellen zu deuten?
 
 ### Tabelle Anworten
 
@@ -88,32 +82,6 @@ die Testperson hat im Browser das Test-Tab verlassen oder den Browser
 Unitdaten bis der Player "Responses Progress: Some" meldet
 * `Responses Complete Time`: Zeit in Millisekunden nach Laden des Players und der 
 Unitdaten bis der Player "Responses Progress: Complete" meldet
-
-### Tabelle Syscheck
-
-```yaml
-Dokumentstatus: Entwurf (Tobias Huste)
-Stand: 27.03.2021
-Prio: high
-todo:
-  - Von Martin prüfen lassen ob Tbl+Werte noch gültig sind.
-```
-
-In dieser Tabelle sind weitere eventuell interessante Daten einer Testsitzung 
-aufgelistet:
-
-| Spaltenbezeichnung | Bedeutung |
-| :------------- | :---------- |
-|ID|ID der Testsitzung wie in den anderen Tabellen|
-|Start at|Beginn des ersten Ladens der Testinhalte nach Auswahl des Booklets durch die Testperson (Zeitstempel).|
-|loadcomplete after|Dauer des Ladevorganges in Millisekunden|
-|loadspeed|Ladegeschwindigkeit als Quotient aus Bookletgröße (aus der zusätzlich zugewiesenen txt-Datei) und Ladedauer. Wenn die Bookletgröße in Bytes und die Dauer in Millisekunden angegeben werden (wie hier aktuell im Testcenter), dann ist die Einheit des Wertes kBytes/sec|
-|firstUnitRunning after|Zeit zwischen Start des Ladens der Testinhalte und Eintritt in die erste Unit. Achtung: In Abhängigkeit von Testhefteinstellungen kann die erste Unit angezeigt werden, bevor alle Testinhalte geladen wurden.|
-|os|Betriebssystem (operating system)|
-|browser|Name und Version|
-|screen|Breite x Höhe in Pixels|
-
----
 
 ### Konfiguration über YAML-Datei
 
