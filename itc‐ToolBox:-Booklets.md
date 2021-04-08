@@ -16,7 +16,7 @@ Nach der Installation und dem Start der **ITC-Toolbox** können Sie zwischen ver
 * SysCheck csv- > xlsx
 * Antworten und Logs csv -> xlsx
 
-In diesem Kapitel interessiert uns vor allem der erste Punkt: *Booklet-Xlsx*.
+Hier interessiert uns vor allem der Punkt: *Booklet-Xlsx*.
 
 **Erzeugen / Bearbeiten der Booklet.xml**
 
