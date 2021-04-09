@@ -23,7 +23,7 @@ Nachfolgend sehen Sie die entsprechend benötigte Struktur in der Booklet.xml:
   
 	<Unit id="Startunit" label="Startunit" />
 	
-    <Testlet id="Examples" label="Beispiele">
+        <Testlet id="Examples" label="Beispiele">
 		<Restrictions>
 			<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
 		</Restrictions>
