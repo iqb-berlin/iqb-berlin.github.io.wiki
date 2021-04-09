@@ -1,4 +1,4 @@
-Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml%E2%80%90Dateien).
+Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
 Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Attribute zur Verfügung, die in der Booklet.xml 
 (wenn gewünscht) anzugeben sind. Alle verwendbaren Attribute befinden sich in einer separaten Konfiguraionsdatei 
@@ -20,14 +20,30 @@ Nachfolgend sehen Sie die entsprechend benötigte Struktur in der Booklet.xml:
   </BookletConfig>
 
   <Units>
-      ...
+  
+	<Unit id="Startunit" label="Startunit" />
+	
+    <Testlet id="Examples" label="Beispiele">
+		<Restrictions>
+			<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
+		</Restrictions>
+		<Unit id="Unit_Allg_Anweisung" label="Platzhalter Allgemeine Anweisungen" />
+	</Testlet>
+	
+	<Testlet id="Deutsch" label="Deutsch lesen">
+		<Restrictions>
+			<CodeToEnter code="Deutschland">Bitte 1. Freigabewort eingeben!</CodeToEnter>
+		</Restrictions>
+		<Unit id="Deutsch Teil 1" label="Platzhalter Allgemeine Anweisungen" />
+	</Testlet>
+	
   </Units>
 
 </Booklet>
 ```
 ---
 
-### Booklet Config
+### Booklet Konfiguration
 
 Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und deren Bedeutung. 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
