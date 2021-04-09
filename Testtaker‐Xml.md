@@ -29,32 +29,6 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 ```
 ---
 
-`CUSTOMTEXTS`
-
-<table>
-	
-<tr>
-    <td>CustomText:</td>
-    <td>key</td>
-    <td>Attribut</td>
-    <td>Vordefinierter Wert. Erzeugt einen Custom Text. Siehe <b>Custom Text Configuration.</a></td   
-</tr>
-<tr>
-    <td>CustomText:</td>
-    <td>>xxx<</td>
-    <td>Datum</td>
-    <td>frei wählbar Text zur Anzeige eines Custom Text</td>
-</tr>
-
-</table> 
-
-```xml
-<CustomTexts>
-  <CustomText key="app_title">Hier steht ein Custom Text</CustomText>
-</CustomTexts>
-```
----
-
 `GROUP`
 
 <table>
@@ -106,6 +80,32 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
   </Login>
 </Group>
 
+```
+---
+
+`CUSTOMTEXTS`
+
+<table>
+	
+<tr>
+    <td>CustomText:</td>
+    <td>key</td>
+    <td>Attribut</td>
+    <td>Vordefinierter Wert. Erzeugt einen Custom Text. Siehe <b>Custom Text Configuration.</a></td   
+</tr>
+<tr>
+    <td>CustomText:</td>
+    <td>>xxx<</td>
+    <td>Datum</td>
+    <td>frei wählbar Text zur Anzeige eines Custom Text</td>
+</tr>
+
+</table> 
+
+```xml
+<CustomTexts>
+  <CustomText key="app_title">Hier steht ein Custom Text</CustomText>
+</CustomTexts>
 ```
 
 ### Custom Text Konfigurationen
