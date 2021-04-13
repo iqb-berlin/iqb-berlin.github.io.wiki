@@ -34,7 +34,7 @@
 
 
 ---
-### [Direkt zu anderen Seiten](Schnellzugriff)
+### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
 
 [Arbeiten mit Xml‐Dateien](Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](Booklet‐Xml)<br>
