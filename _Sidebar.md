@@ -8,6 +8,7 @@
 [1.4 Studie durchführen Schritt für Schritt](1.4-Studie-durchführen-Schritt-für-Schritt)<br>
 [1.5 Copyright, Lizenz](1.5-Copyright,-Lizenz)<br>
 [1.6 Herausforderung VERA](1.6-Herausforderung-VERA)
+[1.7 Technische Details](1.7-Technische-Details)
 
 ---
 
