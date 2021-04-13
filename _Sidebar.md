@@ -35,7 +35,6 @@
 
 ---
 ### [Schnellzugriff](Schnellzugriff)
----
 
 [Arbeiten mit Xml‐Dateien](Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](Booklet‐Xml)<br>
