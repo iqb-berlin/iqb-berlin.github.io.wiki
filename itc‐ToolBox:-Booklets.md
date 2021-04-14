@@ -14,7 +14,7 @@ Eine Vorlage können Sie hier herunterladen: [Excel-Vorlage für die ITC-Toolbox
 * **gelb:** Die textuellen Inhalten dürfen nicht verändert werden!
 * **blau:** Die textuellen Inhalten können geändert werden. **itc-Toolbox** findet die entsprechenden für die Xml-Dateien benötigten Inhalte. Um die Excel-Dateien einheitlich zu halten, wird jedoch von einer Unbenennung abgeraten. 
 
-[Wichtiges zum Editieren der Excel-Vorlage](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_FE_ToolBox_ExcelEdit_final.png)
+![Wichtiges zum Editieren der Excel-Vorlage](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_FE_ToolBox_ExcelEdit_final.png)
 
 Nach der Installation und dem Start der **ITC-Toolbox** können Sie zwischen verschiedenen Optionen wählen:
 
