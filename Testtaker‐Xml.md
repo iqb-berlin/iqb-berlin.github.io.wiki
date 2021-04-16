@@ -2,8 +2,10 @@
 Dokumentstatus: Überarbeitung THuste
 Stand: 8.4.2021
 ```
-Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
+### Attribute und Daten
+
+Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
 
 `METADATA`
@@ -108,7 +110,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 </CustomTexts>
 ```
 
-### Custom Text Konfigurationen
+#### Custom Text Konfigurationen
 
 Diese Anwendung ermöglicht es zur Laufzeit Änderungen an Texten durchzuführen. 
 Dies kann notwendig sein, wenn Standardtitel, Eingabeauffforderungen oder Erklärungen nicht zur spezifischen Umgebung, 
@@ -188,3 +190,21 @@ Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und dere
 |`syscheck_questionsRequiredMessage`|Nachricht an die Testperson, wenn einige Fragen, die als 'required' markiert sind, nicht beantwortet wurden|Bitte prüfen Sie die Eingaben (unvollständig):|
 |`syscheck_questionsintro`|Aufforderung, die Fragen (Questionnaire) zu beantworten|Bitte bearbeiten Sie die nachfolgenden Fragen.|
 |`syscheck_unitPrompt`|Titelzeile über der Aufgabe|Bitte prüfen Sie die folgenden Aufgaben-Elemente|
+
+
+### Einrichten der Testleitkonsole
+
+Die Testleitung kann in der **Testtaker.xml** über den Modi: **Monitor-Group** (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](Login:-Modi-der-Testdurchführung) festlegen welche Testgruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe dieser Modi angegeben. Nachfolgend finden Sie ein Bsp.:
+
+```xml
+<Group id="iqb-intern1" label="IQB intern Gruppe 1">
+		
+	<Login mode="run-hot-return" name="Testgruppe-1">
+		<Booklet codes="Testperson_a Testperson_b Testperson_c">THETLK</Booklet>
+	</Login>
+
+	<Login mode="monitor-group" name="group-monitor_1" />
+
+</Group>
+
+```
