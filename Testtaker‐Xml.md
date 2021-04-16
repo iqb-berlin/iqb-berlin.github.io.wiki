@@ -1,16 +1,13 @@
+| :----: | :----: |
+| [Attribute und Daten](#Attr_Daten) | [Einrichten der Testleitkonsole](#Einr_Tlk) |
+	
+
 ```yaml
 Dokumentstatus: Überarbeitung THuste
 Stand: 8.4.2021
 ```
-<table>
-	
-<tr>
-    <td>[Attribute und Daten](#Attr_Daten)</td>
-    <td>[Einrichten der Testleitkonsole](#Einr_Tlk)</td>
-</tr>
 
-
-### Attribute und Daten
+### <a name="Attr_Daten"></a>Attribute und Daten
 
 Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
@@ -179,7 +176,7 @@ Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und dere
 |`syscheck_unitPrompt`|Titelzeile über der Aufgabe|Bitte prüfen Sie die folgenden Aufgaben-Elemente|
 
 
-### Einrichten der Testleitkonsole
+### a name="Einr_Tlk"></a>Einrichten der Testleitkonsole
 
 Die Testleitung kann in der **Testtaker.xml** über den Modi: **Monitor-Group** (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](Login:-Modi-der-Testdurchführung) festlegen welche Testgruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe dieser Modi angegeben. Nachfolgend finden Sie ein Bsp.:
 
