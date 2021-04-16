@@ -122,19 +122,6 @@ die das **Testcenter** ausliest. Daher können auch nur CustomText Attribute ver
 deklariert sind. Eine Übersicht der verfügbaren Attribute und deren Bedeutung entnehmen Sie bitte der Liste weiter unten. 
 Nach dem Attribut kann dann ein frei gewählter Text angegeben werden. 
 In dem unteren Code würde nun der Titel der Hauptwanwendung (Attribut: app_title) wie folgt lauten: "Titel der Anwendung". 
-CustomText kann in der Login.xml (Testtakers.xml) oder im Systemcheck konfiguriert werden.
-
-Nachfolgend sind die benötigten Strukuren für `Custom Check` aufgeführt:
-
-```xml
-<Config>
-    <UploadSpeed ...
-    <DownloadSpeed ...
-    <CustomText key="syscheck_questionsintro">...</CustomText>
-    <CustomText key="app_intro1">...</CustomText>
-...
-</Config>
-```
 
 ---
 
