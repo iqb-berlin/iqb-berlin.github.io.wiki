@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a>:</td>
+    <td><a href="#Attr_Daten">Attribute und Daten</a></td>
     <td><a href="#Einr_Tlk">Einrichten der Testleitkonsole</a></td>
   </tr>
 </table>
