@@ -121,26 +121,6 @@ Nach dem Attribut kann dann ein frei gewählter Text angegeben werden.
 In dem unteren Code würde nun der Titel der Hauptwanwendung (Attribut: app_title) wie folgt lauten: "Titel der Anwendung". 
 CustomText kann in der Login.xml (Testtakers.xml) oder im Systemcheck konfiguriert werden.
 
-Nachfolgend sind die benötigten Strukuren für CustomText via `Login.xml` (Testtakers.xml) aufgeführt:
-
-```xml
-<Testtakers>
-  <Metadata>
-    ...		
-  </Metadata>
-	
-  <CustomTexts>
-    <CustomText key="app_title">Titel der Anwendung</CustomText>
-    ...
-  </CustomTexts>
-	
-  <Group id="frei wählbare ID" label="frei wählbarer Text Label">
-    ...	
-  </Group>
-
-</Testtakers>
-```
-
 Nachfolgend sind die benötigten Strukuren für `Custom Check` aufgeführt:
 
 ```xml
