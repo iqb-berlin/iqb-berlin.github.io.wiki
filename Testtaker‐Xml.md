@@ -2,10 +2,6 @@
 | [Attribute und Daten](#Attr_Daten) | [Einrichten der Testleitkonsole](#Einr_Tlk) |
 	
 
-```yaml
-Dokumentstatus: Überarbeitung THuste
-Stand: 8.4.2021
-```
 
 ### <a name="Attr_Daten"></a>Attribute und Daten
 
