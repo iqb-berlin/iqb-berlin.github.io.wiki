@@ -122,6 +122,19 @@ die das **Testcenter** ausliest. Daher können auch nur CustomText Attribute ver
 deklariert sind. Eine Übersicht der verfügbaren Attribute und deren Bedeutung entnehmen Sie bitte der Liste weiter unten. 
 Nach dem Attribut kann dann ein frei gewählter Text angegeben werden. 
 In dem unteren Code würde nun der Titel der Hauptwanwendung (Attribut: app_title) wie folgt lauten: "Titel der Anwendung". 
+CustomText kann in der Login.xml (Testtakers.xml) oder im Systemcheck konfiguriert werden.
+
+Nachfolgend sind die benötigten Strukuren für `Custom Check` aufgeführt:
+
+```xml
+<Config>
+    <UploadSpeed ...
+    <DownloadSpeed ...
+    <CustomText key="syscheck_questionsintro">...</CustomText>
+    <CustomText key="app_intro1">...</CustomText>
+...
+</Config>
+```
 
 ---
 
@@ -164,7 +177,9 @@ Nachfolgend finden Sie eine Übersicht über die verwendbaren Attribute und dere
 
 ### <a name="Einr_Tlk"></a>Einrichten der Testleitkonsole
 
-Die Testleitung kann in der **Testtaker.xml** über den Modi: **Monitor-Group** (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](Login:-Modi-der-Testdurchführung) festlegen welche Testgruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe dieser Modi angegeben. Nachfolgend finden Sie ein Bsp.:
+Die Testleitung kann in der **Testtaker.xml** über den Modi: **Monitor-Group** (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung) festlegen welche Testgruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe dieser Modus angegeben. Nachfolgend finden Sie zwei Beispiele wie Gruppen angelegt werden können:
+
+Ohne Passwort. Sinnvoll wenn nur Links an die Testpersonen versendet werden.
 
 ```xml
 <Group id="iqb-intern1" label="IQB intern Gruppe 1">
@@ -177,4 +192,24 @@ Die Testleitung kann in der **Testtaker.xml** über den Modi: **Monitor-Group** 
 
 </Group>
 
+```
+
+Jede Testperson erhält ein eigenes Passwort. Dies stellt die gängigste Methode dar.
+
+
+```xml
+<Group id="iqb-intern1" label="IQB intern Gruppe 1">
+			
+	<Login mode="run-hot-return" name="Testperson_a" pw="123">
+		<Booklet>THETLK</Booklet>
+	</Login>
+	<Login mode="run-hot-return" name="Testperson_b" pw="124">
+		<Booklet>THETLK</Booklet>
+	</Login>
+	<Login mode="run-hot-return" name="Testperson_c" pw="125">
+		<Booklet>THETLK</Booklet>
+	</Login>
+						
+	<Login mode="monitor-group" name="group-monitor_1" />
+</Group>
 ```
