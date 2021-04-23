@@ -44,6 +44,76 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 ---
 
+`UNITS`
+
+<table>
+
+<tr>
+    <td>Unit:</td>
+    <td>ID</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Wert. Wert muss in gleicher Schreibweise auch in der entsprechenden Unit unter ID aufgeführt sein!</td>
+</tr>
+<tr>
+    <td>Unit:</td>
+    <td>Label</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Wert zur Bezeichnung der Unit.</td>
+</tr>
+
+</table>
+
+```xml
+<Unit id="Unit_Start" label="Beispielhafte Startseite" />
+```
+
+<table>
+
+<tr>
+    <td>Testlet:</td>
+    <td>ID</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Wert.</td>
+</tr>
+<tr>
+    <td>Testlet:</td>
+    <td>Label</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Wert zur Bezeichnung des Testlets.</td>
+</tr>
+
+</table>
+
+```xml
+<Testlet id="Examples" label="Beispiele">
+	
+</Testlet>
+```
+
+<table>
+
+<tr>
+    <td>CodeToEnter:</td>
+    <td>code</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Code.</td>
+</tr>
+<tr>
+    <td>CodeToEnter:</td>
+    <td>>xxx<</td>
+    <td>Datum</td>
+    <td>Frei wählbarer Text. Wird als Text zur Codeeingabe angegeben.</td>
+</tr>
+
+</table>
+
+```xml
+<Restrictions>
+	<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
+</Restrictions>
+```
+---
+
 `BOOKLETCONFIG`
 
 <table>
