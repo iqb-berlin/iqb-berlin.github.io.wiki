@@ -2,6 +2,7 @@
   <tr>
     <td><a href="#Attr_Daten">Attribute und Daten</a></td>
     <td><a href="#Einr_Tlk">Einrichten der Testleitkonsole</a></td>
+	<td><a href="#CustomText">Custom Text Konfigurationen</a></td>
   </tr>
 </table>
 
@@ -113,7 +114,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 </CustomTexts>
 ```
 
-#### Custom Text Konfigurationen
+### <a name ="CustomText"></a>Custom Text Konfigurationen
 
 Diese Anwendung ermöglicht es zur Laufzeit Änderungen an Texten durchzuführen. 
 Dies kann notwendig sein, wenn Standardtitel, Eingabeauffforderungen oder Erklärungen nicht zur spezifischen Umgebung, 
