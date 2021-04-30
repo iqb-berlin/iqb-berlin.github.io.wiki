@@ -10,7 +10,12 @@ Die Seiten dieses Wikis sind gegenwärtig im Aufbau. Sollten Seiten noch einen v
 Bitte nutzen Sie die Navigationsliste im rechten Seitenbereich, um die gewünschten Themen zu finden. Diese Liste bleibt stets geöffnet, so dass Sie gut zu anderen Seiten zurückfinden. Jeweils im Seitenfuß finden Sie Pfeile, mit denen Sie zu weiteren Themen geleitet werden.
 
 ## Für wen ist dieses Wiki gedacht?
-Die Texte dieses Wikis sind vor allem für Personen gedacht, die Tests bzw. Befragungen durchführen und hierzu die Testinhalte (Testaufgaben, Testhefte) erstellen und die Ergebnisse auswerten. Es sind also vor allem diejenigen, die die IQB-Anwendungen benutzen.
+Die Texte dieses Wikis sind vor allem für Personen gedacht, 
+* die Tests bzw. Befragungen durchführen,
+* hierzu die Testinhalte (Testaufgaben, Testhefte) erstellen und 
+* die Ergebnisse auswerten.
+
+Es sind also vor allem diejenigen, die die IQB-Anwendungen benutzen.
 
 Die Texte sind weniger gedacht für:
 * Testpersonen, Lehrkräfte vor Ort: Die Texte dieses Wikis müssen an vielen Stellen allgemein gehalten sein. Sie müssen sich auf alle Varianten der Durchführung beziehen. Das ist für Testpersonen (Schüler*innen) und Testleitungen wenig hilfreich, da hier Spezialwissen zu einer konkreten Studie gefragt ist. Dieser Personenkreis sollte von den Verantwortlichen der Studie mit Anleitungen und Dokumentationen versorgt werden.
