@@ -24,10 +24,6 @@ Verwaltung der Tests
 
 Nach der Installation ist zunächst ein Standard-Konto für die Verwaltung von Tests angelegt. Mit diesem Zugang können dann entsprechende Arbeitsbereiche und Personenzugriffe angelegt werden. Meldet sich eine entsprechend freigegebene Person am Teststudio an, kann diese in ihrem Arbeitsbereich erste Aufgabenentwürfe starten. Bereits bestehende Aufgaben können auch in diesen Bereich importiert werden.
 
-Bestehende Themen auf den Wikis des Teststudio Repos:
- * https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/IQB-Konventionen-zur-Aufgabengestaltung
- * https://github.com/iqb-berlin/teststudio-lite-frontend/wiki/Workarounds
-
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Stand-der-Entwicklung%3A-Teststudio‐Lite">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
