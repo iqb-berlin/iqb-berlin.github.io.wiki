@@ -2,7 +2,7 @@
 Achtung: Noch nicht aktualisiert auf 1.0
 Dokumentstatus: Review (THuste)
 Stand: 02.06.2021
-todo:
+todo: -vielleicht eine Übersicht einbringen in der die Teilbereiche (Portal zur Verwaltung etc.) zu sehen sind.
 ```
 
 Das IQB-Teststudio ist eine Web-Anwendung für den Entwurf von Kompetenztests oder Befragungen. Nach der Installation auf einem Webserver wählt man diesen Server über seine Adresse an, d. h. man schreibt dessen Internet-Adresse in die Adresszeile eines Internet-Browsers. Dadurch werden die Programmierungen geladen und man sieht ein Formular zum Anmelden.
