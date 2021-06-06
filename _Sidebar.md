@@ -28,7 +28,7 @@
 ### [3 Teststudio](3-Teststudio)
 
 [3.1 Stand der Entwicklung: Teststudio-Lite](3.1-Stand-der-Entwicklung%3A-Teststudio‐Lite)<br>
-[3.2 Portal zur Verwaltung](3.2-Portal-zur-Verwaltung)<br>
+[3.2 Übersicht der Webanwendung](3.2-Übersicht-der-Webanwendung)<br>
 [3.3 Allgemeine Arbeitsweise](3.3-Allgemeine-Arbeitsweise)<br>
 [3.4 Wahl des Editors (Verona)](3.4-Wahl-des-Editors-(Verona))<br>
 
