@@ -22,7 +22,7 @@ Das IQB hat alle Programmierungen unter einer Open Source veröffentlicht und er
 
 **Verwaltung der Tests**
 
-Nach der Installation ist zunächst ein Standard-Konto für die Verwaltung von Tests angelegt. Mit diesem Zugang können Gruppen und Arbeitsbereiche eingesehen und darauf zugegriffen werden. Meldet sich eine entsprechend freigegebene Person am Teststudio an, kann diese in ihrem Arbeitsbereich erste Aufgabenentwürfe starten, Aufgaben bearbeiten oder bereits bestehende Aufgaben importieren.
+Nach der Installation ist zunächst ein Standard-Konto angelegt. Mit diesem Zugang können Gruppen und Arbeitsbereiche eingesehen und darauf zugegriffen werden. Meldet sich eine entsprechend freigegebene Person am Teststudio an, kann diese in ihrem Arbeitsbereich erste Aufgabenentwürfe starten, Aufgaben bearbeiten oder bereits bestehende Aufgaben importieren.
 
 ---
 
