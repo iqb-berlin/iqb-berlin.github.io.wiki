@@ -1,8 +1,3 @@
-```yaml
-Dokumentstatus: Review (T.Huste)
-Stand: 6.4.2021
-```
-
 Das IQB-Testcenter ist eine Web-Anwendung für die Durchführung von Kompetenztests oder Befragungen. 
 Nach der Installation auf einem Webserver wählt man diesen Server über seine Adresse an, d. h. man schreibt 
 dessen Internet-Adresse in die Adresszeile eines Internet-Browsers. Dadurch werden die Programmierungen geladen 
