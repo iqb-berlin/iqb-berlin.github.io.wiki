@@ -36,7 +36,7 @@ Ein geöffneter Arbeistbereich sieht dann wie folgt aus:
 ---
 
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Stand-der-Entwicklung%3A-Teststudio‐Lite">
+<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Organisation-des-Arbeitsbereiches">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
 </a>
 </div>
