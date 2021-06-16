@@ -1,6 +1,8 @@
+[Hier](https://github.com/iqb-berlin/verona-editor-dan) der Link zum GitHub Repository. Hier sind der aktuelle Versionsstand und weitere Informationen zu finden.
+
 ### Übersicht
 
-Der Editor wird über den Tab: **Editor** im Bereich der Unitbearbeitung (grün markiert im oberen Bild) geöffnet. Nachfolgend wird dann die Editoransicht angezeigt:
+Der Editor wird über den Tab: **Editor** im Bereich der Unitbearbeitung geöffnet. Nachfolgend wird dann die Editoransicht angezeigt:
 
 ![iqb online assessment applications with relations: Teststudio Editieransicht](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_FE_Editoransicht_final.png)
 
@@ -13,7 +15,7 @@ Der Editor wird über den Tab: **Editor** im Bereich der Unitbearbeitung (grün 
 * Blau markiert:<br>
 	Eigenschaften eines Elements. Wird bspw. ein Textfeld Element einer Seite hinzugefügt, kann über die Eigenschaften das Textfeld nachträglich bearbeitet werden. Es kann die Größe, Position etc. angepasst werden. 
 
-### Erstellung Aufgabenelemente
+#### Erstellung Aufgabenelemente
 
 Aufgabenelemente stehen über eine kleine Box (im oberen Bild grün markiert) bereit. Diese Box stellt nicht nur die Elemente, sondern auch weitere Funktionen zur Verfügung.
 Nachfolgend eine Übersicht aller Elemente und weiterer Funktionen (die Nummerierung bezieht sich auf den grün markierten Bereich im oberen Bild):
@@ -51,4 +53,35 @@ Zum Erstelllen einer Textbox für jeglichen Text (Aufgabenstellung, Stimulus, Fr
 **5** Backup<br>
 **5.1** lade eine Aufgabendatei hoch (vom eigenen Computer)<br>
 **5.2** lade die Aufgabendatei runter (auf den eigenen Computer)<br>
-	
+
+### Textelement hinzufügen
+
+Nachdem ein Textelement auf der Seite platziert und markiert wurde, erscheint auf der rechten Seite ein Eigenschaftenfenster. In diesem können die Eigenschaften wie nachfolgend aufgelistet angepasst werden. Die aufgeführten Werte orientieren sich an den Erfahrungen der IQB Entwicklerteams.
+
+![iqb online assessment applications with relations: Teststudio Elemente](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_FE_Elemente_Eigenschaften_final.png)
+
+1. Breite: Die Breite des Textfeldes, höchstens Breite der Seite - 60
+2. Erste Zeile: Die Einrückung der ersten Zeile
+3. Fettgedruckt: Wenn das gesamte Textfeld fettgedruckt sein soll "true" auswählen, für einzelne Wörter siehe 13
+4. Hintergrundfarbe: Standard: durchsichtig, für Beispiele: hellgrau
+5. Höhe: für einzeilige Texte normalerweise 30, bei mehrzeiligen Texten 25xAnzahl Zeilen, bei Stimulustexten 27xAnzahl Zeilen
+6. Kursivgedruckt: Wenn das gesamte Textfeld kursivgedruckt sein soll "true" auswählen, für einzelne Wörter siehe 13
+7. Navigate to: Als Hyperlink zwischen Seiten benutzbar, normalerweise nicht verwenden
+8. Schriftart: Für Stimulustexte Times New Roman, ansonsten immer Arial
+9. Schriftfarbe
+10. Schriftgröße: Stimulustexte 22; Quellenangaben 10 (Arial); Überschriften 24 (fett); Standard 20
+11. Sichtbar
+12. Style
+13. Text: Hier den eigentlichen Text einfügen. Für das bearbeiten des Stils einzelner Wörter gängige HTML-Befehle verwenden, z.B. **Dieser Text ist fett**, *Dieser Text ist kursiv*  weitere Beispiele hier.
+14. Sonderzeichen: Zum Kopieren und Einfügen im Text
+15. Textausrichtung
+16. Unterstrichen: Wenn das gesamte Textfeld unterstrichen sein soll "true" auswählen, für einzelne Wörter siehe 13
+17. Zeilenhöhe: Bei mehrzeiligen Textfeldern, Standard 120%
+18. x-Koordinate: horizontale Position des Textfeldes auf der Seite, mindestens 30
+19. y-Koordinate: vertikale Position des Textfeldes auf der Seite, mindestens 30<
+20. z-Index
+21. Neue Eigenschaften einsetzen: "Speichern" Taste für die Eigenschaften, muss nach Verändern eines Elements zum Speichern gedrückt werden, sonst gehen alle Änderungen verloren
+
+### IQB Konventionen
+
+Für Interessierte bzgl. der am IQB gesammelten Erfahrungen im Aufgabenentwurf steht ein Zusatzdokument mit IQB Emfehlungen bereit. Zu finden ist diese Dokument [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/IQB-Konventionen-Aufgabengestaltung).
