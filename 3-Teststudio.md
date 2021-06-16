@@ -29,14 +29,22 @@ Bsph. können dann nur alle zum Team Englisch gehörenden Entwickler\*innen die 
 
 Nach der Anmeldung mit den personenspezifischen Zugangsdaten, präsentiert das System eine Liste aller Gruppen und der darin enthaltenen Arbeitsbereiche für die angemeldete Person. Mit einem Klick auf den jeweiligen Arbeitsbereich wird dieser geöffnet. Zur Liste der Arbeitsbereiche kehrt man zurück, indem man auf das IQB-Logo links oben in der Ecke klickt.
 
-Ein geöffneter Arbeistbereich sieht dann wie folgt aus:
+Ein geöffneter Arbeitsbereich teilt sich in zwei Fenster auf:
 
 ![iqb online assessment applications with relations: Teststudio Funktionen Arbeitsbereich](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_FE_Aufteilung_Arbeitsbereich_final.png)
+
+* rot markiert:<br>
+	Organisation der Units. Hier können Units gelöscht, neu erzeugt, exportiert/importiert und verschoben werden.
+
+* grün markiert:<br>
+	Bearbeiten einer Unit. Hier können die Eigenschaften einer Unit verändert, neue Aufgabenelemente mittels Editor erzeugt und Aufgaben in einer Vorschau dargestellt werden.
+
+In den nachfolgenden Kapiteln wird detailierte auf diese Aufteilung eingegangen.
 
 ---
 
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Organisation-des-Arbeitsbereiches">
+<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Unit Organisation">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
 </a>
 </div>
