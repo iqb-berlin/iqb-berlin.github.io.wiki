@@ -51,6 +51,8 @@
 [Unit‐Xml](Unit‐Xml)<br>
 [Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
+[Verona Player Dan v3.0](Verona-Player-Dan-v3.0)<br>
+[Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
 [Verona](Verona)<br>
 
 
