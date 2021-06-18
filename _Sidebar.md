@@ -9,9 +9,7 @@
 [1.5 Copyright, Lizenz](1.5-Copyright,-Lizenz)<br>
 [1.6 Herausforderung VERA](1.6-Herausforderung-VERA)<br>
 [1.7 Technische Details](1.7-Technische-Details)
-
 ---
-
 ### [2 Testcenter](2-Testcenter)
 
 [2.1 Daten und Prozesse](2.1-Daten-und-Prozesse)<br>
@@ -22,17 +20,13 @@
 [2.6 Ergebnisse herunterladen](2.6-Ergebnisse-herunterladen)<br>
 [2.7 System-Check](2.7-System‐Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
-
 ---
-
 ### [3 Teststudio](3-Teststudio)
 
 [3.1 Unit Organisation](3.1-Unit-Organisation)<br>
 [3.2 Unit Bearbeitung](3.2-Unit-Bearbeitung)<br>
 [3.3 Editor](3.3-Editor)<br>
 [3.4 Player](3.4-Player)<br>
-
-
 ---
 ### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
 
@@ -54,25 +48,3 @@
 [Verona Player Dan v3.0](Verona-Player-Dan-v3.0)<br>
 [Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
 [Verona](Verona)<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
