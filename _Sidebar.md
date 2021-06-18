@@ -17,9 +17,8 @@
 [2.3 Portal zur Verwaltung](2.3-Portal-zur-Verwaltung)<br>
 [2.4 Testinhalte hochladen](2.4-Testinhalte-hochladen)<br>
 [2.5 Player Testwiedergabe (Verona)](2.5-Player-Testwiedergabe-(Verona))<br>
-[2.6 Ergebnisse herunterladen](2.6-Ergebnisse-herunterladen)<br>
-[2.7 System-Check](2.7-System‐Check)<br>
-[2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
+[2.6 System-Check](2.6-System‐Check)<br>
+[2.7 Testleitungskonsole](2.7-Testleitungskonsole)<br>
 
 ### [3 Teststudio](3-Teststudio)
 
