@@ -60,6 +60,8 @@ Nachdem ein Textelement auf der Seite platziert und markiert wurde, erscheint au
 
 ![iqb online assessment applications with relations: Teststudio Elemente](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_FE_Elemente_Eigenschaften_final.png)
 
+> Die nachfolgende Beschreibung enthält Vorschlagswerte, die auf Erfahrungen des IQB beruhen und daher nur als Empfehlung anzusehen sind.
+
 1. Breite: Die Breite des Textfeldes, höchstens Breite der Seite - 60
 2. Erste Zeile: Die Einrückung der ersten Zeile
 3. Fettgedruckt: Wenn das gesamte Textfeld fettgedruckt sein soll "true" auswählen, für einzelne Wörter siehe 13
