@@ -16,7 +16,7 @@
 [2.2 Die Sicht der Testperson](2.2-Die-Sicht-der-Testperson)<br>
 [2.3 Portal zur Verwaltung](2.3-Portal-zur-Verwaltung)<br>
 [2.4 Testinhalte hochladen](2.4-Testinhalte-hochladen)<br>
-[2.5 Player Testwiedergabe (Verona)](2.5-Player-Testwiedergabe -(Verona))<br>
+[2.5 Player Testwiedergabe (Verona)](2.5-Player-Testwiedergabe-(Verona))<br>
 [2.6 Ergebnisse herunterladen](2.6-Ergebnisse-herunterladen)<br>
 [2.7 System-Check](2.7-System‐Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
