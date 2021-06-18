@@ -26,7 +26,7 @@
 [3.1 Unit Organisation](3.1-Unit-Organisation)<br>
 [3.2 Unit Bearbeitung](3.2-Unit-Bearbeitung)<br>
 [3.3 Editor](3.3-Editor)<br>
-[3.4 Player](3.4-Player)<br>
+[3.4 Player Vorschau (Verona)](3.4-Player-Vorschau-(Verona))<br>
 
 ### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
 
