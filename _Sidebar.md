@@ -50,6 +50,7 @@
 [Testtaker‐Xml](Testtaker‐Xml)<br>
 [Unit‐Xml](Unit‐Xml)<br>
 [Verona Editor Dan](Verona-Editor-Dan)<br>
+[Verona Editor PlainText](Verona-Editor-Plaintext-v1.0)<br>
 [Verona](Verona)<br>
 
 
