@@ -45,4 +45,5 @@
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
 [Verona Player Dan v3.0](Verona-Player-Dan-v3.0)<br>
 [Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
+[Verona Player Simple v1.1](Verona-Player-Simple-v1.1)<br>
 [Verona](Verona)<br>
