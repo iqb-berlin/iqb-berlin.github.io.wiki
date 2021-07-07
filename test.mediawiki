@@ -1,1 +1,1 @@
-<span style="color:#ff0000;">Text</span>
+<span style="background-color:yellow;"> Beispiel </span>
