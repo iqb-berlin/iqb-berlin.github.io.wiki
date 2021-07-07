@@ -1,1 +1,1 @@
-<span style="background-color:yellow;"> Beispiel </span>
+<p style="color:red;"> Das ist ein ganzer Absatz. </p>
