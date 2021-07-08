@@ -1,10 +1,7 @@
-```yaml
-Dokumentstatus: Überarbeitung MM
-Stand: 7.4.2021
-todo:
-  - noch einzubinden
-```
 Die Unitdefinition besteht aus mindestens einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
+
+> **Die in der Xml-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die Unit.xml ist [hier](https://github.com/iqb-berlin/testcenter-backend/blob/master/definitions/vo_Unit.xsd) ersichtlich.**
+
 <table>
 
 <tr>
