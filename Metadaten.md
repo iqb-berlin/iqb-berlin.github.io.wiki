@@ -1,4 +1,6 @@
-# Metadaten als flexible Objekteigenschaften
+## Allgemeines
+
+### Metadaten als flexible Objekteigenschaften
 In Anwendungen mit einigermaßen umfangreichen Datenstrukturen 
 möchte man möglichst flexibel Objekteigenschaften speichern.
 Außerdem möchte man über Anwendungsgrenzen hinweg Daten 
@@ -19,7 +21,7 @@ beschreibt
 - mdc-vh.xsd: Eine XML-Schemadatei, die die Syntax eines Versionshistorie
  für einen Katalog beschreibt
 
-# Begriffe
+### Begriffe
 - Ein Metadatenkatalog MDC ist eine Sammlung von 
 Metadatendefinitionen MDD. 
 - Eine Metadatendefinition beschreibt den Typ und damit 
@@ -30,7 +32,10 @@ mögliche Werte für eine Information. Sie legt die Bedeutung der Werte in Bezug
 - Für einen Metadatenkatalog können Metadaten festgelegt sein, die standardmäßig für die 
 Defininitionen dieses Katalogs genutzt werden sollen.
 
-# Referenzierung in XML
+
+## Technische Details
+
+### Referenzierung in XML
 Diese Spezifikation ist referenzierbar über folgende DOI:
 `10.5159/IQB_MDR_SCHEMA_v1`
 
@@ -41,7 +46,7 @@ Eine XML-Datei für einen IQB-Metadatenkatalog sollte im Root-Element einen Verw
     [...]>
 ```
 
-# Versionierung (in Vorbereitung)
+### Versionierung (in Vorbereitung)
 - Ein Metadatenkatalog wird nach dem SemVer-System MAJOR.MINOR.PATCH versioniert. Weder einzelne Metadatendefinitionen noch zulässige Werte innerhalb von Metadatendefinitionen werden versioniert.
 - Sobald sich Inhalte des Metadatenkatalogs derart ändern, dass Dateninkompatibilität anzunehmen ist, wird die MAJOR -Versionsnummer erhöht. Es wird im Katalog eine Information „changelog“ hinterlegt, welche Metadatendefinition(en) betroffen sind/ist und welche Art die Änderung war (kurzer Text).
 - Sobald neue Metadatendefinitionen zu einem Metadatenkatalog hinzugefügt wurden, wird die MINOR-Version erhöht.
