@@ -1,8 +1,3 @@
-```yaml
-Dokumentstatus: Standby
-Stand: 08.07.2021
-```
-
 <table>
   <tr>
     <td><a href="#Allgem">Allgemeines</a></td>    
