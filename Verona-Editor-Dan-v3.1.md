@@ -1,10 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 18.06.2021
-todo: - Weiter abgleichen mit Informationen die sich bereits in PbWorks befinden!
-      
-```
-
 [Hier](https://github.com/iqb-berlin/verona-editor-dan) der Link zum GitHub Repository. Hier sind der aktuelle Versionsstand und weitere Informationen zu finden.
 
 ### Übersicht
@@ -90,6 +83,10 @@ Nachdem ein Textelement auf der Seite platziert und markiert wurde, erscheint au
 19. y-Koordinate: vertikale Position des Textfeldes auf der Seite, mindestens 30<
 20. z-Index
 21. Neue Eigenschaften einsetzen: "Speichern" Taste für die Eigenschaften, muss nach Verändern eines Elements zum Speichern gedrückt werden, sonst gehen alle Änderungen verloren
+
+### Wiedergabe der Inhalte
+
+Die mit diesem Editor erstellten Aufgabenelemente können sowohl in einer Vorschau, als auch im finalen System zur Testdurchführung wiedergegeben werden. Damit die Inhalte dargestellt werden können bedarf es eines bestimmten Players, der zwingend zu diesem Editor passen muss. Für den Dan Editor muss der Player **Verona Dan Player** verwendet werden. Detailierte Informationen zu diesem Player finden Sie im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Verona-Player-Dan-v3.0).
 
 ### IQB Konventionen
 
