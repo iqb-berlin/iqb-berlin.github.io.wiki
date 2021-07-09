@@ -384,12 +384,61 @@ task3_3;6
 
 ### Ausblenden/Einblenden
 
+`if-start` und `if-end` markieren einen Block von Elementen, der in Abhängigkeit des Wertes einer Variablen gezeigt oder ausgeblendet wird. Dabei wird der eingegebene Wert mit einem Sollwert verglichen. Mit `if-else` können Elemente ein-/ausgeblendet werden, wenn der Wert **nicht** mit dem Sollwert übereinstimmt.
 
+<table>
+	<thead>
+		<tr>
+		<th>Schlüsselwort</th>
+		<th>Parameter</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+		<td><code>if-start</code></td>
+		<td>1. Name der Variablen, der Wert geprüft werden soll</td>
+		</tr>
+		<tr>
+		<td></td>
+		<td>2. Wert</td>
+		</tr>
+		<tr>
+		<td><code>if-else</code></td>
+		<td>keine</td>
+		</tr>
+		<tr>
+		<td><code>if-end</code></td>
+		<td>keine</td>
+		</tr>
+	</tbody>
+</table>
 
+### Navigation
 
+nav-button-group ermöglicht das Einfügen von Navigationselementen. Art und Reihenfolge können gewählt werden. Mögliche Bedienelemente sind: `next`, `previous`, `first`, `last` und `end`.
 
+<table>
+	<thead>
+		<tr>
+		<th>Schlüsselwort</th>
+		<th>Parameter</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+		<td><code>nav-button-group</code></td>
+		<td>1. Liste der Optionen, jeweils getrennt durch ##</td>
+		</tr>
+	</tbody>
+</table>
 
+**Beispiel:**
 
+```
+nav-button-group::previous##next##first##last##end
+nav-button-group::next
+
+```
 
 ### Wiedergabe der Inhalte
 
