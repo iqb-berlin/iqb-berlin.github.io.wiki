@@ -77,7 +77,49 @@ text::Einfach nur so mal Text, der aber - wenn zu wenig Platz ist - auch mal umg
 rem::ab hier noch Nummern der Fragen prüfen!!!!!
 header::Abschnitt 223
 ```
+### Eingabe von Text oder Zahl
 
+<table>
+  <thead>
+    <tr>
+      <th>Schlüsselwort</th>
+      <th>Parameter</th>
+      <th>Standardwert</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>`input-text`</td>
+      <td>1. Name der Variablen, in die die Eingabe gespeichert werden soll</td>
+      <td>Angabe ist erforderlich</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>2. Pflichtfeld: 0=nein, 1=ja</td>
+      <td>kein Text</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td>3. Text vor dem Eingabefeld (Eingabeaufforderung)</td>
+      <td>kein Text</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td>4. Text nach dem Eingabefeld</td>
+      <td>kein Text</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td>5. Anzahl von Zeilen (>1 bedeutet mehrzeiliges Eingabefeld)</td>
+      <td>1</td>
+    </tr>
+	<tr>
+      <td></td>
+      <td>6. maximale Anzahl von Zeichen bei der Eingabe</td>
+      <td>unbegrenzt</td>
+    </tr>
+  </tbody>
+</table>
 ### Wiedergabe der Inhalte
 
 Die mit diesem Editor erstellten Aufgabenelemente können sowohl in einer Vorschau, als auch im finalen System zur Testdurchführung wiedergegeben werden. Damit die Inhalte dargestellt werden können, bedarf es eines bestimmten Players. Dieser muss zwingend zu diesem Editor passen. Für den Dan Editor muss der Player **Verona Abi Player** verwendet werden. Detailierte Informationen zu diesem Player finden Sie im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Verona-Player-Abi-v3.3).
