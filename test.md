@@ -2,40 +2,40 @@
   <thead>
     <tr>
       <th>Schlüsselwort</th>
+      <th>Bedeutung</th>
       <th>Parameter</th>
-      <th>Standardwert</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><I>input-text</I></td>
-      <td>1. Name der Variablen, in die die Eingabe gespeichert werden soll</td>
-      <td>Angabe ist erforderlich</td>
+      <td><code>title</code></td>
+      <td>eine Zeile Text als oberste Gliederungsüberschrift</td>
+      <td>Text des Titels (optional)</td>
     </tr>
     <tr>
-      <td></td>
-      <td>2. Pflichtfeld: 0=nein, 1=ja</td>
-      <td>kein Text</td>
+      <td>header</td>
+      <td>eine Zeile Text als zweite Gliederungsüberschrift</td>
+      <td>Text der Überschrift (optional)</td>
     </tr>
 	<tr>
-      <td></td>
-      <td>3. Text vor dem Eingabefeld (Eingabeaufforderung)</td>
-      <td>kein Text</td>
+      <td>text</td>
+      <td>Standard-Text</td>
+      <td>Text (optional)</td>
     </tr>
 	<tr>
-      <td></td>
-      <td>4. Text nach dem Eingabefeld</td>
-      <td>kein Text</td>
+      <td>html</td>
+      <td>wird genau so in das Formular übernommen; dient der Lösung besonderer Layout-Probleme; Achtung: unsichere Inhalte wie Links werden herausgefiltert</td>
+      <td>Html-Text (optional)</td>
     </tr>
 	<tr>
-      <td></td>
-      <td>5. Anzahl von Zeilen (>1 bedeutet mehrzeiliges Eingabefeld)</td>
-      <td>1</td>
+      <td>hr</td>
+      <td>stellt eine horizontale Linie dar</td>
+      <td>keine</td>
     </tr>
 	<tr>
+      <td>rem</td>
+      <td>leitet einen Kommentar ein, der bei der Verarbeitung ignoriert wird</td>
       <td></td>
-      <td>6. maximale Anzahl von Zeichen bei der Eingabe</td>
-      <td>unbegrenzt</td>
     </tr>
   </tbody>
 </table>
