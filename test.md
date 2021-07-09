@@ -8,9 +8,9 @@
   </thead>
   <tbody>
     <tr>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
+      <td>Inhalt1</td>
+      <td>Inhalt2</td>
+      <td>Inhalt3</td>
     </tr>
     <tr>
       <td>Inhalt</td>
