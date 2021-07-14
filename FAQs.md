@@ -42,7 +42,7 @@
 > Es erscheint ein rotes Ausrufezeichen und der Vermerk eines nicht gefundenen Bestandteils.
 > * Beachten Sie: Alle Dateien stehen zueinander in Abhängigkeiten. Wenn Sie eine Datei laden in welcher auf eine andere Datei verwiesen wird, diese aber noch nicht im Testcenter ist, wird eine entsprechende Fehlermeldung erzeugt. Beachten Sie dazu auch das folgende [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testinhalte-hochladen).
 > Es erscheint ein rotes Ausrufezeichen mit dem Vermerk: Error [xxx].
-> * Es wurde ein Syntaxfehler (Validierung) in Ihrer Datei gefunden. Es ist nicht möglich wahllos Daten und Attribute in Ihrer Testdatei zu verwenden! Jede Testdatei muss sich nach bestimmten Vorgaben richten. Diese Vorgaben werden in der sogenannten **Schema-Definitionen** festgelegt. Mehr zu diesem Thema finden Sie auch [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml%E2%80%90Dateien.
+> * Es wurde ein Syntaxfehler (Validierung) in Ihrer Datei gefunden. Es ist nicht möglich wahllos Daten und Attribute in Ihrer Testdatei zu verwenden! Jede Testdatei muss sich nach bestimmten Vorgaben richten. Diese Vorgaben werden in der sogenannten **Schema-Definitionen** festgelegt. Mehr zu diesem Thema finden Sie auch [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml%E2%80%90Dateien).
 
 **Testdatei werden in das Testcenter geladen, aber mit einem orangefarbenen Ausrufezeichen versehen. Was bedeutet das?**
 >Es git mehrere Ursachen für eine solche Kennzeichnung einer Datei:
