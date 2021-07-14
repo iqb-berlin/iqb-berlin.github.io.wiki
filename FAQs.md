@@ -32,6 +32,8 @@
         </tr>
     </thead>
     <tbody>
+background-color: lightgreen;
+  color: black;
         <tr>
           <td>Inhalt</td>
         </tr>
@@ -45,6 +47,12 @@
 
 **was geht ab?**
 > nicht viel!
+
+body {
+  background-color: lightgreen;
+  color: black;
+}
+
 
 ## <a name="Testcenter"></a>TESTCENTER
 
