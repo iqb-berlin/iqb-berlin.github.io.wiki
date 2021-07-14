@@ -19,7 +19,7 @@
 	</thead>
 	<tbody>
 		<tr>
-		<td><Na auf GitHub!</td>
+		<td>Na auf GitHub!</td>
 		</tr>
 	</tbody>
 </table>
