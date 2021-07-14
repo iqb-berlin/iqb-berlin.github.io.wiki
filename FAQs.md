@@ -24,6 +24,25 @@
 		</tr>
 	</tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+          <th>Kopf</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>Inhalt</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+          <td>Fuß</td>
+        </tr>
+    </tfoot>
+</table>
+
 ## <a name="Testcenter"></a>TESTCENTER
 
 ## <a name="Teststudio"></a>TESTSTUDIO
