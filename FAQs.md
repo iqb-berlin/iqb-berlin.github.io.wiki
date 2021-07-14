@@ -6,44 +6,9 @@
 	<td><a href="#itc">ITC-Toolbox</a></td>
   </tr>
 </table>
-
 ---
 
 ## <a name="Allgemein"></a>ALLGEMEIN
-
-<table>
-	<tbody>
-		<tr>
-		<td></td>
-		</tr>
-                <tr>
-		<td><b>Wo finde ich mehr Informationen?</b></td>
-		</tr>
-		<tr>
-		<td>Na auf GitHub!</td>
-		</tr>
-	</tbody>
-</table>
-
-<table>
-    <thead>
-        <tr>
-          <th>Kopf</th>
-        </tr>
-    </thead>
-    <tbody>
-background-color: lightgreen;
-  color: black;
-        <tr>
-          <td>Inhalt</td>
-        </tr>
-    </tbody>
-    <tfoot>
-        <tr>
-          <td>Fuß</td>
-        </tr>
-    </tfoot>
-</table>
 
 **was geht ab?**
 > nicht viel!
