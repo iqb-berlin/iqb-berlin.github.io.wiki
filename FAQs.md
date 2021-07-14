@@ -12,13 +12,11 @@
 ## <a name="Allgemein"></a>ALLGEMEIN
 
 <table>
-	<thead>
-		<tr>
-		<th></th>
-		</tr>
-	</thead>
 	<tbody>
 		<tr>
+		<td></td>
+		</tr>
+                <tr>
 		<td><b>Wo finde ich mehr Informationen?</b></td>
 		</tr>
 		<tr>
