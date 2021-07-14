@@ -12,9 +12,11 @@
 ### <a name="Allgemein"></a>ALLGEMEIN
 
 > **Wo finde ich Ansprechpartner zum Thema TBA?**
+
 Sie finden die entsprechenden Ansprechpartner auf der Startseite des [IQB GitHub Wikis](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki). Hier finden Sie auch Kontaktdaten zu unserem Support Team. Weitere Informationen finden Sie auch auf der [IQB Webseite](https://www.iqb.hu-berlin.de/institut/staff/). 
 
 > **Welche Testsysteme bietet das IBQ zur Umsetzung einer digitalisierten Testung an?**
+
 Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **Testcenter** (Testdurchführung) an.
 
 ---
@@ -22,21 +24,27 @@ Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **
 ### <a name="Testcenter"></a>TESTCENTER
 
 > **Wie kann ich auf das Testcenter zugreifen?**
+
 Der Zugriff erfolgt mittels Adresseingabe in Ihrem Webbrowser. Beachten Sie bitte: Das **Testcenter** muss zuvor in Ihrer IT-Netzstruktur auf einem dafür geeignetem Server installiert werden. Die Serveradresse erhalten Sie dann von Ihrem IT-Dienstleister oder den internen Administrator\*innen.
 
 > **Wie wird das Testcenter installiert?**
+
 Beachten Sie dazu bitte die Informationen auf GitHub zum [Frontend](https://github.com/iqb-berlin/testcenter-frontend) und zum [Backend](https://github.com/iqb-berlin/testcenter-backend). Eventuell benötigen Sie oder Ihr IT-Dienstleister dabei Unterstützung. Melden Sie sich dazu gerne bei unserem Support-Team.
 
 > **Wie melde ich mich am Testcenter an?**
+
 Gebe Sie die Adresse Ihres **Testcenters** in den Webbrowser ein. Die Anmeldung erfolgt dann via Benutzernamen und Passwort. Beides erhalten Sie von den IT-Administrator\*innen bzw. Ihrem IT-Dienstleister.
 
 > **Nach der Anmeldung sehe ich keine Inhalte im Testcenter. Was mache ich falsch?**
+
 Eventuell sind keine Inhalte zu sehen wenn für Sie seitens der IT-Administration keine Arbeitsbereiche freigegeben wurden. Wenden Sie sich dazu bitte an die Administrator\*innen.
 
 > **Wie lade ich Inhalte in meinen Arbeistbereich?**
+
 Öffne Sie Ihren Bereich, wechseln Sie zum Tab: **Dateien** und klicken Sie auf die kleine "Wolke" im rechten Bereich des Fensters.
 
 > **Meine Testdateien werden beim Laden in das Testcenter abgelehnt. Was kann ich tun?**
+
 **Testdateien können aus verschiedenen Gründen abgelehnt werden:**
 
 Es erscheint ein rotes Ausrufezeichen und der Vermerk eines nicht gefundenen Bestandteils.
@@ -47,6 +55,7 @@ Es erscheint ein rotes Ausrufezeichen mit dem Vermerk: Error [xxx].
 
 
 > **Testdatei werden in das Testcenter geladen, aber mit einem orangefarbenen Ausrufezeichen versehen. Was bedeutet das?**
+
 **Es gibt mehrere Ursachen für eine solche Kennzeichnung einer Datei:**
 
 Es erscheint ein orangefarbenes Ausrufezeichen mit dem Vermerk: File has no link to XSD-Schema.
