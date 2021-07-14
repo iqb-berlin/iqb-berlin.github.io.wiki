@@ -21,9 +21,11 @@
 		<tr>
 		<td>Na auf GitHub!</td>
 		</tr>
+		<tr>
+		<td><b>Na auf GitHub!</b></td>
+		</tr>
 	</tbody>
 </table>
-
 ## <a name="Testcenter"></a>TESTCENTER
 
 ## <a name="Teststudio"></a>TESTSTUDIO
