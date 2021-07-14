@@ -6,6 +6,7 @@
 	<td><a href="#itc">ITC-Toolbox</a></td>
   </tr>
 </table>
+
 ---
 
 ## <a name="Allgemein"></a>ALLGEMEIN
@@ -16,7 +17,7 @@
 **Welche Testsysteme bietet das IBQ zur Umsetzung einer digitalisierten Testung an?**
 > Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **Testcenter** (Testdurchführung) an.
 
-
+---
 
 ## <a name="Testcenter"></a>TESTCENTER
 
@@ -42,6 +43,8 @@
 > Es erscheint ein rotes Ausrufezeichen und der Vermerk eines nicht gefundenen Bestandteils.
 > * Beachten Sie: Alle Dateien stehen zueinander in Abhängigkeiten. Wenn Sie eine Datei laden in welcher auf eine andere Datei verwiesen wird, diese aber noch nicht im Testcenter ist, wird eine entsprechende Fehlermeldung erzeugt. Bachten Sie dazu auch das folgende [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testinhalte-hochladen)
 
+---
+
 ## <a name="Teststudio"></a>TESTSTUDIO
 
 
@@ -51,7 +54,7 @@
 
 
 
-
+---
 
 ## <a name="itc"></a>ITC-Toolbox
 
