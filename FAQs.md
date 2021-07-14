@@ -8,5 +8,5 @@
 
 >tttt
 >* iiioi
->jhjhjh
-> *ttz
+> jhjhjh
+>* ttz
