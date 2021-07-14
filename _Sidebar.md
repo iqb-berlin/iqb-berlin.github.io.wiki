@@ -30,10 +30,6 @@
 
 ### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
 
-[FAQs](FAQs)
-
----
-
 [Arbeiten mit Xml‐Dateien](Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](Booklet‐Xml)<br>
 [IQB Konventionen Aufgabengestaltung](IQB-Konventionen-Aufgabengestaltung)<br>
@@ -52,3 +48,5 @@
 [Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
 [Verona Player Simple v1.1](Verona-Player-Simple-v1.1)<br>
 [Verona](Verona)<br>
+
+### [FAQs](FAQs)
