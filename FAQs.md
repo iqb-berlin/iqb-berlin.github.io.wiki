@@ -14,15 +14,15 @@
 <table>
 	<thead>
 		<tr>
-		<th>Wo finde ich mehr Informationen?</th>
+		<th></th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-		<td>Na auf GitHub!</td>
+		<td><b>Wo finde ich mehr Informationen?</b></td>
 		</tr>
 		<tr>
-		<td><b>Na auf GitHub!</b></td>
+		<td>Na auf GitHub!</td>
 		</tr>
 	</tbody>
 </table>
