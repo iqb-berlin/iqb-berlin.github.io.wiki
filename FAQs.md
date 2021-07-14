@@ -17,7 +17,7 @@
 **Welche Testsysteme bietet das IBQ zur Umsetzung einer digitalisierten Testung an?**
 > Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **Testcenter** (Testdurchführung) an.
 
-
+---
 
 ### <a name="Testcenter"></a>TESTCENTER
 
@@ -54,8 +54,7 @@
 > Es erscheint ein orangefarbenes Ausrufezeichen mit dem Vermerk:.....never used
 > * Ihre Testdatei wird noch von keiner anderen Testdatei aufgerufen bzw. eingebunden.
 
-
-
+---
 
 ### <a name="Teststudio"></a>TESTSTUDIO
 
@@ -66,6 +65,6 @@
 
 
 
-
+---
 
 ### <a name="itc"></a>ITC-Toolbox
