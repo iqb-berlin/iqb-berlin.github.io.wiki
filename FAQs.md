@@ -37,7 +37,7 @@
 > Öffne Sie Ihren Bereich, wechseln Sie zum Tab: **Dateien** und klicken Sie auf die kleine "Wolke" im rechten Bereich des Fensters.
 
 **Meine Testdateien werden beim Laden in das Testcenter abgelehnt. Was kann ich tun?**
-> Testdateien können aus verschiedenen Gründen abgelehnt werden:
+> **Testdateien können aus verschiedenen Gründen abgelehnt werden:**
 >
 > Es erscheint ein rotes Ausrufezeichen und der Vermerk eines nicht gefundenen Bestandteils.
 > * Beachten Sie: Alle Dateien stehen zueinander in Abhängigkeiten. Wenn Sie eine Datei laden in welcher auf eine andere Datei verwiesen wird, diese aber noch nicht im Testcenter ist, wird eine entsprechende Fehlermeldung erzeugt. Beachten Sie dazu auch das folgende [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testinhalte-hochladen).
