@@ -13,12 +13,6 @@
 **was geht ab?**
 > nicht viel!
 
-body {
-  background-color: lightgreen;
-  color: black;
-}
-
-
 ## <a name="Testcenter"></a>TESTCENTER
 
 ## <a name="Teststudio"></a>TESTSTUDIO
