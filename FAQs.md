@@ -11,7 +11,7 @@
 
 
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=0.9>
+<table border=1 bordercolor=red>
 <tr>
 <th align=left>
 
