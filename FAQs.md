@@ -33,11 +33,11 @@
 </table>
 
 <!--############################## Tabelle Testcenter ######################################-->
-<table>
+<table border=2>
 <tr>
 <th align=left>
 
-<a name="Testcenter"></a>TESTCENTER
+### <a name="Testcenter"></a>T E S T C E N T E R
 
 </th>    
 </tr>
