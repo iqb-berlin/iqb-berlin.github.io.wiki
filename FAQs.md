@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><a href="#Allgemein">Attribute und Daten</a></td>    
+    <td><a href="#Allgemein">Allgemein</a></td>    
 	<td><a href="#Testcenter">Testcenter</a></td>
 	<td><a href="#Teststudio">Teststudio</a></td>
 	<td><a href="#itc">ITC-Toolbox</a></td>
@@ -19,15 +19,26 @@
 **Welche Testsysteme bietet das IBQ zur Umsetzung einer digitalisierten Testung an?**
 > Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **Testcenter** (Testdurchführung) an.
 
+**Gibt es einführende Videos zu den IQB Testsystemen?**
+> Ja. Das Video ist [hier](https://box.hu-berlin.de/f/2530ebf557404b1bac8b/)zu finden.
+
 ---
 
 ### <a name="Testcenter"></a>TESTCENTER
 
+---
+
 **Wie kann ich auf das Testcenter zugreifen?**
 > Der Zugriff erfolgt mittels Adresseingabe in Ihrem Webbrowser. Beachten Sie bitte: Das **Testcenter** muss zuvor in Ihrer IT-Netzstruktur auf einem dafür geeignetem Server installiert werden. Die Serveradresse erhalten Sie dann von Ihrem IT-Dienstleister oder den internen Administrator\*innen.
 
+**Welchen Browser sollte ich verwenden?**
+> Es gibt da derzeitg keine Vorgaben seitens des IQB. Empfohlen werden die gängigen Browser, wie Google Chrome oder Firefox.
+
 **Wie wird das Testcenter installiert?**
 > Bachten Sie dazu bitte die Informationen auf GitHub zum [Frontend](https://github.com/iqb-berlin/testcenter-frontend) und zum [Backend](https://github.com/iqb-berlin/testcenter-backend). Eventuell benötigen Sie oder Ihr IT-Dienstleister dabei Unterstützung. Melden Sie sich dazu gerne bei unserem Support-Team.
+
+**Ist es möglich jeden PC vor einer Testdurchführung auf Eignung bzgl. der Performance zu prüfen?**
+> Das Testcenter bietet einen sogenannten **System-Check** an. Dieser kann auf jedem, während einer Testung zum Einsatz kommenden PC, ausgeführt werden. Er liefert die entsprechenden Eckdaten die eine Aussage über eine ausreichende Performance zulassen. Mehr dazu finden Sie auch im gleichnamigen [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check).
 
 **Wie melde ich mich am Testcenter an?**
 > Gebe Sie die Adresse Ihres **Testcenters** in den Webbrowser ein. Die Anmeldung erfolgt dann via Benutzernamen und Passwort. Beides erhalten Sie von den IT-Administrator\*innen bzw. Ihrem IT-Dienstleister.
@@ -36,7 +47,7 @@
 > Eventuell sind keine Inhalte zu sehen wenn für Sie seitens der IT-Administration keine Arbeitsbereiche freigegeben wurden. Wenden Sie sich dazu bitte an die Administrator\*innen.
 
 **Wie lade ich Inhalte in meinen Arbeistbereich?**
-> Öffne Sie Ihren Bereich, wechseln Sie zum Tab: **Dateien** und klicken Sie auf die kleine "Wolke" im rechten Bereich des Fensters.
+> Öffne Sie Ihren Bereich, wechseln Sie zum Tab: **Dateien** und klicken Sie auf die kleine **Wolke** im rechten Bereich des Fensters.
 
 **Meine Testdateien werden beim Laden in das Testcenter abgelehnt. Was kann ich tun?**
 > **Testdateien können aus verschiedenen Gründen abgelehnt werden:**
@@ -57,11 +68,38 @@
 > Es erscheint ein orangefarbenes Ausrufezeichen mit dem Vermerk: .....never used
 > * Ihre Testdatei wird noch von keiner anderen Testdatei aufgerufen bzw. eingebunden.
 
+**Wie bearbeite ich meine Testdateien?**
+> Da es sich bei den Testdateien um Xml-Dateien handelt, empfiehlt sich ein Editor der eine Hervorhebung der Xml-Syntax ermöglicht. Generell ist eine Bearbeitung mit jedem Texteditor möglich. Editoren, die die Xml-Syntax kennen, haben aber den Vorteil einer Syntaxprüfung und einer besseren Übersichtlichkeit durch farbliche Kennzeichnung. Mehr Informatonen zur Bearbeitung finden Sie auch im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml%E2%80%90Dateien).
+
+**Muss ich die Testdateien zwingend direkt bearbeiten oder kann ich diese auch indirekt bearbeiten?**
+> Es ist möglich einzelne Testdateien auch indirekt und ohne Vorkenntnisse der Xml-Syntax zu berabeiten. Derzeitig ist dies aber nur für die **Booklet.xml** möglich. Da die **Booklet.xml** den Aufbau eines Tests festlegt, kann diese abhängig von den Testanforderungen komplex und unübersichtlich werden. Daher ist insbesondere bei dieser Testdatei eine indirekte Bearbeitungsmöglichkeit hinsichtlich Übersichtlichkeit und Fehleranfälligkeit günstig. Zur indirekten Bearbeitung dieser Testdatei wird ein weiteres IQB-Tool mit dem Namen **Itc-Toolbox** benötigt. Die indirekte Bearbeitung erfolgt dann mittels Excel. **Itc-Toolbox** generiert aus der fertigen Excel-Datei dann eine **Booklet.xml**. Mehr zu diesem Thema entnehmen Sie bitte dem folgenden [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/itc%E2%80%90ToolBox:-Booklets).
+
+**Was muss ich beachten nachdem ich eine Testdatei bearbeitet habe?**
+> Nach Speicherung der Änderungen, muss die geänderte Datei erneut in das **Testcenter** geladen werden.
+
+**Wie starte ich meinen angelegten Test und gibt es eine Art Voransicht?**
+> Sie selbst können mithilfe der **Testtakers.xml** festlegen wie ein Test ablaufen soll und mit welchen Zugangsdaten sich die gewählte Testperson anmelden soll. Der Ablauf eines Tests wird mit dem gewählten Testmodus bestimmt. Sie können zwischen verschieden Modi wählen. Der gewählte Modus bestimmt dann, ob es sich um einen finalen Lauf handelt oder nur um einen Probelauf. Mehr Informationen zur Bearbeitung der **Testtakers.xml** erhalten Sie im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testtaker%E2%80%90Xml).
+
+**Wie sollte die Einteilung der Testpersonen in der Testtakers.xml erfolgen? Gibt es da Vorgaben?**
+> Es ist Ihnen überlassen wie Sie die Personen angelegen. Gerne aber berät Sie das IQB hinsichtlich eigener Erfahrungen diesbezüglich. Es ist möglich Personen einzeln mit Namen und Passwort anzulegen. Sie können aber auch Gruppen anlegen und einzelne Personen dieser Gruppe zuordnen. Mehr zum Thema Anmeldung der Testperson finden Sie auch [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Anmeldeverfahren).
+
+**Kann ich betimmte Restriktionen/ Beschränkungen für einen Test festlegen?**
+> Ja dies ist möglich. Die Restriktionen können in der **Booklet.xml** festgelegt werden. Dort können Sie zeitliche Begrenzungen für die Testhefte und Codeabfragen zum Weiterblättern festlegen. Mehr dazu finden Sie auch im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Booklet%E2%80%90Xml).
+
+**Kann ich den Test überwachen oder steuern?**
+> Ja. Das **Testcenter** stellt die sogenannte **Testleitungskonsole** zur Verfügung. Diese wird mittels Festlegung eines entsprechenden **Testmodi** in der **Testtakers.xml** getartet. Mehr dazu erfahren Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole).
+
+**Die Reihenfolge meiner Units ist nicht wie sie sein sollte. Was kann ich tun?**
+> Die Reihenfolge der zu verwendenen Units wird in der **Booklet.xml** festgelegt. Von oben nach unten betrachtet, wird mit der obersten Unit begonnen.
+
+**Kann ich einen Test nach Abschluss auswerten? Wo finde ich entsprechende Ergebnisse?
+> Das **Testcenter** speichert in bestimmten **Testmodi** die Egebnisse eines Tests in dem Arbeitsbereich ab in welchem sich auch die Testdateien für den Test befinden. Öffnen Sie den jeweiligen Arbeitsbereich und klicken Sie auf den Tab: **Ergebnisse/Antworten**. Dort können Sie die Ergebnisse herunterladen. Die Dateien werden dann in einem Csv-Format gespeichert.
+
 ---
 
 ### <a name="Teststudio"></a>TESTSTUDIO
 
-
+---
 
 
 
@@ -71,3 +109,5 @@
 ---
 
 ### <a name="itc"></a>ITC-Toolbox
+
+---
