@@ -1,10 +1,10 @@
 <table>
 <tr>
-<td>
+<th align=left>
 
-### <a name="Allgemein"></a>ALLGEMEIN
+<a name="Allgemein"></a>ALLGEMEIN
 
-</td>    
+</th>    
 </tr>
 <tr>
 <td>
