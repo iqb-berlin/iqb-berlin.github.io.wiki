@@ -1,4 +1,4 @@
-<table border width=100% height=100>
+<table border width=150%>
   <tr>
     <th><a name="Allgemein"></a>ALLGEMEIN</th>    
   </tr>
