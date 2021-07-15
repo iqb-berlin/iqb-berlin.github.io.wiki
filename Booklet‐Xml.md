@@ -112,6 +112,7 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 ```xml
 <Restrictions>
 	<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
+        <TimeMax minutes="20"/>
 </Restrictions>
 ```
 ---
