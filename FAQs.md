@@ -1,6 +1,6 @@
 <table>
 <tr>
-<th border width=100%><a name="Allgemein"></a>ALLGEMEIN</th>    
+<th><a name="Allgemein"></a>ALLGEMEIN</th>    
 </tr>
 <tr>
 <td>
