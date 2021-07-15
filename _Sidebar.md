@@ -49,9 +49,8 @@
 [Verona Player Simple v1.1](Verona-Player-Simple-v1.1)<br>
 [Verona](Verona)<br>
 
----
 
 ### [FAQs](FAQs)
 
----
+
 
