@@ -11,8 +11,6 @@
 
 ## <a name="Allgemein"></a>ALLGEMEIN
 
----
-
 ### Wo finde ich Ansprechpartner zum Thema TBA?
 > Sie finden die entsprechenden Ansprechpartner auf der Startseite des [IQB GitHub Wikis](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki). Hier finden Sie auch Kontaktdaten zu unserem Support Team. Weitere Informationen finden Sie auch auf der [IQB Webseite](https://www.iqb.hu-berlin.de/institut/staff/). 
 
@@ -25,8 +23,6 @@
 ---
 
 ## <a name="Testcenter"></a>TESTCENTER
-
----
 
 ### Wie kann ich auf das Testcenter zugreifen?
 > Der Zugriff erfolgt mittels Adresseingabe in Ihrem Webbrowser. Beachten Sie bitte: Das **Testcenter** muss zuvor in Ihrer IT-Netzstruktur auf einem dafür geeignetem Server installiert werden. Die Serveradresse erhalten Sie dann von Ihrem IT-Dienstleister oder den internen Administrator\*innen.
@@ -99,7 +95,7 @@
 
 ## <a name="Teststudio"></a>TESTSTUDIO
 
----
+
 
 
 
@@ -109,5 +105,3 @@
 ---
 
 ## <a name="itc"></a>ITC-Toolbox
-
----
