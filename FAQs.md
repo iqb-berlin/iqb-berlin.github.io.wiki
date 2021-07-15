@@ -1,5 +1,10 @@
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=3>
+<table border>
+  <caption align=top>Tabellenüberschriftentext</caption>
+    <tr>
+      <td>Daten</td>
+      <td>Daten</td>
+    </tr>>
 <tr>
 <th align=left>
 
