@@ -2,7 +2,7 @@
 <tr>
 <th align=left>
 
-### <a name="Allgemein"></a>ALLGEMEIN
+<a name="Allgemein"></a>ALLGEMEIN
 
 </th>    
 </tr>
