@@ -1,5 +1,5 @@
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=8>
+<table border=5>
 <tr>
 <th align=left>
 
