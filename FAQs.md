@@ -7,6 +7,7 @@
 
 </th>    
 </tr>
+<body>
 <tr>
 <td border=10>
 
@@ -39,6 +40,7 @@
 
 </th>    
 </tr>
+</body>
 <tr>
 <td>
 
