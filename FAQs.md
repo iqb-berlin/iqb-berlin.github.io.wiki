@@ -20,7 +20,7 @@
 > Das IQB bietet die beiden Webanwendungen **Teststudio** (Aufgabenentwurf) und **Testcenter** (Testdurchführung) an.
 
 **Gibt es einführende Videos zu den IQB Testsystemen?**
-> Ja. Das Video ist [hier](https://box.hu-berlin.de/f/2530ebf557404b1bac8b/) zu finden.
+> Ja. Ein Video ist [hier](https://box.hu-berlin.de/f/2530ebf557404b1bac8b/) zu finden.
 
 ---
 
