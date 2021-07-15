@@ -1,5 +1,5 @@
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=3>
+<table border=3 rules=groups>
 <tr>
 <th align=left>
 
@@ -7,6 +7,7 @@
 
 </th>    
 </tr>
+<body>
 <tr>
 <td>
 
@@ -27,7 +28,9 @@
 #### Gibt es einführende Videos zu den IQB Testsystemen?
 > Ja. Ein Video ist [hier](https://box.hu-berlin.de/f/2530ebf557404b1bac8b/) zu finden.
 
-</td></tr>
+</td>
+</tr>
+</body>
 </table>
 
 <!--############################## Tabelle Testcenter ######################################-->
