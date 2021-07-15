@@ -1,5 +1,5 @@
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=3 rules=groups>
+<table border:3 rules=groups>
 
 <head>
 <tr>
