@@ -1,5 +1,7 @@
 <!--############################## Tabelle Allgemein ######################################-->
 <table border=3 rules=groups>
+
+<head>
 <tr>
 <th align=left>
 
@@ -7,6 +9,7 @@
 
 </th>    
 </tr>
+</head>
 <body>
 <tr>
 <td>
