@@ -1,5 +1,5 @@
 <!--############################## Tabelle Allgemein ######################################-->
-<table border=2>
+<table border=1>
 <tr>
 <th align=left>
 
@@ -33,7 +33,7 @@
 </table>
 
 <!--############################## Tabelle Testcenter ######################################-->
-<table border=2>
+<table border=1>
 <tr>
 <th align=left>
 
