@@ -52,5 +52,6 @@
 
 ### [FAQs](FAQs)
 
-
-
+[Allgemein](Allgemein)<br>
+[Testcenter](Testcenter)<br>
+[Teststudio](Teststudio)<br>
