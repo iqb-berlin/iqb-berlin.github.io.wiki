@@ -1,5 +1,5 @@
 <table>
   <tr>
-    <td>## <a name="Allgemein"></a>ALLGEMEIN</td>    
+    <th>## <a name="Allgemein"></a>ALLGEMEIN</th>    
   </tr>
 </table>
