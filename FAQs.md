@@ -1,5 +1,5 @@
-<table width=100%>
+<table>
   <tr>
-    <th width=500><a name="Allgemein"></a>ALLGEMEIN</th>    
+    <th width=100%><a name="Allgemein"></a>ALLGEMEIN</th>    
   </tr>
 </table>
