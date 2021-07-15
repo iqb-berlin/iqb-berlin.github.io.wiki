@@ -1,4 +1,4 @@
-## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
+# [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
 ### [1 Einführung](1-Einführung)
 
