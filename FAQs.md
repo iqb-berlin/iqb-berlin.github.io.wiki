@@ -216,7 +216,7 @@
 <tr>
 <th align=left>
 
-### <a name="Teststudio"></a>I T C - T o o l b o x
+### <a name="itc"></a>I T C - T o o l b o x
 
 </th>    
 </tr>
