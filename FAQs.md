@@ -45,7 +45,7 @@
 </table>
 
 <!--############################## Tabelle Testcenter ######################################-->
-<table border=0.5>
+<table border=1>
 <tr>
 <th align=left>
 
@@ -196,7 +196,7 @@
 
 
 <!--############################## Tabelle Teststudio ######################################-->
-<table border=0.5>
+<table border=1>
 <tr>
 <th align=left>
 
@@ -212,7 +212,7 @@
 
 
 <!--############################## Tabelle Itc-Toolbox ######################################-->
-<table border=0.5>
+<table border=1>
 <tr>
 <th align=left>
 
