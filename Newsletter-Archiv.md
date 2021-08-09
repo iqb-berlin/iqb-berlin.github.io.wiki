@@ -1,5 +1,14 @@
 # Newsletter IQB-Programmierungen zum computerbasierten Testen
-## 2021/1 - 18.5.2021
+
+## 21.7.2021
+Das aktuelle Release für das IQB-Testcenter mit der Kennung 8.1.2@11.5.5+4.0.0 behebt einen kritischen Bug in der Testablaufsteuerung. 
+
+## 15.6.2021
+### Neues Release IQB-Testcenter
+* Testleitungskonsole überarbeitet entspr. Erkenntnissen aus der Erprobung
+* white-labelling: Die Anwendung kann nach der Installation auf die Bedürfnisse der jeweiligen Einrichtung angepasst werden: Logo, Farben, auch Name der Anwendung sowie eine große Anzahl von Texten, die während des Tests verwendet werden 
+
+## 18.5.2021
 ### Teststudio-Lite 1.0
 Die IQB-Anwendung zum Erstellen von Aufgaben bzw. Seiten hat den Status "Prototyp" verlassen und ist jetzt in der Version 1.0 verfügbar. Die Installation als "Docker-Setup" ist jetzt erweitert um ein Update-Script, um alte Inhalte oder Einstellungen zu respektieren. Neue Funktionen u. a.:
 * Import von Aufgaben/Seiten
