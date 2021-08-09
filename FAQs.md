@@ -4,7 +4,7 @@ Stand: 20.07.2021
 todo: - Weiter mit Inhalten füllen      
 ```
 
-<table>
+<table borde=1>
   <tr>
     <td><a href="#Allgemein">Allgemein</a></td>    
 	<td><a href="#Testcenter">Testcenter</a></td>
