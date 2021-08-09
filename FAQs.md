@@ -6,7 +6,7 @@ todo: - Weiter mit Inhalten füllen
 
 <table border=1>
   <tr>
-    <td><a href="#Allgemein">Allgemein</a></td>    
+    <td border=1><a href="#Allgemein">Allgemein</a></td>    
 	<td><a href="#Testcenter">Testcenter</a></td>
 	<td><a href="#Teststudio">Teststudio</a></td>
 	<td><a href="#itc">ITC-Toolbox</a></td>
