@@ -10,8 +10,6 @@ Das IQB bietet folgende Video-Präsentationen bzgl. des Testcenters an:
 * [Einführung in das IQB-Testcenter](https://box.hu-berlin.de/f/a8f7aea9c751493c8d35/)
 * [Diskussion der Optionen Testcenter-Einsatz oder Implementation der Verona-Schnittstelle](https://box.hu-berlin.de/f/d23af87168fa4e9f9bb0/)
 
-Des Weiteren besteht das folgende Forum: [Testcenter-Forum](https://github.com/iqb-berlin/testcenter-frontend/discussions)<br> 
-Hier finden Sie häufig gestellte Fragen und Antworten sowie Berichte über Einsätze des IQB-Testcenters.
 
 **Installation**
 
