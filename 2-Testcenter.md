@@ -13,7 +13,7 @@ Das IQB bietet folgende Video-Präsentationen bzgl. des Testcenters an:
 
 **Installation**
 
-Das IQB hat alle Programmierungen unter einer Open Source veröffentlicht und erleichtert die Installation durch ein sog. 
+Das IQB hat alle Programmierungen unter der Open Source-Lizenz [MIT](https://opensource.org/licenses/MIT) veröffentlicht und erleichtert die Installation durch ein sog. 
 Docker-Setup. Für die Installation muss man einen Server bereitstellen (Linux oder Windows), und dieser Server muss dann über 
 eine Internet-Adresse erreichbar sein. Die Installation sollte erfahrenes IT-Fachpersonal durchführen. 
 Die Dokumentation hierzu setzt Wissen vor allem zur Virtualisierungssoftware Docker voraus. 
@@ -29,8 +29,7 @@ Außerdem ist ein Arbeitsbereich angelegt mit einem Beispieltest. Als erste Schr
 dieses Verwaltungsportal die Ergebnisse herunterladen (Csv-Dateien). Die Texte dieses Wikis sind vor allem für Personen gedacht, 
 die diese Verwaltungsaufgaben ausführen.
 
-Man kann eine Installation des IQB-Testcenters weitgehend anpassen. Begrüßungsnachrichten, Logo auf der Startseite und selbst der Name 
-kann an eigene Wünsche angepasst werden.
+Man kann eine Installation des IQB-Testcenters weitgehend anpassen. Begrüßungsnachrichten, Hintergrundfarbe, Logo auf der Startseite und selbst der Name der Anwendung kann an eigene Wünsche angepasst werden.
 
 **Durchführung von Tests oder Befragungen**
 
