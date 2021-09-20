@@ -29,7 +29,6 @@ Hier finden Sie eine Auflistung aller vom IQB zur Verfügung gestellten Videos.
 * Inhaltsverzeichnis: nein
 
 Link:
-
 https://box.hu-berlin.de/f/8bd6e578d5d94780b0b6/
 
 
