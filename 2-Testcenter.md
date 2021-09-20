@@ -1,4 +1,4 @@
-Das IQB-Testcenter ist eine Web-Anwendung für die Durchführung von Kompetenztests oder Befragungen. 
+Das IQB-Testcenter ist eine Webanwendung für die Durchführung von Kompetenztests oder Befragungen. 
 Nach der Installation auf einem Webserver wählt man diesen Server über seine Adresse an, d. h. man schreibt 
 dessen Internet-Adresse in die Adresszeile eines Internet-Browsers. Dadurch werden die Programmierungen geladen 
 und man sieht ein Formular zum Anmelden. Alle Daten für einen Test sind vorher auf dem Server zu speichern. 
@@ -14,7 +14,7 @@ Das IQB bietet folgende Video-Präsentationen bzgl. des Testcenters an:
 **Installation**
 
 Das IQB hat alle Programmierungen unter der Open Source-Lizenz [MIT](https://opensource.org/licenses/MIT) veröffentlicht und erleichtert die Installation durch ein sog. 
-Docker-Setup. Für die Installation muss man einen Server bereitstellen (Linux oder Windows), und dieser Server muss dann über 
+Docker-Setup. Für die Installation muss man einen Server bereitstellen (Linux oder Windows) und dieser Server muss dann über 
 eine Internet-Adresse erreichbar sein. Die Installation sollte erfahrenes IT-Fachpersonal durchführen. 
 Die Dokumentation hierzu setzt Wissen vor allem zur Virtualisierungssoftware Docker voraus. 
 Es ist weiterhin Wissen zu Datensicherheit nötig, denn sobald ein Server öffentlich verfügbar ist, müssen Maßnahmen 
@@ -24,9 +24,9 @@ gegen Angriffe durch Schadsoftware ergriffen werden. Das IQB ist bemüht, die In
 **Verwaltung der Tests**
 
 Nach der Installation ist zunächst ein Standard-Konto für die Verwaltung von Tests angelegt. 
-Außerdem ist ein Arbeitsbereich angelegt mit einem Beispieltest. Als erste Schritte sind über ein Verwaltungsportal die Testinhalte 
-(Aufgaben, Testabläufe usw., z. B. als XML-Dateien) in das Testcenter zu laden. Nach der Durchführung des Tests kann man über 
-dieses Verwaltungsportal die Ergebnisse herunterladen (Csv-Dateien). Die Texte dieses Wikis sind vor allem für Personen gedacht, 
+Außerdem ist ein Arbeitsbereich angelegt mit einem Beispieltest. Im ersten Schritt sind über ein Verwaltungsportal die Testinhalte 
+(Aufgaben, Testabläufe usw., z. B. als XML-Dateien) in das Testcenter zu laden. Nach der Durchführung des Tests, können über
+dieses Verwaltungsportal die Ergebnisse heruntergeladen werden (Csv-Dateien). Die Texte dieser Wiki sind vor allem für Personen gedacht, 
 die diese Verwaltungsaufgaben ausführen.
 
 Man kann eine Installation des IQB-Testcenters weitgehend anpassen. Begrüßungsnachrichten, Hintergrundfarbe, Logo auf der Startseite und selbst der Name der Anwendung kann an eigene Wünsche angepasst werden.
@@ -34,7 +34,7 @@ Man kann eine Installation des IQB-Testcenters weitgehend anpassen. Begrüßungs
 **Durchführung von Tests oder Befragungen**
 
 Durch Anwählen der Internet-Adresse des Testcenter-Servers erhält man ein Anmeldeformular. 
-Eine Testperson muss über Zugangsdaten verfügen, und es startet dann das für diese Person vorbereitete Testheft 
+Eine Testperson muss über Zugangsdaten verfügen und es startet dann das für diese Person vorbereitete Testheft 
 (d. h. die Abfolge von Aufgaben bzw. Fragen). Folgende besonderen Funktionen sind im IQB-Testcenter derzeit umgesetzt:
 
 * Verschiedene Varianten der Anmeldung: Anmeldung über einen Link, zweistufige Anmeldung zur Vereinfachung der Durchführung, 
@@ -59,7 +59,7 @@ enormen Vielfalt der Hardware (Tablet, Smartphone usw.) und Software (Apple, Lin
 Befragung so wie beabsichtigt funktioniert. Je nach Anforderung an den Test wird das auch nicht sinnvoll sein, z. B. wenn eine Mindestbreite 
 für den Bildschirm erforderlich ist.
 
-Das IQB bemüht sich, hier eine möglichst breite Palette an Systemen abzudecken. 
+Das IQB bemüht sich hier eine möglichst breite Palette an Systemen abzudecken. 
 Wenn man jedoch erfahren möchte, ob die Zielsysteme geeignet sind, kann man im IQB-Testcenter einen System-Check konfigurieren. 
 Dann können z. B. die verantwortlichen Lehrkräfte in der Vorbereitungsphase im Testcenter einen auf die speziellen Anforderungen des 
 Tests abgestimmten Check durchführen. Auch die Internetverbindung kann hierüber bewertet werden.
