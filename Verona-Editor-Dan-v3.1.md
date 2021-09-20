@@ -39,7 +39,7 @@ Zum Erstelllen einer Textbox für jeglichen Text (Aufgabenstellung, Stimulus, Fr
 2 Kopieren<br>
 2.1 Eigenschaften übertragen. Überträgt die Eigenschaften des ausgewählten Elements auf alle Elemente der Seite<br>
 2.2 Kopiere Element. Kopiert das ausgewählt Element in den Zwischenspeicher<br>
-2.3 Füge Element ein.Fügt das zwischengespeicherte Element ein.<br>
+2.3 Füge Element ein. Fügt das zwischengespeicherte Element ein.<br>
 2.4 Kopieren und wiedereinfügen. Kopiert das ausgewählte Element und fügt es direkt wieder ein<br>
 
 3 Elemente verschieben<br>
@@ -86,7 +86,7 @@ Nachdem ein Textelement auf der Seite platziert und markiert wurde, erscheint au
 
 ### Wiedergabe der Inhalte
 
-Die mit diesem Editor erstellten Aufgabenelemente können sowohl in einer Vorschau, als auch im finalen System zur Testdurchführung wiedergegeben werden. Damit die Inhalte dargestellt werden können, bedarf es eines bestimmten Players. Dieser muss zwingend zu diesem Editor passen. Für den Dan Editor muss der Player **Verona Dan Player** verwendet werden. Detailierte Informationen zu diesem Player finden Sie im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Verona-Player-Dan-v3.0).
+Die mit diesem Editor erstellten Aufgabenelemente können sowohl in einer Vorschau, als auch im finalen System zur Testdurchführung wiedergegeben werden. Damit die Inhalte dargestellt werden können, bedarf es eines bestimmten Players. Dieser muss zwingend zu diesem Editor passen. Für den Dan Editor muss der Player **Verona Dan-Player** verwendet werden. Detailierte Informationen zu diesem Player finden Sie im gleichnamigen [Einzeldokument](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Verona-Player-Dan-v3.0).
 
 ### IQB Konventionen
 
