@@ -5,8 +5,7 @@ Eine CSV-Datei ist vorwiegend als Datentransportmittel gedacht und ist daher nur
 Daher ist es sinnvoll diese CSV-Datei in eine entsprechende Tabelle zu überführen. Damit erhöht sich die Lesbarkeit deutlich und macht 
 die Auswertung zudem deutlich weniger fehleranfällig. Das IQB bietet zur Tabellenkonvertierung ein kleines Tool mit dem Namen: 
 **itc-Toolbox** für Windows an. Dieses ist frei verfügbar und kann von Anwender\*innen genutzt werden. Sie können das 
-Programm über die IQB-Website herunterladen:<br>
-https://www.iqb.hu-berlin.de/institut/ab/it/itc-ToolBox
+Programm über die IQB-Website herunterladen: https://www.iqb.hu-berlin.de/institut/ab/it/itc-ToolBox
 
 Nach dem Öffnen des Programms stehen folgende Optionen zur Auswahl:
 
