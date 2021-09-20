@@ -1,8 +1,8 @@
-In Csv-Dateien, die aus dem IQB-Testcenter heruntergeladen werden, sind Werte in einer bestimmten Art und Weise aufgelistet und voneinander abgegrenzt. Die Abgrenzung erfolgt mittels
+In CSV-Dateien, die aus dem IQB-Testcenter heruntergeladen werden, sind Werte in einer bestimmten Art und Weise aufgelistet und voneinander abgegrenzt. Die Abgrenzung erfolgt mittels
 Semikolon, Hochkommata und Komma. Tabellenkalkulationsprogramme, wie bspw. Excel, können dieses Format lesen und erkennen über die 
 entsprechende Zeichensetzung, welche Werte bspw. in den Tabellenkopf, in eine bestimmte Zeile oder Spalte gehören. 
-Eine Csv-Datei ist vorwiegend als Werteransportmittel gedacht und ist daher nur schlecht für den Menschen lesbar. 
-Daher ist es sinnvoll diese Csv-Datei in eine entsprechende Tabelle zu überführen. Damit erhöht sich die Lesbarkeit deutlich und macht 
+Eine CSV-Datei ist vorwiegend als Datentransportmittel gedacht und ist daher nur schlecht für den Menschen lesbar. 
+Daher ist es sinnvoll diese CSV-Datei in eine entsprechende Tabelle zu überführen. Damit erhöht sich die Lesbarkeit deutlich und macht 
 die Auswertung zudem deutlich weniger fehleranfällig. Das IQB bietet zur Tabellenkonvertierung ein kleines Tool mit dem Namen: 
 **ITC-Toolbox** für Windows an. Dieses ist frei verfügbar und kann von Anwender\*innen genutzt werden. Sie können das 
 Programm über die IQB-Website herunterladen:<br>
@@ -12,27 +12,17 @@ Nach dem Öffnen des Programms stehen folgende Optionen zur Auswahl:
 
 * Booklet-Xlsx
 * Login-Xlsx
-* SysCheck csv- > xlsx
-* Antworten und Logs csv -> xlsx
+* SysCheck CSV- > xlsx
+* Antworten und Logs CSV -> xlsx
 
-Mittels des letzten Punktes können Csv-Dateien in Exceldateien (xlsx-Dateien) konvertiert werden. 
+Mittels des letzten Punktes können CSV-Dateien in Exceldateien (xlsx-Dateien) konvertiert werden. 
 Wenn Sie zuvor heruntergeladenen Antworten und Logs eines Probanden in ein Xlsx-Format konvertieren möchten, 
-betätigen Sie einfach den Button: *Antworten und Logs csv -> xlsx*. Anschließend wählen Sie den Ort aus an welchem sich die 
+betätigen Sie einfach den Button: *Antworten und Logs CSV -> xlsx*. Anschließend wählen Sie den Ort aus an welchem sich die 
 Dateien befinden und wählen einen Namen und einen Speicherort für die zu generierende Excel-Tabelle aus. 
 
 Wie sind die Inhalte in diesen 2 Tabellen zu deuten?
 
 ### Tabelle Anworten
-
-```yaml
-Dokumentstatus: Entwurf (Tobias Huste)
-Stand: 27.03.2021
-Prio: high
-todo:
-  - Die Tabellenwerte entstammen einem alten Text auf GitHub. Nach Download einer 
-    Antwort-/ und Logdatei vom Testcenter und Konvertierung in Excel
-    haben die Spalten andere Namen als die in der Tbl aufgeführten. Sind diese Angaben nachfolgend sicher noch gültig??? 
-```
 
 | Spaltenbezeichnung | Bedeutung |
 | :------------- | :---------- |
@@ -46,16 +36,6 @@ Die Zeilen dieser Tabelle sind nach ID sortiert. Sollte eine Testperson den Test
 
 
 ### Tabelle Logs
-
-```yaml
-Dokumentstatus: Entwurf (Tobias Huste)
-Stand: 21.03.2021
-Prio: high
-todo:
-  - Die Tabellenwerte entstammen einem alten Text auf GitHub. 
-    Nach Download einer Antwort-/ und Logdatei vom Testcenter und Konvertierung in Excel
-    haben die Spalten andere Namen als die in der Tbl aufgeführten. Sind die nachfolgenden Angaben sicher noch gültig?
-```
 
 Für die weitere Beurteilung der Antworten schickt das IQB-Testcenter eine größere 
 Menge zeitpunktbezogener Daten, sog. Log-Daten. Hierbei wird stets ein Zeitstempel 
