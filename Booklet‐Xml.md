@@ -92,6 +92,12 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 </Testlet>
 ```
 
+Ein _Testlet_ ist eine Gruppe von Units mit gemeinsamen Restriktionen, beispielsweise einer gemeinsamen Zeitbegrenzung. _Testlets_ können auch rekursiv geschachtelt werden, mit anderen Worten: Ein Testlet kann weitere Testlets enthalten. 
+
+Die Testlets der obersten Ebene werden auch Test_blöcke_ genannt.
+
+Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignoriert, sofern diese ebenfalls eine Zeitbegrezung haben.
+
 <table>
 
 <tr>
