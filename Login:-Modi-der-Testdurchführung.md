@@ -2,8 +2,6 @@ Bei der Definition der Anmeldung zur Durchführung eines Tests können verschied
 es wird nur ein Modus für eine spezielle Testperson festgelegt. Verschiedene Anmeldungen können also mit denselben Testheften zu 
 unterschiedlichem Verhalten führen.
 
----
-
 ### Wo wird das festgelegt?
 
 Die Festlegung erfolgt in der Testtaker-Xml im Element `Login` im Attribut `mode`:
@@ -35,7 +33,7 @@ Die Festlegung erfolgt in der Testtaker-Xml im Element `Login` im Attribut `mode
 
 | Modus | Erläuterung |
 | ----- | -------- |
-| run-hot-return | Es wird angenommen, dass die finale Testperson den Test durchführt. Alle Beschränkungen der Testheftdefinition sind aktiv. Die Testperson kann bei einem Browserabsturz oder halt später zurückkehren und erhält alle gegebenen Antworten wieder angezeigt. |
+| run-hot-return | Es wird angenommen, dass die finale Testperson den Test durchführt. Alle Beschränkungen der Testheftdefinition sind aktiv. Die Testperson kann bei einem Browserabsturz oder später zurückkehren und erhält alle gegebenen Antworten wieder angezeigt. |
 | run-hot-restart | Wie oben, nur dass bei einer erneuten Anmeldung die vorherigen Daten nicht geladen werden. Statt dessen wird eine neue Person angenommen und die Antworten unter einer neuen Kennung gespeichert. Dadurch ist es möglich, dieselben Zugangsdaten an viele Menschen zu schicken (z. B. bei Befragungen einer nicht genau bekannten Gruppe). |
 | run-trial | Zum Ausprobieren: Viele Beschränkungen gelten (s. u.). |
 | run-review | Zum Ausprobieren: Einige Beschränkungen gelten nicht (s. u.). |
