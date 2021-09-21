@@ -16,7 +16,6 @@
 > Vorführung der IQB Testsysteme und wie diese zusammenwirken
 
 </td></tr>
-<tr>
 <td>
 
 **Format:**
@@ -28,7 +27,7 @@
 > techn. Niveau: niedrig<br>
 > Dauer: 11:14 [h]:[min]
 
-</td></tr>
+</td>
 <tr>
 <td>
 
