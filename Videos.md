@@ -7,9 +7,6 @@
 ### <a name="Allgemein"></a>T B A &nbsp;&nbsp; A L L G E M E I N
 
 </th>
-<td>
-jjhjhjhjh
-</td>
 </tr>
 <tr>
 <td>
@@ -17,7 +14,7 @@ jjhjhjhjh
 **Inhalt:**
 
 > Vorführung der IQB Testsysteme und wie diese zusammenwirken
-
+<td></td>
 </td></tr>
 <td>
 
