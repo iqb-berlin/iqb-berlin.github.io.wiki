@@ -4,7 +4,7 @@
 <tr>
 <th align=left width=1000>
 
-### <a name="TS"></a>ALLGEMEINER UEBERBLICK
+### ALLGEMEINER UEBERBLICK
 
 </th>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <th align=left width=1000>
 
-### <a name="TS"></a>A U F G A B E N E N T W U R F &nbsp;&nbsp; M I T &nbsp;&nbsp; D E M &nbsp;&nbsp; T E S T S T U D I O
+### AUFGABENENTWRUF MIT DEM TESTSTUDIO
 
 </th>
 </tr>
