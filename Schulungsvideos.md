@@ -11,8 +11,11 @@
 
 **Inhalt:**
 
+Teil 1:
 > Aufgabenentwurf mit dem Teststudio<br>
-> Bearbeitung der erzeugten Testdateien<br>
+> Bearbeitung der erzeugten Testdateien
+
+Teil 2:
 > Laden der Testdateien in das Testcenter<br>
 > Testdurchführung mit dem Testcenter<br>
 > Auswertung des Tests
