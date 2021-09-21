@@ -2,7 +2,7 @@
 
 <table border=1>
 <tr>
-<th align=left>
+<th align=left width=500>
 
 ### <a name="Allgemein"></a>T B A &nbsp;&nbsp; A L L G E M E I N
 
@@ -14,7 +14,7 @@
 **Inhalt:**
 
 > Vorführung der IQB Testsysteme und wie diese zusammenwirken
-<td></td>
+
 </td></tr>
 <td>
 
@@ -33,7 +33,7 @@
 
 **Stand:**
 
-> * Mai 2021
+> Mai 2021
 
 </td></tr>
 <tr>
