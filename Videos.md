@@ -2,7 +2,7 @@
 
 <table border=1>
 <tr>
-<th align=left>
+<th align=center>
 
 ### <a name="Allgemein"></a>T B A  A L L G E M E I N
 
