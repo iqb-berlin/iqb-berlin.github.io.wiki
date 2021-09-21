@@ -55,14 +55,14 @@
 <tr>
 <th align=left width=1000>
 
-## <a name="TS"></a>T E S T S T U D I O
+### <a name="TS"></a>T E S T S T U D I O
 
 </th>
 </tr>
 <tr>
 <td>
 
-### Überblick Teststudio
+#### Überblick Teststudio
 
 </td></tr>
 <tr>
@@ -105,7 +105,7 @@
 <tr>
 <td>
 
-### Aufgabenentwurf mit dem Teststudio
+#### Aufgabenentwurf mit dem Teststudio
 
 </td></tr>
 <tr>
