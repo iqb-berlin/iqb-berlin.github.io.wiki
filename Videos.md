@@ -10,15 +10,15 @@
 </tr>
 <tr>
 <td>
-
 **Inhalt:**
-
-> Vorführung der IQB Testsysteme und wie diese zusammenwirken
-
 </td>
 <td>
-
+> Vorführung der IQB Testsysteme und wie diese zusammenwirken
+</td></tr>
+<tr>
+<td>
 **Format:**
+</td>
 
 > 4:3<br>
 > UT: nein<br>
