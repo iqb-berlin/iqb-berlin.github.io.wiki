@@ -55,16 +55,10 @@
 <tr>
 <th align=center width=1000>
 
-### <a name="TS"></a>T E S T S T U D I O
+### <a name="TS"></a>U E B E R B L I C K &nbsp;&nbsp; T E S T S T U D I O
 
 </th>
 </tr>
-<tr>
-<td align=center>
-
-#### Überblick Teststudio
-
-</td></tr>
 <tr>
 <td>
 
@@ -102,12 +96,18 @@
 
 </td>
 </tr>
+
+</table>
+
+
+<table border=1>
 <tr>
-<td>
+<th align=center width=1000>
 
-#### Aufgabenentwurf mit dem Teststudio
+### <a name="TS"></a>A U F G A B E N E N T W U R F &nbsp;&nbsp; M I T &nbsp;&nbsp; D E M &nbsp;&nbsp; T E S T S T U D I O
 
-</td></tr>
+</th>
+</tr>
 <tr>
 <td>
 
@@ -146,6 +146,4 @@
 
 </td>
 </tr>
-
-
 </table>
