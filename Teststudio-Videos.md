@@ -4,7 +4,7 @@
 <tr>
 <th align=left width=1000>
 
-### <a name="TS"></a>U E B E R B L I C K &nbsp;&nbsp; T E S T S T U D I O
+### <a name="TS"></a>Überblick Teststudio
 
 </th>
 </tr>
