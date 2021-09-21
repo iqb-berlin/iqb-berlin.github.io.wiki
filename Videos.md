@@ -21,8 +21,7 @@
 
 **Format:**
 
-> 4:3
-
+> 4:3<br>
 > UT: nein
 > Inhaltsverzeichnis: nein
 > Kategorie: Information
