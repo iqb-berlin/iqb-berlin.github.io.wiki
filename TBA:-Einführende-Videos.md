@@ -4,7 +4,7 @@
 <tr>
 <th align=left width=1000>
 
-### Die IQB Testsysteme
+### DIE IQB TESTSYSTEME
 
 </th>
 </tr>
