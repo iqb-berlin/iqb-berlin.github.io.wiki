@@ -22,10 +22,10 @@
 **Format:**
 
 > 4:3<br>
-> UT: nein
-> Inhaltsverzeichnis: nein
-> Kategorie: Information
-> techn. Niveau: niedrig
+> UT: nein<br>
+> Inhaltsverzeichnis: nein<br>
+> Kategorie: Information<br>
+> techn. Niveau: niedrig<br>
 > Dauer: 11:14 [h]:[min]
 
 </td></tr>
