@@ -13,7 +13,7 @@
 
 **Inhalt:**
 
-> Vorführung der IQB Testsysteme und wie diese zusammenwirken
+> Vorführung der IQB Testsysteme und deren Zusammenwirken
 
 </td></tr>
 <td>
@@ -60,7 +60,7 @@
 </th>
 </tr>
 <tr>
-<td>
+<td align=center>
 
 #### Überblick Teststudio
 
