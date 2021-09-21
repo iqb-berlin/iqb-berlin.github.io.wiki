@@ -13,7 +13,7 @@
 
 **Inhalt:**
 
-> * Vorführung der IQB Testsysteme und wie diese zusammenwirken
+> Vorführung der IQB Testsysteme und wie diese zusammenwirken
 
 </td></tr>
 <tr>
@@ -22,11 +22,11 @@
 **Format:**
 
 > * 4:3
-> * UT: nein
-> * Inhaltsverzeichnis: nein
-> * Kategorie: Information
-> * techn. Niveau: niedrig
-> * Dauer: 11:14 [h]:[min]
+> UT: nein
+> Inhaltsverzeichnis: nein
+> Kategorie: Information
+> techn. Niveau: niedrig
+> Dauer: 11:14 [h]:[min]
 
 </td></tr>
 <tr>
@@ -34,7 +34,7 @@
 
 **Stand:**
 
-> * Mai 2021
+> Mai 2021
 
 </td></tr>
 <tr>
