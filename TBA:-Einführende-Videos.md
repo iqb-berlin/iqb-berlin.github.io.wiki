@@ -24,7 +24,7 @@
 > UT: nein<br>
 > Inhaltsverzeichnis: nein<br>
 > Kategorie: Einführung<br>
-> Sprache: D
+> Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
 > Dauer: 11:14 [h]:[min]
 
@@ -76,7 +76,7 @@
 > UT: nein<br>
 > Inhaltsverzeichnis: nein<br>
 > Kategorie: Information<br>
-> Sprache: D
+> Sprache: Deutsch<br>
 > techn. Niveau: mittel<br>
 > Dauer: 19:27 [h]:[min]
 
