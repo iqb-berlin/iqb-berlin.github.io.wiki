@@ -8,15 +8,13 @@
 </th>    
 </tr>
 <tr>
-<td>
 
 **Inhalt:**
 
 > Vorführung der IQB Testsysteme und wie diese zusammenwirken
 
-</td></tr>
+</tr>
 <tr>
-<td>
 
 **Format:**
 
@@ -28,23 +26,20 @@
 > techn. Niveau: niedrig<br>
 > Dauer: 11:14 [h]:[min]
 
-</td></tr>
+</tr>
 <tr>
-<td>
 
 **Stand:**
 
 > Mai 2021
 
-</td></tr>
+</tr>
 <tr>
-<td>
 
 **Link:**
 
 > https://box.hu-berlin.de/f/8bd6e578d5d94780b0b6/
 
-</td>
 </tr>
 
 </table>
