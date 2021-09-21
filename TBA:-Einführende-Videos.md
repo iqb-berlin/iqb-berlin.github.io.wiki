@@ -4,7 +4,7 @@
 <tr>
 <th align=left width=1000>
 
-### DIE IQB TESTSYSTEME
+### Die IQB Testsysteme
 
 </th>
 </tr>
@@ -23,7 +23,7 @@
 > 4:3<br>
 > UT: nein<br>
 > Inhaltsverzeichnis: nein<br>
-> Kategorie: Information<br>
+> Kategorie: Einführung<br>
 > techn. Niveau: niedrig<br>
 > Dauer: 11:14 [h]:[min]
 
