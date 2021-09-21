@@ -2,7 +2,7 @@
 
 <table border=1>
 <tr>
-<th align=center width=1000>
+<th align=left width=1000>
 
 ### <a name="Allgemein"></a>T B A &nbsp;&nbsp; A L L G E M E I N
 
@@ -53,7 +53,7 @@
 
 <table border=1>
 <tr>
-<th align=center width=1000>
+<th align=left width=1000>
 
 ### <a name="TS"></a>U E B E R B L I C K &nbsp;&nbsp; T E S T S T U D I O
 
@@ -102,7 +102,7 @@
 
 <table border=1>
 <tr>
-<th align=center width=1000>
+<th align=left width=1000>
 
 ### <a name="TS"></a>A U F G A B E N E N T W U R F &nbsp;&nbsp; M I T &nbsp;&nbsp; D E M &nbsp;&nbsp; T E S T S T U D I O
 
