@@ -4,7 +4,7 @@
 <tr>
 <th align=center>
 
-### <a name="Allgemein"></a>T B A&nbspA L L G E M E I N
+### <a name="Allgemein"></a>T B A&nbsp;A L L G E M E I N
 
 </th>    
 </tr>
