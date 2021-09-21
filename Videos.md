@@ -4,8 +4,7 @@
 <tr>
 <th align=center>
 
-### <a name="Allgemein"></a>T B A &nbsp;&nbsp; A L L G E M E I N &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
+### <a name="Allgemein"></a>T B A &nbsp;&nbsp; A L L G E M E I N
 </th>    
 </tr>
 <tr>
@@ -19,7 +18,8 @@
 <tr>
 <td>
 
-**Format:**
+**Format:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 > 4:3<br>
 > UT: nein<br>
