@@ -2,7 +2,7 @@
 <tr>
 <th align=left width=1000>
 
-### AUFGABENENTWURF MIT DEM TESTSTUDIO
+### Vom Entwurf zur Testdurchführung
 
 </th>
 </tr>
@@ -13,6 +13,9 @@
 
 > Aufgabenentwurf mit dem Teststudio
 > Bearbeitung der erzeugten Testdateien
+> Laden der Testdateien in das Testcenter
+> Testdurchführung mit dem Testcenter
+> Auswertung des Tests
 
 </td></tr>
 <td>
@@ -23,8 +26,10 @@
 > UT: ja<br>
 > Inhaltsverzeichnis: ja<br>
 > Kategorie: Schulung<br>
+> Sprache: Deutsch<br>
 > techn. Niveau: mittel<br>
-> Dauer: 41:29 [h]:[min]
+> Dauer Teil 1: 41:29 [h]:[min]<br>
+> Dauer Teil 2: in Arbeit [h]:[min]
 
 </td></tr>
 <tr>
