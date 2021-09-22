@@ -84,7 +84,7 @@
 
 **Stand:**
 
-> Juli 2021
+> Juli 2020
 
 </td></tr>
 <tr>
