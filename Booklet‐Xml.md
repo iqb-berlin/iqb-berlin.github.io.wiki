@@ -9,7 +9,7 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 > **Die in der Xml-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die Booklet.xml ist [hier](https://github.com/iqb-berlin/testcenter-backend/blob/master/definitions/vo_Booklet.xsd) ersichtlich.**
 
-Nachfolgend werden einige Attribute und deren Bedeutung beschrieben. Es gibt noch mehr zusätzliche Attribute die den einzelnen Elementen zugeordnet werden können. Eine Liste aller verfügbaren Attribute eines Elementes finden Sie weiter unten.
+Nachfolgend werden die Attribute und deren Bedeutung beschrieben. Die Zuordnung der Attribute erfolgt nach Element.
 
 ### <a name="Attr_Daten"></a>Attribute und Daten
 
@@ -64,11 +64,23 @@ Nachfolgend werden einige Attribute und deren Bedeutung beschrieben. Es gibt noc
     <td>Attribut</td>
     <td>Frei wählbarer Wert zur Bezeichnung der Unit.</td>
 </tr>
+<tr>
+    <td>Unit:</td>
+    <td>labelshort</td>
+    <td>Attribut</td>
+    <td>Frei wählbarer Wert zur Bezeichnung der Navigationsleiste im Testcenter.</td>
+</tr>
+<tr>
+    <td>Unit:</td>
+    <td>alias</td>
+    <td>Attribut</td>
+    <td></td>
+</tr>
 
 </table>
 
 ```xml
-<Unit id="Unit_Start" label="Beispielhafte Startseite" />
+<Unit id="Unit_Start" label="Beispielhafte Startseite" labelshort="1" alias=""/>
 ```
 
 <table>
@@ -103,18 +115,21 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 <table>
 
 <tr>
+	<td>Restrictions:</td>
     <td>CodeToEnter:</td>
     <td>code</td>
     <td>Attribut</td>
     <td>Frei wählbarer Code.</td>
 </tr>
 <tr>
+	<td>Restrictions:</td>
     <td>CodeToEnter:</td>
     <td>>xxx<</td>
     <td>Datum</td>
     <td>Frei wählbarer Text. Wird als Text zur Codeeingabe angegeben.</td>
 </tr>
 <tr>
+	<td>Restrictions:</td>
     <td>TimeMax:</td>
     <td>minutes</td>
     <td>Attribut</td>
