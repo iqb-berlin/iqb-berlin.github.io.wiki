@@ -8,7 +8,9 @@
 Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
 > **Die in der Xml-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die Booklet.xml ist [hier](https://github.com/iqb-berlin/testcenter-backend/blob/master/definitions/vo_Booklet.xsd) ersichtlich.**
- 
+
+Nachfolgend werden einige Attribute und deren Bedeutung beschrieben. Es gibt noch mehr zusätzliche Attribute die den einzelnen Elementen zugeordnet werden können. Eine Liste aller verfügbaren Attribute eines Elementes finden Sie weiter unten.
+
 ### <a name="Attr_Daten"></a>Attribute und Daten
 
 `METADATA`
