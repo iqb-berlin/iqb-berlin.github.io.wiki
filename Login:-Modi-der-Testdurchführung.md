@@ -37,7 +37,7 @@ Die Festlegung erfolgt in der Testtaker-Xml im Element `Login` im Attribut `mode
 | run-hot-restart | Wie oben, nur dass bei einer erneuten Anmeldung die vorherigen Daten nicht geladen werden. Statt dessen wird eine neue Person angenommen und die Antworten unter einer neuen Kennung gespeichert. Dadurch ist es möglich, dieselben Zugangsdaten an viele Menschen zu schicken (z. B. bei Befragungen einer nicht genau bekannten Gruppe). |
 | run-trial | Zum Ausprobieren: Viele Beschränkungen gelten (s. u.). |
 | run-review | Zum Ausprobieren: Einige Beschränkungen gelten nicht (s. u.). |
-| run-demo | Kein Speichern, keine Beschränkungen (s. u.). |
+| run-demo | Zum Ausprobieren: kein Speichern, keine Beschränkungen (s. u.). |
 | monitor-group | Reserviert zur Nutzung der Testleitungskonsole. |
 
 ---
