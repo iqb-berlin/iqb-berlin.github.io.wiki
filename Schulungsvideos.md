@@ -34,17 +34,16 @@ Teil 4:
 
 **Format:**
 
-Video Teil 1 - 4:<br>
 > 16:9<br>
 > UT: ja<br>
 > Inhaltsverzeichnis: ja<br>
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: mittel<br>
-> Dauer Teil 1: 15:37 [h]:[min]<br>
-> Dauer Teil 2: 29:21 [h]:[min]<br>
-> Dauer Teil 3: 33:30 [h]:[min]<br>
-> Dauer Teil 4: in Vorbereitung
+> Dauer Teil1: 15:37 [h]:[min]<br>
+> Dauer Teil2: 29:21 [h]:[min]<br>
+> Dauer Teil3: 33:30 [h]:[min]<br>
+> Dauer Teil4: in Vorbereitung
 
 </td></tr>
 <tr>
