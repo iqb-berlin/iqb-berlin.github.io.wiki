@@ -25,8 +25,8 @@ Teil 3:
 
 Teil 4:
 > Finale Testdurchführung mit dem Testcenter<br>
-> Auswertung des Tests
-> Durchführung System-Check
+> Auswertung des Tests<br>
+> Durchführung System-Check<br>
 > Zuschalten Testleitungskonsole
 
 </td></tr>
