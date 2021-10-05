@@ -34,15 +34,6 @@ Teil 4:
 
 **Format:**
 
-Einführungvideo:<br>
-> 4:3<br>
-> UT: nein<br>
-> Inhaltsverzeichnis: nein<br>
-> Kategorie: Einführung<br>
-> Sprache: Deutsch<br>
-> techn. Niveau: niedrig<br>
-> Dauer: 11:19 [h]:[min]
-
 Video Teil 1 - 4:<br>
 > 16:9<br>
 > UT: ja<br>
