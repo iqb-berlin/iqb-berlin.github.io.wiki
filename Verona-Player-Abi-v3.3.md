@@ -4,7 +4,7 @@ Stand: 29.06.2021
 todo: - Weiter mit Leben füllen!
       
 ```
-> **[Hier](https://github.com/iqb-berlin/verona-player-abi) der Link zum GitHub Repository.**<br>
+> **[Hier](https://github.com/iqb-berlin/verona-player-abi)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-player-abi/releases) finden Sie die letzten aktuellen Versionsstände.**
 
 ## Einbinden des Players in das Testcenter
