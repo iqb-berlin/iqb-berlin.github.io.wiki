@@ -1,4 +1,5 @@
-> **[Hier](https://github.com/iqb-berlin/verona-editor-plaintext) der Link zum GitHub Repository. Hier sind der aktuelle Versionsstand und weitere Informationen zu finden.**
+> **[Hier](https://github.com/iqb-berlin/verona-editor-plaintext)** der Link zum GitHub Repository.<br>
+> **[Hier](https://github.com/iqb-berlin/verona-editor-plaintext/releases)** finden Sie die letzten aktuellen Versionsstände.
 
 ## Erstellung der Aufgabenelemente
 
