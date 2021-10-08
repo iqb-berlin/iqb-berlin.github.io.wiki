@@ -1,4 +1,5 @@
-> **[Hier](https://github.com/iqb-berlin/verona-editor-dan)** der Link zum GitHub Repository.<br>
+> **[Hier](https://github.com/iqb-berlin/verona-editor-dan)** der Link zum GitHub Repository.
+
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan/releases)** finden Sie die letzten aktuellen Versionsstände.
 
 Die folgenden Videos werden direkt zum **Dan-Editor** angeboten:
