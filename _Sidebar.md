@@ -60,4 +60,4 @@
 > Auflistung aller IQB Schulungsvideos
 
 ### [Developer's Corner](Developer's-Corner)
-> Linksammlung für Entwickler:innen, Code-Richtlinien
+> Linksammlung, Code-Richtlinien
