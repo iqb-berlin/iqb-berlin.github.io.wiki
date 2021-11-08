@@ -12,4 +12,4 @@
 * Standard also erstmal die Annahme, dass es nur eine Componente diesen Namens gibt, dann kein Präfix
 * Wenn eine Componente mit gleichem Namen in der Anwendung/im Modul, dann kurzen Präfix setzen
 * Wenn später eine weitere Componente so einen Namen braucht, dann beide umbenennen!
-* Um ggf. bei Fehlermeldungen durch Tests die Component besser finden zu können, sollte in der *.spec.ts der Pfad mit im describe aufgenommen werden, also z. B. `describe('TestViewComponent', () => {`
+* Um ggf. bei Fehlermeldungen durch Tests die Component besser finden zu können, sollte in der *.spec.ts der Pfad mit im describe aufgenommen werden, also z. B. `describe('group-monitor test-session TestViewComponent', () => {`
