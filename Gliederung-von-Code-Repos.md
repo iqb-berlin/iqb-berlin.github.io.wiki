@@ -17,3 +17,5 @@
 ## Module
 
 * Hauptzweige der UI (entspr. Routing) sollten in extra Module gelegt und (ggf. später) lazy geloaded werden
+* Die Struktur der Module sollte soweit möglich dem Routing folgen, also Sub-Navigation liegt unterhalb.
+* Gemeinsam genutzte Services/Guards/Dialoge usw. sollten von der Root des Moduls abgehen, ggf. in separaten Foldern `services`, `routing`, `dialogs`, `shared-components` usw.
