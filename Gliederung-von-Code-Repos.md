@@ -1,3 +1,7 @@
+```yaml
+Dokumentstatus: Draft (MM)
+Stand: 8.11.2021     
+```
 # Angular
 
 ## UI-Componenten
