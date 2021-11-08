@@ -58,6 +58,3 @@
 
 ### [Videos](Videos)
 > Auflistung aller IQB Schulungsvideos
-
-### [Developer's Corner](Developer's-Corner)
-> Linksammlung, Code-Richtlinien
