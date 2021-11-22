@@ -126,7 +126,7 @@ Dies kann notwendig sein, wenn Standardtitel, Eingabeaufforderungen oder Erklär
 ...
 </CustomTexts>
 ```
-Hier wird nun also der Text für den "Test beenden" Button in den Text: "Test beenden" geändert. Außerdem wird der Text: "Bitte wählen" für die Booklet-Auswahl-Anzeige festgelegt.
+Hier wird nun also der Text für den "Test beenden"-Button in den Text: "Test beenden" geändert. Außerdem wird der Text: "Bitte wählen" für die Booklet-Auswahl-Anzeige festgelegt.
 
 Innerhalb des **Testcenters** kann auch ein System-Check durchgeführt werden. Auch Texte innerhalb dieses System-Checks können auf die gleichen Weise individualisiert werden. Dazu nachfolgend ein Bsp.:
 
