@@ -117,25 +117,29 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 ### <a name ="CustomText"></a>Custom Text Konfigurationen
 
 Diese Anwendung ermöglicht es zur Laufzeit Änderungen an Texten durchzuführen. 
-Dies kann notwendig sein, wenn Standardtitel, Eingabeauffforderungen oder Erklärungen nicht zur spezifischen Umgebung, 
-in welcher das **Testcenter** ausgeführt wird, passen. Alle möglichen `CustomText` Attribute sind in einer Konfigurationsdatei deklariert, 
-die das **Testcenter** ausliest. Daher können auch nur CustomText Attribute verwendet werden, die in dieser Datei 
-deklariert sind. Eine Übersicht der verfügbaren Attribute und deren Bedeutung entnehmen Sie bitte der Liste weiter unten. 
-Nach dem Attribut kann dann ein frei gewählter Text angegeben werden. 
-In dem unteren Code würde nun der Titel der Hauptwanwendung (Attribut: app_title) wie folgt lauten: "Titel der Anwendung". 
-CustomText kann in der Login.xml (Testtakers.xml) oder im Systemcheck konfiguriert werden.
+Dies kann notwendig sein, wenn Standardtitel, Eingabeauffforderungen oder Erklärungen nicht zur spezifischen Umgebung, in welcher das **Testcenter** ausgeführt wird, passen. Welche Textteile innerhalb des **Testcenters** ersetzt werden sollen, wird mit dem Attribut: `key` festgelegt. Dazu werden dem Attribut: `key` definierte Atributwerte zugewiesen. Die möglichen Attributwerte entnehmen Sie bitte der Tabelle weiter unten. Nach Festlegung welcher Text innerhalb des **Testcenters** verändert werden soll, kann der gewünschte Text dann als Datum angegeben werden. Nachfolgend ein Bsp..
 
-Nachfolgend sind die benötigten Strukturen für `CustomCheck` aufgeführt:
+```xml
+<CustomTexts>
+    <CustomText key="login_testEndButtonText">Test beenden</CustomText>
+    <CustomText key="login_bookletSelectPrompt">Bitte wählen</CustomText>
+...
+</CustomTexts>
+```
+Hier wird nun also der Text für den "Test beenden" Button in den Text: "Test beenden" geändert. Außerdem wird der Text: "Bitte wählen" für die Booklet-Auswahl-Anzeige festgelegt.
+
+Mithilfe des **Testcenters** kann auch ein System-Check durchgeführt werden. Auch Texte innerhalb dieses System-Checks können auf die gleichen Weise individualisiert werden. Dazu nachfolgend ein Bsp.:
 
 ```xml
 <Config>
     <UploadSpeed ...
     <DownloadSpeed ...
-    <CustomText key="syscheck_questionsintro">...</CustomText>
-    <CustomText key="app_intro1">...</CustomText>
+    <CustomText key="syscheck_questionsintro">"Bitte beantworten Sie alle Fragen"</CustomText>
+    <CustomText key="app_intro1">"Willkommen zu diesem System-Check"</CustomText>
 ...
 </Config>
 ```
+Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt werden. Einmal der Text auf der System-Check eigenen Frageseite und des Weiteren der Text innerhalb der Einführungsseite des System-Checks.
 
 ---
 
