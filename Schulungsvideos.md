@@ -114,6 +114,55 @@ Teil 4:
 </tr>
 </table>
 
+<table border=1>
+<tr>
+<th align=left width=1000>
+
+### Aspect-Editor
+
+</th>
+</tr>
+<tr>
+<td>
+
+**Inhalt:**
+
+> Einführung in den Aspect-Editor<br>
+> Grundsätzliche Funktionen und einfache Elemente
+
+</td></tr>
+<td>
+
+**Format:**
+
+> 16:9<br>
+> UT: nein<br>
+> Inhaltsverzeichnis: ja<br>
+> Kategorie: Schulung<br>
+> Sprache: Deutsch<br>
+> techn. Niveau: niedrig<br>
+> Dauer: 42:00 [h]:[min]<br>
+
+</td></tr>
+<tr>
+<td>
+
+**Stand:**
+
+> Dezember 2021
+
+</td></tr>
+<tr>
+<td>
+
+**Link:**
+
+> https://moodle.hu-berlin.de/course/view.php?id=107227
+
+</td>
+</tr>
+</table>
+
 <!--###############################################################################################################-->
 
 <table border=1>
