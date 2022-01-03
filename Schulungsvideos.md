@@ -128,7 +128,8 @@ Teil 4:
 **Inhalt:**
 
 > Einführung in den Aspect-Editor<br>
-> Grundsätzliche Funktionen und einfache Elemente
+* Grundlegende Funktionen und Bedienung des Editors
+* Aufbau einer Beispielaufgabe mit häufig eingesetzten Elementen
 
 </td></tr>
 <td>
