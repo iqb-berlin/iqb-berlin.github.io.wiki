@@ -5,7 +5,7 @@
   </tr>
 </table>
 
-## <a name="Allgem"></a>Allgemeine
+## <a name="Allgem"></a>Allgemeines
 
 In Deutschland gibt es für internationale (z. B. PISA) und einheitliche nationale 
 Erhebungen (z. B. Bildungstrend) jeweils zentrale Einrichtungen oder Firmen zur 
