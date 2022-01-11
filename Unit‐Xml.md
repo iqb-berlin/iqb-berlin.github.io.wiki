@@ -1,7 +1,3 @@
-#### Attribute und Daten UNIT.xml
-
-`UNIT`
-
 <table>
 
 <tr>
