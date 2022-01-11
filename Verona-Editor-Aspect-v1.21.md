@@ -15,13 +15,16 @@ Einführende Videos zum Aspect Editor sind [hier](https://github.com/iqb-berlin/
 ### Aufbau
 
 Der Editor ist wie folgt aufgebaut:
+
 **Mitte:** Leinwand, auch genannt Abschnitt
 * hier erfolgt die Anordnung der Aufgabenelemente, auch genannt Items
 * die Anordnung kann dabei dynamisch oder auch statisch erfolgen
+
 **Links:** Elemente oder auch Items
 * Auswahl aller von diesem Editor zur Verfügung gestellten Items
 * Aufteilung der Items nach Funktionalität oder auch Einsatzhäufigkeit
 Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthält Elemente die etwas spezieller sind und weniger häufig zur Anwendung kommen
+
 **Rechts:** Eigenschaften/ Einstellungen zu den Items
 * Aufführung der Item-Parameter
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Items
