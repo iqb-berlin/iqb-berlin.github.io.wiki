@@ -41,3 +41,4 @@
   <DefinitionRef player="IQBVisualUnitPlayerV2">ER513.voud</DefinitionRef>
 </Unit>
 ```
+Die [Spezifikation](https://github.com/iqb-berlin/testcenter-backend/blob/master/definitions/vo_Unit.xsd) sieht die Möglichkeit vor, die Daten der Unitdefinition nicht als externe Datei, sondern in einem XML-Element `Definition` zu hinterlegen, das dann `DefinitionRef` ersetzt. Das mag bei kleinen Unitdefintionen ausreichen.
