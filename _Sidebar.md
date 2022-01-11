@@ -42,10 +42,10 @@
 [Newsletter-Archiv](Newsletter-Archiv)<br>
 [Testtaker‐Xml](Testtaker‐Xml)<br>
 [Unit‐Xml](Unit‐Xml)<br>
-[Verona Editor Aspect XXX](Verona-Editor-Aspect-XXX)<br>
+[Verona Editor Aspect v1.21](Verona-Editor-Aspect-v1.21)<br>
 [Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
-[Verona Player Aspect XXX](Verona-Player-Aspect-XXX)<br>
+[Verona Player Aspect v1.15](Verona-Player-Aspect-v1.15)<br>
 [Verona Player Dan v3.0](Verona-Player-Dan-v3.0)<br>
 [Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
 [Verona Player Simple v1.1](Verona-Player-Simple-v1.1)<br>
