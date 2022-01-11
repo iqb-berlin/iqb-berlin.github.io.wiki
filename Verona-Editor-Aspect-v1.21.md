@@ -30,19 +30,7 @@ Der Editor ist wie folgt aufgebaut:
 Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthält Elemente die etwas spezieller sind und weniger häufig zur Anwendung kommen
 
 **Rechts:** Eigenschaften/ Einstellungen zu den Items
-* Aufführung der Item-Parameter
-* Grundlegende Funktionen wie Duplizieren und Löschen eines Items
-
-
-### Dynamisch vs statisch
-
-### Grid Layout
-
-### Aufteilung einer Aufgabe
-e etwas spezieller sind und weniger häufig zur Anwendung kommen
-
-**Rechts:** Eigenschaften/ Einstellungen zu den Items
-* Aufführung der Item-Parameter
+* Aufführung der Item-Parameter, aufgeteilt in Funktionen (Verhalten, Positionierung Layout) 
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Items
 
 
