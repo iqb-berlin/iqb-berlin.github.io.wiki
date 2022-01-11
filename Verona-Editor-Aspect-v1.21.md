@@ -12,6 +12,10 @@ Einführende Videos zum Aspect Editor sind [hier](https://github.com/iqb-berlin/
 
 **Diese Beschreibung basiert auf der Editorversion v1.21.**
 
+## Überblick
+
+Hier soll ein grundlegender Überblick über den Editor verschafft werden.
+
 ### Aufbau
 
 Der Editor ist wie folgt aufgebaut:
@@ -24,6 +28,18 @@ Der Editor ist wie folgt aufgebaut:
 * Auswahl aller von diesem Editor zur Verfügung gestellten Items
 * Aufteilung der Items nach Funktionalität oder auch Einsatzhäufigkeit
 Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthält Elemente die etwas spezieller sind und weniger häufig zur Anwendung kommen
+
+**Rechts:** Eigenschaften/ Einstellungen zu den Items
+* Aufführung der Item-Parameter
+* Grundlegende Funktionen wie Duplizieren und Löschen eines Items
+
+
+### Dynamisch vs statisch
+
+### Grid Layout
+
+### Aufteilung einer Aufgabe
+e etwas spezieller sind und weniger häufig zur Anwendung kommen
 
 **Rechts:** Eigenschaften/ Einstellungen zu den Items
 * Aufführung der Item-Parameter
