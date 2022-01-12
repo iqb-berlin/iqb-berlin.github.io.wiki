@@ -14,7 +14,7 @@ Hier soll ein grundlegender Überblick über den Editor verschafft werden.
 
 ### Aufbau
 
-&nbsp;Der Editor ist wie folgt aufgebaut:
+Der Editor ist wie folgt aufgebaut:
 
 **Mitte:** Leinwand, auch genannt Abschnitt
 * hier erfolgt die Anordnung der Aufgabenelemente, auch genannt Items
