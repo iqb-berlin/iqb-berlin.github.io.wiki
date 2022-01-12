@@ -33,7 +33,7 @@ Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthä
 * Aufführung der Item-Parameter, aufgeteilt in Funktionen (Verhalten, Positionierung Layout) 
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Items
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_01.gif)
+![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_04.gif)
 
 
 ### Dynamisch vs statisch
