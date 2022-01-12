@@ -10,10 +10,6 @@ Einführende Videos zum Aspect Editor sind [hier](https://github.com/iqb-berlin/
 
 ## Überblick
 
-**Diese Beschreibung basiert auf der Editorversion v1.21.**
-
-## Überblick
-
 Hier soll ein grundlegender Überblick über den Editor verschafft werden.
 
 ### Aufbau
