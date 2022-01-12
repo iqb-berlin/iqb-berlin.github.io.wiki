@@ -38,6 +38,13 @@ Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthä
 
 ### Dynamisch vs statisch
 
+Dieser Editor bietet die Möglichkeit Aufgaben statisch oder dynamisch anzulegen. 
+
+Worin besteht der Unterschied?
+ 
+Werden Aufgaben statisch angelegt, sind die Items dieser Aufgabe fix einem bestimmten Pixelwertes (x, y) auf der Leinwand bzw. Abschnitt zugewiesen. Verändert sich das Endgerät auf dem die Aufgabe angezeigt wird und steht damit bspw. ein kleinerer Monitor zur Verfügung, passen sich die Items der neuen Größe nicht an. In einem solchen Fall wird die Aufgabe schnell unübersichtlich und verliert ihren ursprünglich angedachten Gesamteindruck. Benutzer\*innen müssen dann mittels vertikaler und horizontaler Schieber in der Aufgabe navigieren.
+Werden hingehen dynamische Abschnitte ausgewählt werden die Items nicht mehr fix im Abschnitt angeordnet, sondern passen sich immer den gegebenen Bildschirm-/ und Fenstergrößen an. 
+
 ### Grid Layout
 
 ### Aufteilung einer Aufgabe
