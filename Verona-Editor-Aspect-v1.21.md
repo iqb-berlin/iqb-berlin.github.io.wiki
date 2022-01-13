@@ -1,4 +1,3 @@
-
 ```yaml
 Dokumentstatus: Entwurf(THuste)
 Stand: 11.01.2022
@@ -140,7 +139,7 @@ Da es sehr viele Ausdruckvarianten gibt, werden diese an dieser Stelle nicht auf
 **A: Spalten:**<br>
 Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die Spalteneinstellungen erfolgen.
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild_01.png)
+![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild_02.png)
 
 ### <a name="Item:Ablegeliste"></a>Item: Ablegeliste
 
