@@ -80,4 +80,4 @@ Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items 
 
 **B:** Hier können Parameter zur Positionierung des Items bedient werden.
 
-**C:** Hier können Einstellungen zum Layout des Items vorgenommen werden. Bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
+**C:** Hier können Einstellungen zum Layout des Items vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
