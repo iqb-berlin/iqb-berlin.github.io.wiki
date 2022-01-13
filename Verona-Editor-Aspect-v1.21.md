@@ -3,6 +3,7 @@ Dokumentstatus: Entwurf(THuste)
 Stand: 11.01.2022
 todo: 
 ```
+---
 
 <table>
 	<tr>
@@ -11,6 +12,8 @@ todo:
 		<td><a href="#Item:TEXT">Item:TEXT</a></td>
 	</tr>
 </table>
+
+---
 
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases/tag/editor%2F1.21.0%2Bplayer%2F1.15.0)** sind die letzten aktuellen Versionsstände zu finden.
