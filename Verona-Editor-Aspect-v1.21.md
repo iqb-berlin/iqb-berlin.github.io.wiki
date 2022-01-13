@@ -9,7 +9,9 @@ todo:
 	<tr>
 		<td><a href="#Überblick">Überblick</a></td>
 		<td><a href="#Die Items">Die Items</a></td>
-		<td><a href="#Item:TEXT">Item:TEXT</a></td>
+		<td><a href="#Item:EINGABEFELD">Item:EINGABEFELD</a></td>
+		<td><a href="#Item:Optionsfeld (Bild)">Item:Optionsfeld (Bild)</a></td>
+		
 	</tr>
 </table>
 
@@ -32,7 +34,7 @@ Der Editor ist wie folgt aufgebaut:
 * hier erfolgt die Anordnung der Aufgabenelemente, auch genannt Items
 * die Anordnung kann dabei dynamisch oder auch statisch erfolgen
 
-**Links:** Elemente oder auch Items
+**Links:** Elemente oder auch genannt Items
 * Auswahl aller von diesem Editor zur Verfügung gestellten Items
 * Aufteilung der Items nach Funktionalität oder auch Einsatzhäufigkeit
 Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthält Elemente die etwas spezieller sind und weniger häufig zur Anwendung kommen
@@ -100,6 +102,10 @@ Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items 
 
 Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedingt selbsterklärend sind.
 
+**A: ID:**
+Jedes Item besitzt eine eindeutige ID. Über diese ID wird das Item identifiziert. Bei der Auswertung können die Antworten so einem Item zugeordnet werden.
+Die ID kann individuell angepasst werden. **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
+
 **B: Mindestbreite:**
 Legt die Mindestbreite eines Items fest. Wird im dynamischen Layout das Wiedergaberfenster oder der Bildschirm verkleinert, verkleinert sich dieses Item nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint ein horizontaler Schieber. Über diesen kann dann im Bild navigiert werden.
 
@@ -112,4 +118,18 @@ Legt fest über welche Bereiche im Grid Layout sich das Item erstreckt. Ein Item
 **B: Abstand:**
 Legt die X-/ Y-Position eines Items innerhalb einer Grid Layout Zelle fest. Soll bspw. ein Abstand zu einem benachbarten Element erzeugt werden, wäre das eine Möglichkeit.
 
-### <a name="Item:TEXT"></a>Item:TEXT
+**B: Z-Index:**
+Werden Items (Elemente) übereinander gestapelt, kann mit diesem Index festgelegt werden, welches Item sich in der Ebene ganz oben befindet. 
+
+### <a name="Item:EINGABEFELD"></a>Item:EINGABEFELD
+
+**B: Muster:**
+Hier können reguläre Java Script Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
+Da es sehr viele Ausdruckvarianten gibt, werden diese an dieser Stelle nicht aufgeführt. Entsprechende Listen sind im Internet zugängig.
+
+### <a name="Item:Optionsfeld (Bild)"></a>Item:Optionsfeld (Bild)
+
+**A: Spalten:**
+Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die Spalteneinstellungen erfolgen.
+
+![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild.png)
