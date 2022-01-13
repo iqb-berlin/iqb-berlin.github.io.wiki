@@ -3,12 +3,21 @@ Dokumentstatus: Entwurf(THuste)
 Stand: 11.01.2022
 todo: 
 ```
+
+<table>
+	<tr>
+		<td><a href="#Überblick">Überblick</a></td>
+		<td><a href="#Die Items">Die Items</a></td>
+		<td><a href="#Item:TEXT">Item:TEXT</a></td>
+	</tr>
+</table>
+
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases/tag/editor%2F1.21.0%2Bplayer%2F1.15.0)** sind die letzten aktuellen Versionsstände zu finden.
 
 Einführende Videos zum Aspect Editor sind [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/SCHULUNGSVIDEOS) zu finden.
 
-## Überblick
+## <a name="Überblick"></a>Überblick
 
 Hier soll ein grundlegender Überblick über den Editor verschafft werden.
 
@@ -68,7 +77,7 @@ Aufgaben, auch genannt Units, können in Seiten aufgeteilt werden. Jede Unit kan
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Seiten.gif)
 
-## Die Items
+## <a name="Die Items"></a>Die Items
 
 Jedes Item stellt spezifische Parameter in den Eigenschaften zur Verfügung. Hierüber kann dann bspw. das Layout und das Verhalten eines Items verändert werden. 
 
@@ -84,7 +93,7 @@ Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items 
 
 **C:** Hier können Einstellungen zum Layout des Items vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
 
-## Globale Parameter
+### Globale Parameter
 
 Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedingt selbsterklärend sind.
 
@@ -100,4 +109,4 @@ Legt fest über welche Bereiche im Grid Layout sich das Item erstreckt. Ein Item
 **B: Abstand:**
 Legt die X-/ Y-Position eines Items innerhalb einer Grid Layout Zelle fest. Soll bspw. ein Abstand zu einem benachbarten Element erzeugt werden, wäre das eine Möglichkeit.
 
-## Item: TEXT
+### <a name="Item:TEXT"></a>Item:TEXT
