@@ -11,6 +11,7 @@ todo:
 		<td><a href="#Die Items">Die Items</a></td>
 		<td><a href="#Item:Eingabefeld">Item: Eingabefeld</a></td>
 		<td><a href="#Item:Optionsfeld (Bild)">Item: Optionsfeld (Bild)</a></td>
+		<td><a href="#Item:Ablegeliste">Item: Ablegeliste</a></td>
 	</tr>
 </table>
 
@@ -132,3 +133,8 @@ Da es sehr viele Ausdruckvarianten gibt, werden diese an dieser Stelle nicht auf
 Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die Spalteneinstellungen erfolgen.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild_01.png)
+
+### <a name="Item:Ablegeliste"></a>Item: Ablegeliste
+
+**A: Verbundene Ablegeliste:**
+Es ist möglich ein oder mehrere Listen miteinander zu verbinden. Sind Listen miteinander verbunden, können Inhalte via drag-and-drop von einer in die andere Liste bewegt werden. Zur Verbindung muss die ID der jeweiligen Liste eingetragen und anschließend das Pluszeichen betätigt werden. **Die ID muss in gleicher Schreibweise (auch Groß-/ Kleinschreibung beachten) angegeben werden, wie sie in den Eigenschaften der jeweiligen Liste zu finden ist!** Zu beachten ist außerdem: **Es reicht nicht aus die ID hinter das Pluszeichen zu setzen. Das Pluszeichen muss auch betätigt werden, damit die ID final übernommen wird.**
