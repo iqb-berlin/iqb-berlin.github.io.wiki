@@ -43,7 +43,7 @@ Werden hingehen dynamische Abschnitte ausgewählt, werden die Items nicht mehr f
 
 Ob der Abschnitt statisch oder dynamisch sein soll, wird in den Abschnittsoptionen festgelegt (siehe Bild Grid Layout). Der Abschnitt ist statisch solange der Haken bei "dynamisch" nicht gesetzt ist.
 
-Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten fixen Werte erhalten. Entweder werden die Werte in Pixel oder in Bildanteilen angegeben.
+Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten fixe Werte erhalten. Die Werte können dann in Pixel oder in Bildanteilen angegeben werden.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Settings_dynamisch.gif)
 
@@ -75,3 +75,9 @@ Jedes Item stellt spezifische Parameter in den Eigenschaften zur Verfügung. Hie
 Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items zu finden.<br> Die Eigenschaften unterteilen sich nach Funktionen (hier gekennzeichnet mit A,B,C).
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
+
+**A:** Hier sind die eigentlichen Funktionen eines Items zu finden. Am Bsp. eines Text-Items könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
+
+**B:** Hier können Parameter zur Positionierung des Items bedient werden.
+
+**C:** Hier können Einstellungen zum Layout des Items vorgenommen werden. Bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
