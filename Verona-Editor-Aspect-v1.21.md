@@ -9,8 +9,8 @@ todo:
 	<tr>
 		<td><a href="#Überblick">Überblick</a></td>
 		<td><a href="#Die Items">Die Items</a></td>
-		<td><a href="#Item:Eingabefeld">Item:Eingabefeld</a></td>
-		<td><a href="#Item:Optionsfeld (Bild)">Item:Optionsfeld (Bild)</a></td>
+		<td><a href="#Item:Eingabefeld">Item: Eingabefeld</a></td>
+		<td><a href="#Item:Optionsfeld (Bild)">Item: Optionsfeld (Bild)</a></td>
 	</tr>
 </table>
 
@@ -120,13 +120,13 @@ Legt die X-/ Y-Position eines Items innerhalb einer Grid Layout Zelle fest. Soll
 **B: Z-Index:**
 Werden Items (Elemente) übereinander gestapelt, kann mit diesem Index festgelegt werden, welches Item sich in der Ebene ganz oben befindet. 
 
-### <a name="Item:Eingabefeld"></a>Item:Eingabefeld
+### <a name="Item:Eingabefeld"></a>Item: Eingabefeld
 
 **B: Muster:**
 Hier können reguläre Java Script Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
 Da es sehr viele Ausdruckvarianten gibt, werden diese an dieser Stelle nicht aufgeführt. Entsprechende Listen sind im Internet zugängig.
 
-### <a name="Item:Optionsfeld (Bild)"></a>Item:Optionsfeld (Bild)
+### <a name="Item:Optionsfeld (Bild)"></a>Item: Optionsfeld (Bild)
 
 **A: Spalten:**
 Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die Spalteneinstellungen erfolgen.
