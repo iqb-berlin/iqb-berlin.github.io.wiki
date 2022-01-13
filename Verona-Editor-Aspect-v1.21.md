@@ -110,7 +110,8 @@ Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedi
 
 **A: ID:** <br>
 Jedes Item besitzt eine eindeutige ID. Über diese ID wird das Item identifiziert. Bei der Auswertung können die Antworten so einem Item zugeordnet werden.
-Die ID kann individuell angepasst werden. **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
+Die ID kann individuell angepasst werden. 
+> IDs können nicht doppelt vergeben werden innerhalb einer Unit.
 
 **B: Mindestbreite:** <br>
 Legt die Mindestbreite eines Items fest. Wird im dynamischen Layout das Wiedergaberfenster oder der Bildschirm verkleinert, verkleinert sich dieses Item nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint ein horizontaler Schieber. Über diesen kann dann im Bild navigiert werden.
