@@ -81,3 +81,9 @@ Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items 
 **B:** Hier können Parameter zur Positionierung des Items bedient werden.
 
 **C:** Hier können Einstellungen zum Layout des Items vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
+
+**Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedingt selbsterklärend sind.**
+
+**B:**
+
+Mindestbreite: Legt die Mindestbreite eines Items fest. Wird im dynamischen Layout das Wiedergaberfenster oder der Bildschirm verkleinert
