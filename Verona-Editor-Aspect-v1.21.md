@@ -84,6 +84,5 @@ Die hier beschriebenen Parameter sind in den Eigenschaften des jeweiligen Items 
 
 **Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedingt selbsterklärend sind.**
 
-**B:**
-
-Mindestbreite: Legt die Mindestbreite eines Items fest. Wird im dynamischen Layout das Wiedergaberfenster oder der Bildschirm verkleinert
+**B:Mindestbreite:**
+Legt die Mindestbreite eines Items fest. Wird im dynamischen Layout das Wiedergaberfenster oder der Bildschirm verkleinert
