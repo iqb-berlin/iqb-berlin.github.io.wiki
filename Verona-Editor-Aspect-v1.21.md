@@ -2,8 +2,6 @@
 
 <table>
 	<tr>
-		<td><a href="#Überblick">Überblick</a></td>
-		<td><a href="#Die Items">Die Items</a></td>
 		<td><a href="#Item:Eingabefeld">Item: Eingabefeld</a></td>
 		<td><a href="#Item:Optionsfeld (Bild)">Item: Optionsfeld (Bild)</a></td>
 		<td><a href="#Item:Bild">Item: Bild</a></td>
