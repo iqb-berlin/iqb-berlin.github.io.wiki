@@ -38,8 +38,7 @@ Der Editor ist wie folgt aufgebaut:
 
 **Links:** Elemente oder auch genannt Items
 * Auswahl aller von diesem Editor zur Verfügung gestellten Items
-* Aufteilung der Items nach Funktionalität oder auch Einsatzhäufigkeit
-Tab 1 beinhaltet Standardelemente die häufig zu Einsatz kommen und Tab 2 enthält Elemente die etwas spezieller sind und weniger häufig zur Anwendung kommen
+* Aufteilung der Items nach Funktionalität oder auch Einsatzhäufigkeit (2 Gruppen/ Tabs)
 
 **Rechts:** Eigenschaften/ Einstellungen zu den Items
 * Aufführung der Item-Parameter, aufgeteilt in Funktionen (Verhalten, Positionierung Layout) 
@@ -57,7 +56,7 @@ Worin besteht der Unterschied?
 Werden Aufgaben statisch angelegt, sind die Items dieser Aufgabe fix mit einem bestimmten Pixelwertes (x, y) auf der Leinwand bzw. Abschnitt angeordnet. Verändert sich das Endgerät auf dem die Aufgabe angezeigt wird und steht damit bspw. ein kleinerer Monitor zur Verfügung, passen sich die Items der neuen Größe nicht an. In einem solchen Fall wird die Aufgabe schnell unübersichtlich und verliert ihren ursprünglich angedachten Gesamteindruck. Benutzer\*innen müssen dann mittels vertikaler und horizontaler Schieber in der Aufgabe navigieren.
 Werden hingehen dynamische Abschnitte ausgewählt, werden die Items nicht mehr fix im Abschnitt angeordnet, sondern passen sich immer den gegebenen Bildschirm-/ und Fenstergrößen an. 
 
-Ob der Abschnitt statisch oder dynamisch sein soll, wird in den Abschnittsoptionen festgelegt (siehe Bild Grid Layout). Der Abschnitt ist statisch solange der Haken bei "dynamisch" nicht gesetzt ist.
+Ob der Abschnitt statisch oder dynamisch sein soll, wird in den Abschnittsoptionen festgelegt. Der Abschnitt ist statisch solange der Haken bei "dynamisch" nicht gesetzt ist.
 
 Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten fixe Werte erhalten. Die Werte können dann in Pixel oder in Bildanteilen angegeben werden.
 
@@ -65,8 +64,7 @@ Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und H�
 
 ### Grid Layout
 
-Wird ein dynamischer Abschnitt angelegt, kann dieser in Zeilen und Spalten aufgeteilt werden.
-Das wird dann auch Grid Layout genannt.
+Wird ein dynamischer Abschnitt angelegt, kann dieser in Zeilen und Spalten aufgeteilt werden. Das wird dann auch Grid Layout genannt.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_05.gif)
 
