@@ -108,6 +108,8 @@ Hier können Parameter zur Positionierung des Items bedient werden.
  
 Hier können Einstellungen zum Layout des Items vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen etc. gesetzt werden.
 
+**Die nachfolgend beschriebenen Parameter, beginnen immer mit dem Namen der Gruppe, in der sie zu finden sind (A,B,C).**
+
 ### Globale Parameter
 
 Nachfolgend sind Parameter erklärt, die jedes Item besitzt und die nicht unbedingt selbsterklärend sind.
