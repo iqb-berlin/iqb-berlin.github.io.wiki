@@ -35,9 +35,9 @@ Der Editor ist wie folgt aufgebaut:
 
 **Links:** Aufgabenelemente
 * Auswahl aller von diesem Editor zur Verfügung gestellten Elementen
-* Unterteilung der Elemente in (2 Gruppen/ Reiter)
+* Unterteilung der Elemente in 2 Gruppen/ Reiter
 
-**Rechts:** Eigenschaften der Elemente (Eigenschaftenbereich)
+**Rechts:** Eigenschaftenbereich der Elemente
 * Aufführung der Eigenschaften eines Elements, aufgeteilt in Gruppen (spez. Parameter des Elements, Positionierung und Dimensionierung, Gestaltung) 
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Elements
 
@@ -49,7 +49,7 @@ Units können in Seiten aufgeteilt werden. Jede Unit kann aus 1 oder mehreren Se
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Seiten.gif)
 
-### Dynamisch vs statisch
+### Verhalten des Abschnitts
 
 Der Editor bietet die Möglichkeit Abschnitte statisch oder dynamisch anzulegen.<br>
 Ob ein Abschnitt statisch oder dynamisch ist, wird in den Abschnittsoptionen (rotes Menu zum Abschnitt) festgelegt.<br>
@@ -66,7 +66,8 @@ Da die dynamische Anordnung der Elemente ein entsprechender Algorithmus übernim
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_05.gif)
 
-Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten fixe Werte erhalten. Die Werte können dann in Pixel angegeben werden.<br>
+Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten fixe Werte erhalten. Die Werte können dann in Pixel angegeben werden. 
+
 Die Breiten und Höhen der Spalten bzw. Zeilen können außerdem in Bildanteilen angegeben werden. 
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Settings_dynamisch_01.gif)
@@ -77,8 +78,7 @@ Die Elemente werden auf 2 Gruppen aufgeteilt (Reiter 1 und 2).
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
 
-Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Reiter (hier gekennzeichnet mit A,B,C).>br>
-Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
+Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
 **An dieser Stelle wird nicht auf jeden Parameter jedes Elements eingegangen, weil die meisten Parameter selbsterklärend sein sollten.**
 
@@ -181,7 +181,7 @@ Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt wer
 ```yaml
 Dokumentstatus: Entwurf(THuste)
 Stand: 18.01.22
-todo: Anpassen an neues Release 
+todo: Anpassen an neue Editorversion
       
 ```
 
