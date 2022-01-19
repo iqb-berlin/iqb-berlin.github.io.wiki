@@ -1,7 +1,7 @@
 ```yaml
 Dokumentstatus: Review (THuste)
 Stand: 29.06.2021
-todo: - Weiter mit Leben füllen!
+todo: - weitere Inhalte
       
 ```
 > **[Hier](https://github.com/iqb-berlin/verona-player-dan)** der Link zum GitHub Repository.<br>
