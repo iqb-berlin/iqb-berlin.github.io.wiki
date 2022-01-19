@@ -22,7 +22,7 @@
 
 ## <a name="Überblick"></a>Überblick
 
-Hier soll ein grundlegender Überblick über den Editor verschafft werden.
+An dieser Stelle soll ein allgemeiner Überblick bzgl. Aufbau, Bedienung und Funktion des Aspect Editors stattfinden. 
 
 ### Aufbau
 
@@ -49,10 +49,9 @@ Units können in Seiten aufgeteilt werden. Jede Unit kann aus 1 oder mehreren Se
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Seiten.gif)
 
-### Verhalten des Abschnitts
+### Aufteilung einer Seite in Abschnitte
 
-Der Editor bietet die Möglichkeit Abschnitte statisch oder dynamisch anzulegen.<br>
-Ob ein Abschnitt statisch oder dynamisch ist, wird in den Abschnittsoptionen (rotes Menu zum Abschnitt) festgelegt.<br>
+Wird ein Abschnitt auf einer Seite angelegt, muss eine wesentliche Festlegung getroffen werden, wie sich der Abschnitt verhalten soll. Der Editor bietet die Möglichkeit Abschnitte statisch oder dynamisch anzulegen. Ob ein Abschnitt statisch oder dynamisch ist, wird in den Abschnittsoptionen (rotes Menu zum Abschnitt) festgelegt.<br>
 Ein Abschnitt ist statisch solange der Haken bei "dynamisch" in den Abschnittsoptionen <u>nicht</u> gesetzt ist. 
 
 #### Statisch
