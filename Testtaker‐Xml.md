@@ -147,6 +147,8 @@ Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt wer
 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
 
+---
+
 ### <a name="Einr_Tlk"></a>Einrichten der Testleitkonsole
 
 Die Testleitung kann in der `Testtaker.xml` über den Modus: **Monitor-Group** (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung) festlegen welche Testgruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe dieser Modus angegeben. Nachfolgend finden Sie zwei Beispiele wie Gruppen angelegt werden können:
