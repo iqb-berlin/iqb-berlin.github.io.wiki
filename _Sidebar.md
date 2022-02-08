@@ -27,6 +27,7 @@
 [3.2 Unit Bearbeitung](3.2-Unit-Bearbeitung)<br>
 [3.3 Editor](3.3-Editor)<br>
 [3.4 Player Vorschau (Verona)](3.4-Player-Vorschau-(Verona))<br>
+[3.5 Portal zur Verwaltung](3.5-Portal-zur-Verwaltung)
 
 ### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
 
