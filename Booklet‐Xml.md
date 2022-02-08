@@ -228,6 +228,6 @@ Nachfolgend ist zu sehen wie die Parameter: `force_response_complete` und `force
 
 ---
 
-[Hier](https://github.com/iqb-berlin/testcenter-frontend/blob/master/docs/booklet-config.md) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
+**[Hier](https://github.com/iqb-berlin/testcenter-frontend/blob/master/docs/booklet-config.md)** finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
