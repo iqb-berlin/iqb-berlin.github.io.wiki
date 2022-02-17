@@ -64,3 +64,12 @@ wenn man den Test nicht in der Schule, sondern in dem eigenen oder einem angemie
         </Login>
    </Group>
 ``` 
+
+### Gültigkeit einer Anmeldung
+
+
+
+
+
+
+
