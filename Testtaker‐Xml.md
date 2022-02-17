@@ -67,7 +67,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
     <td>Group:</td>
     <td>validFor</td>
     <td>Attribut</td>
-    <td>Bestimmt einen Zeitraum für einen Zugang. Frei wählbarer Wert im Format: Integer</td>
+    <td>Bestimmt einen Zeitraum für einen Zugang. Frei wählbarer Minutenwert im Format: Integer</td>
 </tr>
 <tr>
     <td>Login:</td>
