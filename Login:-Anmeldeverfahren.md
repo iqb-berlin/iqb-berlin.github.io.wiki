@@ -11,7 +11,7 @@ aber nur Punkte, d. h. man kann nicht mitlesen.
    <Group id="TestakerGroup1" label="TestakerGroup1">
 	<Login mode="run-review" name="e3p2p" pw="h7u5">
             <Booklet>Booklet1</Booklet>
-         </Login>
+        </Login>
    </Group>
 ```
 
@@ -21,9 +21,25 @@ Das Kennwort kann weggelassen werden. Hier hat man keine geringere Sicherheit, w
 des Namens hinreichend ungewöhnlich ist. Eine laufende Nummer am Ende ist z. B. problematisch, denn sie kann bei Kenntnis eines Namens 
 erraten werden. Diese Anmeldeform sollte gewählt werden, wenn das Verbergen des Kennwortes stört.
 
+```xml
+   <Group id="TestakerGroup1" label="TestakerGroup1">
+	<Login mode="run-review" name="e3p2p" pw="">
+            <Booklet>Booklet1</Booklet>
+        </Login>
+   </Group>
+```
+
 ### Noch kürzer: Link
 
-Wenn nur ein Anmeldename ohne Kennwort (das Attribut: **pw** darf dann nicht aufgeführt sein) als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken. 
+Wenn nur ein Anmeldename ohne Kennwort (das Attribut: **pw** darf dann nicht aufgeführt sein) als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken.
+
+```xml
+   <Group id="TestakerGroup1" label="TestakerGroup1">
+	<Login mode="run-review" name="e3p2p">
+            <Booklet>Booklet1</Booklet>
+        </Login>
+   </Group>
+``` 
 Wenn "u8h5m2a4c3x2f2g8" der Anmeldename ist würde der Link so aussehen:
 ```
 https://www.iqb-testcenter.de/#/u8h5m2a4c3x2f2g8
