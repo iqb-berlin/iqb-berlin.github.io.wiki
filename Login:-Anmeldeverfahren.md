@@ -1,4 +1,5 @@
-Für eine Testdurchführung erlaubt das IQB-Testcenter verschiedene Arten der Anmeldung (Logins) der Testperson. **Das Anlegen von Logins findet in der Testtakers.xml statt.**
+Für eine Testdurchführung erlaubt das IQB-Testcenter verschiedene Arten der Anmeldung (Logins) der Testperson.<br>
+**Die hier aufgeführten möglichen Anmeldungsvarianten werden in der `Testtakers.xml` angelegt .**
 
 ### Klassisch: Anmeldename, Kennwort
 
