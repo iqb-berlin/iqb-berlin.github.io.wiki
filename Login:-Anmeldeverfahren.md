@@ -18,7 +18,7 @@ erraten werden. Diese Anmeldeform sollte gewählt werden, wenn das Verbergen des
 
 ### Noch kürzer: Link
 
-Wenn nur ein Anmeldename ohne Kennwort als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken. 
+Wenn nur ein Anmeldename ohne Kennwort (das Attribut: **pw** darf dann nicht aufgeführt sein) als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken. 
 Wenn "u8h5m2a4c3x2f2g8" der Anmeldename ist würde der Link so aussehen:
 ```
 https://www.iqb-testcenter.de/#/u8h5m2a4c3x2f2g8
