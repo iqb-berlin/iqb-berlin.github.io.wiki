@@ -1,8 +1,4 @@
-```yaml
-Dokumentstatus: Standby
-Stand: 6.4.2021
-```
-Für eine Testdurchführung erlaubt das IQB-Testcenter verschiedene Arten der Anmeldung der Testperson:
+Für eine Testdurchführung erlaubt das IQB-Testcenter verschiedene Arten der Anmeldung (Logins) der Testperson. **Das Anlegen von Logins findet in der Testtakers.xml statt.**
 
 ### Klassisch: Anmeldename, Kennwort
 
