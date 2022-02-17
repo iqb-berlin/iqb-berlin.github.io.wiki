@@ -7,6 +7,14 @@ Beim Aufruf der Internet-Seite und damit der Webanwendung wird ein Formular prä
 Diese Anmeldeform wird üblicherweise erwartet. Der Anmeldename wird im Klartext gezeigt, die Eingabe des Kennwortes erzeugt 
 aber nur Punkte, d. h. man kann nicht mitlesen.
 
+```xml
+   <Group id="TestakerGroup1" label="TestakerGroup1">
+	<Login mode="run-review" name="e3p2p" pw="h7u5">
+            <Booklet>Booklet1</Booklet>
+         </Login>
+   </Group>
+```
+
 ### Kurz: Nur Anmeldename
 
 Das Kennwort kann weggelassen werden. Hier hat man keine geringere Sicherheit, wenn die Länge und Zeichenzusammensetzung 
