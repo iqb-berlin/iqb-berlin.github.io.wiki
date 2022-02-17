@@ -56,3 +56,11 @@ wenn auf jedem Computer schon Anmeldename und Kennwort eingegeben werden kann un
 Anmeldename und Kennwort sind dann für die Gruppe gleich. Es reicht dann anschließend die Eingabe eines kurzen Personencodes durch die Testperson, 
 um eine eindeutige Identifizierung sicherzustellen. Man spart so Testzeit und vermeidet Fehleingaben. Dieses Szenario bietet sich z. B. an, 
 wenn man den Test nicht in der Schule, sondern in dem eigenen oder einem angemieteten Computer-Lab durchführt.
+
+```xml
+   <Group id="TestakerGroup1" label="TestakerGroup1">
+	<Login mode="run-review" name="e3p2p" pw="h7u5">
+            <Booklet codes="TestpersonA TestpersonB TestpersonC>Booklet1</Booklet>
+        </Login>
+   </Group>
+``` 
