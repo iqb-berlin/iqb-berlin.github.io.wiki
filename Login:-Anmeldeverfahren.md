@@ -70,14 +70,22 @@ wenn man den Test nicht in der Schule, sondern in dem eigenen oder einem angemie
 Es kann eine zeitliche Gültigkeit für eine Anmeldung bestimmt werden. Hierfür werden der Anmeldegruppe wahlweise die Attribute: `validTo`, `validFrom` und `validFor` hinzugefügt.
 
 ```xml
-   <Group id="TestakerGroup1" label="TestakerGroup1" validFrom=17/02/2022 10:00>
+   <Group id="TestakerGroup1" label="TestakerGroup1" validFrom="17/02/2022 10:00">
 	<Login mode="run-review" name="e3p2p" pw="h7u5">
             <Booklet codes="TestpersonA TestpersonB TestpersonC>Booklet1</Booklet>
         </Login>
    </Group>
 ``` 
 
+Gültig für 20 Minuten:
 
+```xml
+   <Group id="TestakerGroup1" label="TestakerGroup1" validFor="20">
+	<Login mode="run-review" name="e3p2p" pw="h7u5">
+            <Booklet codes="TestpersonA TestpersonB TestpersonC>Booklet1</Booklet>
+        </Login>
+   </Group>
+``` 
 
 
 
