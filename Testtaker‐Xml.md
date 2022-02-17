@@ -55,13 +55,13 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
     <td>Group:</td>
     <td>validTo</td>
     <td>Attribut</td>
-    <td>Bestimmt wie lange ein Zugang gültig ist. Frei wählbarer Wert im Format dd/mm/yyyy hh:mm</td>
+    <td>Bestimmt wie lange ein Zugang gültig ist. Frei wählbarer Wert im Format:<br> dd/mm/yyyy hh:mm</td>
 </tr>
 <tr>
     <td>Group:</td>
     <td>validFrom</td>
     <td>Attribut</td>
-    <td>Bestimmt ab wann ein Zugang gültig ist. Frei wählbarer Wert im Format dd/mm/yyyy hh:mm</td>
+    <td>Bestimmt ab wann ein Zugang gültig ist. Frei wählbarer Wert im Format:<br> dd/mm/yyyy hh:mm</td>
 </tr>
 <tr>
     <td>Group:</td>
