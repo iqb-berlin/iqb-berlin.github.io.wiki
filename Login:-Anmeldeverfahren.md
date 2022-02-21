@@ -82,7 +82,7 @@ Gültig für 20 Minuten:
 ```xml
    <Group id="TestakerGroup1" label="TestakerGroup1" validFor="20">
 	<Login mode="run-review" name="e3p2p" pw="h7u5">
-            <Booklet codes="TestpersonA TestpersonB TestpersonC>Booklet1</Booklet>
+            <Booklet codes="TestpersonA TestpersonB TestpersonC">Booklet1</Booklet>
         </Login>
    </Group>
 ``` 
