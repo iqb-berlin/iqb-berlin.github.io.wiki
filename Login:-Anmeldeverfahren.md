@@ -72,7 +72,7 @@ Es kann eine zeitliche Gültigkeit für eine Anmeldung bestimmt werden. Hierfür
 ```xml
    <Group id="TestakerGroup1" label="TestakerGroup1" validFrom="17/02/2022 10:00">
 	<Login mode="run-review" name="e3p2p" pw="h7u5">
-            <Booklet codes="TestpersonA TestpersonB TestpersonC>Booklet1</Booklet>
+            <Booklet codes="TestpersonA TestpersonB TestpersonC">Booklet1</Booklet>
         </Login>
    </Group>
 ``` 
