@@ -67,8 +67,6 @@ Da die dynamische Anordnung der Elemente ein entsprechender Algorithmus übernim
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_05.gif)
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/test2.gif)
-
 Es ist auch möglich teildynamisch zu arbeiten. Hier können dann Breiten und Höhen der Zeilen und Spalten <u>statische</u> Werte erhalten. Die Werte können dann in Pixel angegeben werden. 
 
 Die Breiten und Höhen der Spalten bzw. Zeilen können außerdem in <u>dynamischen</u> Bildanteilen angegeben werden. 
