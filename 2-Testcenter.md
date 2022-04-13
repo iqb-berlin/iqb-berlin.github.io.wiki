@@ -79,7 +79,7 @@ Das IQB folgt hier jedoch den Anforderungen an die Datensicherheit, so wie es z.
 
 > "Installieren Sie alle Updates sofort oder zeitnah nach ihrer Veröffentlichung, sowohl die für Ihren Browser, als auch für alle Erweiterungen und natürlich Ihr Betriebssystem. Verwenden Sie stets die neuste Version Ihres Browsers." [Quelle](https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Updates-Browser-Open-Source-Software/updates-browser-open-source-software_node.html)
 
-Das IQB unterstützt daher nur die jeweils letzten beiden Hauptversionen eines Browsers. Beispielsweise werden bei macOS derzeit (Stand April 2022, betrifft alle Browser) nur die Versionen 14 und 15 unterstützt.
+Das IQB unterstützt daher nur die jeweils letzten beiden Hauptversionen eines Browsers. Beispielsweise werden derzeit (Stand April 2022) bei Safari nur die Versionen 14 (Veröffentlichung September 2020) und 15 unterstützt.
 
 <!--++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Daten-und-Prozesse">
