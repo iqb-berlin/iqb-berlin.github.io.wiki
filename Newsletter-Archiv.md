@@ -1,5 +1,8 @@
 # Newsletter IQB-Programmierungen zum computerbasierten Testen
 
+## 13.4.2022
+Das aktuelle Release für das IQB-Testcenter mit der Kennung 12.1.2@12.2.3+4.0.3 behebt einen kritischen Bug bei der Anmeldung auf macOS-Geräten.
+
 ## 14.3.2022
 Mit dem kürzlichen Release des IQB-Testcenters haben wir seitens des Backends eine Umstellung vorgenommen: Die Daten der Testtaker.Xml werden jetzt in die Datenbank gespiegelt. Dadurch müssen bei einem Anmeldeversuch nicht mehr Xml-Dateien durchforstet werden, was zu einem erheblichen Performance-Gewinn führt.
 
