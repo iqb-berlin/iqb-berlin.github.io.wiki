@@ -1,4 +1,10 @@
-hhhh <font color='red'>test blue color font</font>
+```diff
++ Green
+- Red
+! Orange
+@@ Pink @@
+# Gray
+...
 
 ---
 
