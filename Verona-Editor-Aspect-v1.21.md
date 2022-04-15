@@ -1,5 +1,7 @@
 ---
 
+<span style="color:blue">some *This is Blue italic.* text</span>
+
 <table>
 	<tr>
 		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
