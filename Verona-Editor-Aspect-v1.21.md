@@ -1,6 +1,6 @@
 ---
 
-<font color='red'>test blue color font</font>
+$\color{color-code}{your-text-here}$
 
 <table>
 	<tr>
