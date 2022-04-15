@@ -1,14 +1,5 @@
-<style>
-r { color: Red }
-o { color: Orange }
-g { color: Green }
-</style>
+hhhh <font color='red'>test blue color font</font>
 
-# TODOs:
-
-- <r>TODO:</r> Important thing to do
-- <o>TODO:</o> Less important thing to do
-- <g>DONE:</g> Breath deeply and improve karma
 ---
 
 <table>
