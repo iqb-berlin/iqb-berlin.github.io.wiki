@@ -79,6 +79,9 @@ Die Elemente werden auf 2 Gruppen verteilt (Reiter 1 und 2).
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
 
+
+![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/test.png) : Test
+
 Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
 **An dieser Stelle wird nicht auf jeden Parameter jedes Elements eingegangen, weil die meisten Parameter selbsterklärend sein sollten.**
