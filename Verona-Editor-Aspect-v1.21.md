@@ -84,7 +84,9 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 **An dieser Stelle wird nicht auf jeden Parameter jedes Elements eingegangen, weil die meisten Parameter selbsterklärend sein sollten.**
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
-<font color = # FF0000> Ändern Sie die Schriftart in Rot 1 </ font> 
+
+<span style="color:blue">some *blue* text</span>
+
 > **A:**
 
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
