@@ -1,11 +1,3 @@
-```diff
-+ Green
-- Red
-! Orange
-@@ Pink @@
-# Gray
-...
-
 ---
 
 <table>
