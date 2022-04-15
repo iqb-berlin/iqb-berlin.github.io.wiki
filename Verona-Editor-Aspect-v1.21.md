@@ -1,6 +1,7 @@
 ---
 
-$\color{color-code}{your-text-here}$
+$ \ color {red} {Schriftart geändert in rot 2} $
+
 
 <table>
 	<tr>
