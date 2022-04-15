@@ -77,7 +77,7 @@ Die Breiten und Höhen der Spalten bzw. Zeilen können außerdem in <u>dynamisch
 
 Die Elemente werden auf 2 Gruppen verteilt (Reiter 1 und 2). 
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png) gggg
+![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
 
 Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
@@ -85,15 +85,15 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-> :a:
+> **A**
 
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
-> :b:
+> **B**
 
 Hier können Parameter zur Positionierung und Dimensionierung des Elements bedient werden.
 
-> :c:
+> **C**
  
 Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen usw. gesetzt werden.
 
