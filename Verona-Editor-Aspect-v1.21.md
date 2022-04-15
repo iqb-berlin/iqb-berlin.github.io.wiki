@@ -1,8 +1,5 @@
 ---
 
-$ \ color {red} {Schriftart geändert in rot 2} $
-
-
 <table>
 	<tr>
 		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
