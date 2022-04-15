@@ -85,7 +85,7 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-<span style="color:blue">some *blue* text</span>
+Some Markdown text with <span style="color:blue">some *blue* text</span>
 
 > **A:**
 
