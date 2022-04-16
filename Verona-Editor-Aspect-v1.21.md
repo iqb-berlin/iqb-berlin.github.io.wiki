@@ -85,7 +85,7 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-#### A:
+#### A: <br>
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
 #### B:
@@ -99,7 +99,7 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 
 Nachfolgend sind Parameter erklärt, die jedes Element besitzt und die nicht zwingend selbsterklärend sind.
 
-**A: ID:**
+**A: ID:** <br>
 Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.Die ID kann individuell angepasst werden. 
 
 > **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
