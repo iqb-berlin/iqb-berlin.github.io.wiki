@@ -97,9 +97,7 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 
 ### Globale Parameter
 
-Nachfolgend sind Parameter erklärt, die jedes Element besitzt und die nicht zwingend selbsterklärend sind.
-
-ddddd <span style="color:blue">some *blue* text</span> fff
+    Nachfolgend sind Parameter erklärt, die jedes Element besitzt und die nicht zwingend selbsterklärend sind.
 
 **A: ID:** <br>
 Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.
