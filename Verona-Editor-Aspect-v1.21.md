@@ -73,8 +73,6 @@ Es ist auch möglich teildynamisch zu arbeiten. Die Spaltenbreite und Zeilenhöh
 
 ## <a name="Die Aufgabenelemente"></a>Die Aufgabenelemente
 
-### Elementen Auswahl
-
 Die Elemente werden auf 2 Gruppen verteilt (Reiter 1 und 2). 
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
@@ -102,38 +100,38 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 
 #### Basis-Parameter
 
-Einige Parameter sind für jedes Element zu finden. Bspw. hat jedes Element eine ID und Parameter, die die Position eines Elementes angeben. Diese Parameter werden an dieser Stelle als **Basis-Parameter** beschrieben. Außerdem gibt es spezifische Parameter, die nur dem entsprechenden Element zur Verfügung stehen. Damit nicht bei jedem Element die **Basis-Parameter** beschrieben werden müssen (diese weisen ja immer die selbe Funktionalität auf), soll vorab eine Zusammenstellung und Beschreibung dieser erfolgen. 
+Einige Parameter sind für jedes Element zu finden. Bspw. hat jedes Element eine ID und Parameter, die die Position eines Elementes angeben. Diese Parameter werden an dieser Stelle als **Basis-Parameter** beschrieben. Außerdem gibt es **spezifische Parameter**, die nur dem entsprechenden Element zur Verfügung stehen. Damit nicht bei jedem Element die **Basis-Parameter** beschrieben werden müssen (diese weisen ja immer die selbe Funktionalität auf), soll vorab eine Zusammenstellung und Beschreibung dieser erfolgen. Die **spezifischen Parameter** und deren Funktionen werden dann in der Beschreibung des Elementes behandelt.
 
 **A:** `ID:` <br>
 Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.
 Die ID kann individuell angepasst werden. 
 > **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
 
-**B: Mindestbreite:** <br>
+**B:** `Mindestbreite:` <br>
 Legt die Mindestbreite eines Elements fest. Wird im dynamischen Abschnitt das Wiedergaberfenster oder der Bildschirm verkleinert, verkleinert sich dieses Element nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint eine horizontale Bildlaufleiste. Über diese kann dann im Bild navigiert werden.
 
-**B: Mindesthöhe:**<br>
+**B:** `Mindesthöhe:` <br>
 Gleich wie Mindestbreite, nur bezogen auf die Höhe des Elements.
 
-**B: Raster:**<br>
+**B:** `Raster:` <br>
 Legt fest über welche Bereiche im Abschnittsraster sich das Element erstreckt. Ein Element kann sich auch über mehrere Spalten und Zeilen erstrecken.
 
-**B: Abstand:**<br>
+**B:** `Abstand:` <br>
 Legt die X-/ Y-Position eines Elements innerhalb einer Rasterzelle fest. Soll bspw. ein Abstand zu einem benachbarten Element erzeugt werden, wäre das eine Möglichkeit.
 
-**B: Z-Index:**<br>
+**B:** `Z-Index:` <br>
 Werden Elemente übereinander gestapelt, kann mit diesem Index festgelegt werden, an welcher Stelle im Stapel sich das Element befinden soll. 
 
 ### <a name="Element:Eingabefeld"></a>Element: Eingabefeld
 
-**B: Muster:**<br>
+**B:** `Muster:` <br>
 Hier können reguläre Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
 
 ### <a name="Element:Optionsfeld (Bild)"></a>Element: Optionsfeld (Bild)
 
 **Gut zu wissen:** Wie können Bilder eingefügt werden?
 
-**A: Spalten:**<br>
+**A:** `Spalten:` <br>
 Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die Spalteneinstellungen erfolgen.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild_02.png)
@@ -142,48 +140,48 @@ Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt wer
 
 **Gut zu wissen:** Wie können Bilder eingefügt werden?
 
-**A: Vorbelegung:**<br>
+**A:** `Vorbelegung:` <br>
 In den erweiterten Einstellungen einer Vorbelegung können Bilder hinzugefügt werden.<br>
 Zu beachten ist dabei: Eingefügte Bilder überdecken den Text der Vorbelegung, dieser ist dann nicht mehr sichtbar.<br> Auch bei sehr kleinen Bildern wird der Text überdeckt.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Ablegeliste_Bilder.png)
 
-**A: Verbundene Ablegeliste:**<br>
+**A:** `Verbundene Ablegeliste:` <br>
 Es ist möglich ein oder mehrere Listen miteinander zu verbinden. Sind Listen miteinander verbunden, können Inhalte via drag-and-drop von einer in die andere Liste bewegt werden. Zur Verbindung muss die ID der jeweiligen Liste eingetragen und anschließend das Pluszeichen betätigt werden.
 
 > Die ID muss in gleicher Schreibweise (auch Groß-/ Kleinschreibung beachten) angegeben werden, wie sie im Eigenschaftenbereich der jeweiligen Liste zu finden ist! Es reicht nicht aus die ID hinter das Pluszeichen zu setzen. Das Pluszeichen muss auch betätigt werden, damit die ID final übernommen wird.
 
 ### <a name="Element:Bild"></a>Element: Bild
 
-**A: Skalieren:**<br>
+**A:** `Skalieren:` <br>
 Ist diese Funktion aktiv und ist genügend Platz für ein Bild vorhanden, kann das Bild aufskaliert werden. Es kann dann auch seine ursprüngliche Größe überschreiten. Eventuell leidet darunter aber die Qualität des Bildes.
 
 ### <a name="Element:Audio"></a>Element: Audio
 
-**A: Symbol Schraubenschlüssel: Verhalten: Abspielbar nach:**<br>
+**A:** `Symbol Schraubenschlüssel: Verhalten: Abspielbar nach:` <br>
 Hier kann ein Audio angegeben werden, welches zuvor abgespielt werden muss. Solange dieses nicht abgespielt wird, ist der Play-Button inaktiv.
 
-**A: Symbol Schraubenschlüssel: Verhalten: Minimale Anzahl Durchläufe:**<br>
+**A:** `Symbol Schraubenschlüssel: Verhalten: Minimale Anzahl Durchläufe:` <br>
 Hierüber kann festgelegt werden, wie oft das Audio mindestens abgespielt werden muss, damit der Player bei der Wiedergabe "Presentation complete" meldet.
 
 ### <a name="Element:Video"></a>Element: Video
 
-**A: Symbol Schraubenschlüssel: Verhalten: Abspielbar nach:**<br>
+**A:** `Symbol Schraubenschlüssel: Verhalten: Abspielbar nach:` <br>
 Hier kann ein Video angegeben werden, welches zuvor abgespielt werden muss. Solange dieses nicht abgespielt wird, ist der Play-Button inaktiv.
 
-**A: Symbol Schraubenschlüssel: Verhalten: Minimale Anzahl Durchläufe:**<br>
+**A:** `Symbol Schraubenschlüssel: Verhalten: Minimale Anzahl Durchläufe:` <br>
 Hierüber kann festgelegt werden, wie oft das Video mindestens abgespielt werden muss, damit der Player bei der Wiedergabe "Presentation complete" meldet.
 
 ### <a name="Element:Optionstabelle"></a>Element: Optionstabelle
 
 **Gut zu wissen:** Kann auch die ID einer Zeile geändert werden?
 
-**A: Zeilen:** <br>
+**A:** `Zeilen:` <br>
 In den erweiterten Einstellungen zu den Zeilen (Schraubenschlüsselsymbol) kann auch die ID der Zeile individuell vergeben werden.
 
 **Gut zu wissen:** Wie können Bilder eingefügt werden?
 
-**A: Spalten:**<br>
+**A:** `Spalten:` <br>
 Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt werden, kann dies über die erweiterten Spalteneinstellungen (Schraubenschlüsselsymbol) erfolgen.
 
 ### <a name="Element:Lückentext"></a>Element: Lückentext
@@ -195,7 +193,7 @@ todo: Anpassen an neue Editorversion
       
 ```
 
-**A: Text:** <br>
+**A:** `Text:` <br>
 In einen Lückentext können bestimmte Elemente integriert werden.
 Dazu gehören die folgenden 3:
 
@@ -208,11 +206,11 @@ Die Zeichenfolgen sind oben hinter den Elementen zu sehen. Entweder werden diese
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_01.gif)
 
-**A: toogle-button(Optionsfeld):**<br>
+**A:** `toogle-button(Optionsfeld):` <br>
 Werden in einen Lückentext Optionsfelder eingefügt mittels Zeichenfolge `\r` , können diese Felder natürlich auch noch den gewünschten Inhalt erhalten.
 Dazu sind die zuvor im Text erzeugten Felder einmal zu markieren. Anschließend können in den erweiterten Einstellungen dieser Felder entsprechende Texte vergeben werden.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_02.gif)
 
-**A: Ablegefeld:**<br>
+**A:** `Ablegefeld:` <br>
 Kommt ein Ablegefeld innerhalb des Lückentextes zum Einsatz, kann auch dieses parametriert werden. Wie schon zuvor am Optionsfeld gezeigt, ist dazu auf das Ablegefeld im Text zu klicken. Anschließend erscheinen erweiterte Einstellungen für diese Liste. Die dortigen Einstellungen unterscheiden sich nur unwesentlich von denen einer Ablegeliste aus der Element-Standardgruppe. Hier kann dann auch eine Liste mit dieser Liste verbunden werden. Somit ist es anschließend möglich aus einer entfernten Liste vordefinierte Antworten in diese Liste im Lückentext zu schieben.
