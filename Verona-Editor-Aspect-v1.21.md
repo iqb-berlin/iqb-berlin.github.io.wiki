@@ -67,30 +67,37 @@ Da die dynamische Anordnung der Elemente ein entsprechender Algorithmus übernim
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_05.gif)
 
-Es ist auch möglich teildynamisch zu arbeiten. Es können dann die Spaltenbreite und Zeilenhöhe <u>statische</u> Werte erhalten. Die Werte können in Pixel oder in Bildanteilen angegeben werden. 
+Es ist auch möglich teildynamisch zu arbeiten. Die Spaltenbreite und Zeilenhöhe kann auch <u>statische</u> Werte erhalten. Diese Werte können entweder in Bildanteilen oder in Pixel angegeben werden.
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Settings_dynamisch_01.gif)
 
 ## <a name="Die Aufgabenelemente"></a>Die Aufgabenelemente
 
+### Elementen Auswahl
+
 Die Elemente werden auf 2 Gruppen verteilt (Reiter 1 und 2). 
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
 
+Nach der Auswahl eines Elements (linke Maustaste) wird es im Abschnitt angelegt. Ist der Abschnitt dynamisch, wird das zuerst gewählte Element in der ersten Abschnittszeile angelegt. Kommen weitere Elemente hinzu, werden diese aufsteigend der nächsten Zeile innerhalb des Abschnittes zugeordnet. Die so angelegten Elemente haben noch keine feste Positionszuordnung im Abschnitt. Sie werden erst einmal in eine freie Zeile des Abschnittes gelegt, damit sie dort markiert und deren Eigenschaften verändert werden können. 
+
+### Elementen Eigenschaften
+
 Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
-**An dieser Stelle wird nicht auf jeden Parameter jedes Elements eingegangen, weil die meisten Parameter selbsterklärend sein sollten.**
+**Da die meisten Parameter selbsterklärend sind, werden wir an dieser Stelle nicht auf jeden Parameter eingehen.**
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-**A:** <br>
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_A.png)
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
-**B:** <br>
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_B.png)
 Hier können Parameter zur Positionierung und Dimensionierung des Elements bedient werden.
 
-**C:** <br> 
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_C.png) 
 Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen usw. gesetzt werden.
+
 **Die nachfolgend beschriebenen Parameter beginnen immer mit dem Buchstaben des Reiters unter dem  sie zu finden sind (A,B,C).**
 
 ### Globale Parameter
@@ -98,8 +105,8 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 Nachfolgend sind Parameter erklärt, die jedes Element besitzt und die nicht zwingend selbsterklärend sind.
 
 **A: ID:** <br>
-Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.Die ID kann individuell angepasst werden. 
-
+Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.
+Die ID kann individuell angepasst werden. 
 > **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
 
 **B: Mindestbreite:** <br>
