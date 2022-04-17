@@ -89,7 +89,7 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_A.png) <br>
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_A_01.png) <br>
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
 ![Eigenschaften_B](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_B.png) <br>
