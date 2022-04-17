@@ -100,12 +100,26 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 
 #### Basis-Parameter
 
-Einige Parameter sind für jedes Element zu finden. Bspw. hat jedes Element eine ID und Parameter, die die Position eines Elementes angeben. Diese Parameter werden an dieser Stelle als **Basis-Parameter** beschrieben. Außerdem gibt es **spezifische Parameter**, die nur dem entsprechenden Element zur Verfügung stehen. Damit nicht bei jedem Element die **Basis-Parameter** beschrieben werden müssen (diese weisen ja immer die selbe Funktionalität auf), soll vorab eine Zusammenstellung und Beschreibung dieser erfolgen. Die **spezifischen Parameter** und deren Funktionen werden dann in der Beschreibung des Elementes behandelt.
+Einige Parameter sind für jedes Element zu finden. Bspw. hat jedes Element eine ID und Parameter, die die Position eines Elementes angeben. Diese Parameter werden an dieser Stelle als **Basis-Parameter** beschrieben. Außerdem gibt es **spezifische Parameter**, die nur dem entsprechenden Element zur Verfügung stehen. Damit nicht für jedes Element die **Basis-Parameter** beschrieben werden müssen (diese weisen ja immer die selbe Funktionalität auf), soll vorab eine Zusammenstellung und Beschreibung dieser erfolgen. Die **spezifischen Parameter** und deren Funktionen, werden dann in den Beschreibungen zu den Elementen behandelt.
 
 **A:** `ID:` <br>
 Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.
 Die ID kann individuell angepasst werden. 
 > **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
+
+**A:** `Pflichtfeld:` <br>
+Wird dieser Parameter aktiviert, kann bei der späteren Testdurchführung im **Testcenter** die Navigation zur nächsten Aufgabe blockiert werden. Die Navigation ist dann erst möglich, wenn dieses Element bedient wurde. Bspw. gilt ein *Eingabefeld* als bedient, wenn in dieses ein oder mehrere Zeichen eingegeben wurden.
+
+**A:** `Schreibschutz:` <br>
+Dieser Parameter ist eigentlich selbsterklärend. Er weist allerdings noch einige Besonderheiten auf, die an dieser Stelle genannt werden sollten. <br> 
+Wird dieser Parameter aktiviert, werden Eingaben mittels Tastatur nicht angenommen. Auch wenn der Parameter: `Tastatur einblenden` aktiviert ist, wird die virtuelle Tastatur nicht eingeblendet. Einzige Eingabemöglichkeit bietet dann nur die Auswahl einer *Eingabehilfe*. Ist eine Eingabehilfe aktiviert, wird diese auch bei Schreibschutz eingeblendet und entsprechende Zeichen können in das Feld eingegeben werden. Hintergrund: Auf diese Weise ist es möglich nur bestimmte gewünschte Eingaben zuzulassen. <br>
+
+**A:** `Tastatur einblenden:` <br>
+Dieser Parameter wird hauptsächlich für die Nutzung an einem Pad verwendet. Es kann gewünscht sein, dass Eingaben über die Pad eigene Tastatur nicht erlaubt sind. Bspw. können die Automatismen bzgl. Groß-/ Kleinschreibung, die auf einer Pad-Tastatur zum Einsatz kommen können, während einer Deutsch Rechtschreibtestung problematisch sein. Das IQB hat für diesen Zweck eine eigene Tastur programmiert, die an dieser Stelle einmal als IQB-Tastatur bezeichnet werden soll. Ist diese Tastatur aktiv, wird die Tastatur nur an Geräten angezeigt an denen keine "echte" Tastatur erkannt wird. An einem Pad ohne angeschlossene Tastatur würde somit die Pad eigene Tastatur unterdrück und nur die IQB-Tastatur angezeigt werden. Ist an einem Pad zusätzlich noch eine "echte" Tastatur angeschlossen, wird bei einem Klick in das entsprechende Eingabefeld zuerst die IQB-Tastatur angezeigt. Erfolgt ein Tastendruck auf der "echten" Tastatur, wird diese Tastatur erkannt und die IQB-Tastatur wird wieder ausgeblendet.
+
+**A:** `Eingabehilfe:` <br>
+Es können verschiedene Eingabehilfen aus deiner Liste gewählt werden. Wurde eine Eingabehilfe gewählt, ist zu beachten, dass diese auch angezeigt werden würde, wenn das Element mit einem Schreibschutz versehen wird.
+
 
 **B:** `Mindestbreite:` <br>
 Legt die Mindestbreite eines Elements fest. Wird im dynamischen Abschnitt das Wiedergaberfenster oder der Bildschirm verkleinert, verkleinert sich dieses Element nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint eine horizontale Bildlaufleiste. Über diese kann dann im Bild navigiert werden.
@@ -114,7 +128,7 @@ Legt die Mindestbreite eines Elements fest. Wird im dynamischen Abschnitt das Wi
 Gleich wie Mindestbreite, nur bezogen auf die Höhe des Elements.
 
 **B:** `Raster:` <br>
-Legt fest über welche Bereiche im Abschnittsraster sich das Element erstreckt. Ein Element kann sich auch über mehrere Spalten und Zeilen erstrecken.
+Die hier enthalten Parameter: *Spalte, Zeile, Spalten- und Zeilenspanne* legen fest, in welcher Zeile und Spalte sich das Element befinden soll. Hier kann auch festgelegt werden, ob sich das Element über mehrere Spalten bzw. Zeilen erstrecken soll.
 
 **B:** `Abstand:` <br>
 Legt die X-/ Y-Position eines Elements innerhalb einer Rasterzelle fest. Soll bspw. ein Abstand zu einem benachbarten Element erzeugt werden, wäre das eine Möglichkeit.
