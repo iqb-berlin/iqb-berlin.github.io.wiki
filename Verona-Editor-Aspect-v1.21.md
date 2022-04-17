@@ -89,13 +89,13 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 
 ![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
-![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Eigensch_Reiter_A.png) <br>
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_A.png) <br>
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
-![Eigenschaften_B](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Eigensch_Reiter_B.png) <br>
+![Eigenschaften_B](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_B.png) <br>
 Hier können Parameter zur Positionierung und Dimensionierung des Elements bedient werden.
 
-![Eigenschaften_C](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Eigensch_Reiter_C.png) <br>
+![Eigenschaften_C](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AS_Settings_C.png) <br>
 Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werden, bspw. können hier Hintergrundfarben, Schriftgrößen usw. gesetzt werden.
 
 **Die nachfolgend beschriebenen Parameter beginnen immer mit dem Buchstaben des Reiters unter dem  sie zu finden sind (A,B,C).**
