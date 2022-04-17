@@ -92,7 +92,7 @@ Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eig
 ![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_A_Neu.png)
 Hier sind die eigentlichen Funktionen eines Elements zu finden. Am Bsp. eines Text-Elements könnte hier der enthaltene Text festgelegt und Markierungsoptionen zugeschaltet werden.
 
-![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_B_Neu.png)
+![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_B_Neu.png) <br>
 Hier können Parameter zur Positionierung und Dimensionierung des Elements bedient werden.
 
 ![Eigenschaften_A](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Settings_Reiter_C_Neu.png) 
