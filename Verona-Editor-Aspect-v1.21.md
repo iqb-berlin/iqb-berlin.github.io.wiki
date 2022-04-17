@@ -104,7 +104,7 @@ Hier können Einstellungen bzgl. der Gestaltung eines Elements vorgenommen werde
 
 Einige Parameter sind für jedes Element zu finden. Bspw. hat jedes Element eine ID und Parameter, die die Position eines Elementes angeben. Diese Parameter werden an dieser Stelle als **Basis-Parameter** beschrieben. Außerdem gibt es spezifische Parameter, die nur dem entsprechenden Element zur Verfügung stehen. Damit nicht bei jedem Element die **Basis-Parameter** beschrieben werden müssen (diese weisen ja immer die selbe Funktionalität auf), soll vorab eine Zusammenstellung und Beschreibung dieser erfolgen. 
 
-**A:** *ID:* <br>
+**A:** `ID:` <br>
 Jedes Element besitzt eine eindeutige ID. Über diese ID wird das Element identifiziert. Bei der Auswertung können die Antworten so einem Element zugeordnet werden.
 Die ID kann individuell angepasst werden. 
 > **IDs können nicht doppelt vergeben werden innerhalb einer Unit.**
