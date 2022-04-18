@@ -2,8 +2,10 @@
 
 <table>
 	<tr>
+		<td><a href="#Element:Text">Text</a></td>
 		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
 		<td><a href="#Element:Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
+		<td><a href="#Element:Ablegeliste">Ablegeliste</a></td>
 		<td><a href="#Element:Bild">Bild</a></td>
 		<td><a href="#Element:Audio">Audio</a></td>
 		<td><a href="#Element:Video">Video</a></td>
