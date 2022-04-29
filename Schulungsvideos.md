@@ -129,7 +129,6 @@ Teil 4:
 
 > Einführung in den Aspect-Editor<br>
 * Grundlegende Funktionen und Bedienung des Editors
-* Aufbau einer Beispielaufgabe mit häufig eingesetzten Elementen
 
 </td></tr>
 <td>
@@ -138,11 +137,11 @@ Teil 4:
 
 > 16:9<br>
 > UT: nein<br>
-> Inhaltsverzeichnis: ja<br>
+> Inhaltsverzeichnis: nein<br>
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
-> Dauer: 42:00 [h]:[min]<br>
+> Dauer: 20:00 [h]:[min]<br>
 
 </td></tr>
 <tr>
@@ -150,7 +149,8 @@ Teil 4:
 
 **Stand:**
 
-> Dezember 2021
+> März 2022
+> Editorversion: 1.30.0
 
 </td></tr>
 <tr>
