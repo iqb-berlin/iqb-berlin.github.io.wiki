@@ -149,7 +149,7 @@ Teil 4:
 
 **Stand:**
 
-> März 2022
+> März 2022 <br>
 > Editorversion: 1.30.0
 
 </td></tr>
