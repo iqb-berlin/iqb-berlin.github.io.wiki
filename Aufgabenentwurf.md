@@ -2,16 +2,12 @@
 <tr>
 <th align=left width=1000>
 
-## :large_blue_circle: Aufruf des Teststudios
+### :large_blue_circle: Aufruf des Teststudios
 <th align=left width=1000>
 
 ## 
 </th>
-</th>
-<th align=left width=1000>
 
-## 
-</th>
 </tr>
 <tr>
 <td>
