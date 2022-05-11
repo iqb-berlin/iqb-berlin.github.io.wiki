@@ -2,8 +2,7 @@
 <tr>
 <th align=left width=1000>
 
-:red_circle: 
-### Aufruf des Teststudios
+:large_blue_circle: Aufruf des Teststudios
 
 </th>
 </tr>
