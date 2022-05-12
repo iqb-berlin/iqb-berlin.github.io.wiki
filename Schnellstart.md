@@ -9,3 +9,5 @@ todo: - weitere Inhalte
 > ## [2. Die Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/SCHULUNGSVIDEOS)
 
 > ## [3. Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Gut-zu-wissen-Videos)
+
+[:red_circle:](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Gut-zu-wissen-Videos)
