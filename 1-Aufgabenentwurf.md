@@ -17,7 +17,8 @@ todo: - weitere Inhalte
 
 Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
  
-:heavy_exclamation_mark: Das Teststudio muss dazu auf einem Server installiert sein. Hier ist die Adresse des Teststudio auf einem IQB-Server zu sehen.
+:heavy_exclamation_mark: <br>
+Das Teststudio muss dazu auf einem Server installiert sein. Hier ist die Adresse des Teststudio auf einem IQB-Server zu sehen.
 
 </td></tr>
 <td>
