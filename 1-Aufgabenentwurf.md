@@ -24,7 +24,7 @@ Eingabe der Adresse des Teststudios in einem Browser.
 </td></tr>
 <td>
 
-Inhalt
+### Arbeitsbereich wählen
 
 </td></tr>
 <tr>
