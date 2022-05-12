@@ -49,7 +49,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 :heavy_exclamation_mark: Die Administrator*innen geben Bereiche für Sie frei.
 
-![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl.png)
+![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
 
 </td>
