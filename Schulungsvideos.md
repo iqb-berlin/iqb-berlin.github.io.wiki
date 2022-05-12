@@ -1,4 +1,4 @@
-> **Nachfolgend sind alle Videos aufgelistet,<br> die einen detalierten Einblick in die TBA Instrumentarien verschaffen.**
+> **Nachfolgend sind alle Videos aufgelistet, die einen detalierten Einblick in die TBA Instrumentarien verschaffen.**
 
 <table border=1>
 <tr>
