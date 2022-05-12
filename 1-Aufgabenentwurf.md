@@ -4,7 +4,7 @@ Stand: 12.05.22
 todo: - weitere Inhalte
       
 ```
-<table border=1>
+<table border=0>
 <tr>
 <th align=left width=1000>
 
