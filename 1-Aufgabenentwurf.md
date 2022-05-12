@@ -31,7 +31,7 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
 
 Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 
-:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator*innen.
+:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
 
 ![TS_Anmeldung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Anmeldung.gif)
 
@@ -48,7 +48,7 @@ Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 
 Wählen Sie Ihren Arbeitsbereich aus.
 
-:heavy_exclamation_mark: Die Administrator*innen geben Bereiche für Sie frei.
+:heavy_exclamation_mark: Die Administrator\*innen geben Bereiche für Sie frei.
 
 ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
@@ -69,7 +69,7 @@ Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch
 
 ![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen.gif)
 
-
+:heavy_exclamation_mark: Vergeben Sie für den Kurznamen eindeutige ID-fähige Namen.
 
 </td></tr>
 
