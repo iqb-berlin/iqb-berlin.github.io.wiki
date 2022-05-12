@@ -20,6 +20,7 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
 :heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
 
 </td></tr>
+<tr>
 <td>
 
 ### :heavy_check_mark: Anmeldung
@@ -52,23 +53,13 @@ Wählen Sie Ihren Arbeitsbereich aus.
 ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
 
-</td>
-</tr>
+</td></tr>
+<tr>
 <td>
 
 ### :heavy_check_mark: Anmeldung
 
-</td>
+</td></tr>
 
 
 </table>
-
-
-
-
-
-<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bw_Button_final.png" align="left">
-</a>
-</div>
