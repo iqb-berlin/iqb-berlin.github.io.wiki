@@ -40,9 +40,9 @@ Teil 4:
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: mittel<br>
-> Dauer Teil1: 15:37 [h]:[min]<br>
-> Dauer Teil2: 29:21 [h]:[min]<br>
-> Dauer Teil3: 33:30 [h]:[min]<br>
+> Dauer Teil1: 15:37 [min]:[s]<br>
+> Dauer Teil2: 29:21 [min]:[s]<br>
+> Dauer Teil3: 33:30 [min]:[s]<br>
 > Dauer Teil4: in Vorbereitung
 
 </td></tr>
@@ -92,7 +92,7 @@ Teil 4:
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: mittel<br>
-> Dauer: 24:47 [h]:[min]<br>
+> Dauer: 24:47 [min]:[s]<br>
 
 </td></tr>
 <tr>
@@ -128,8 +128,8 @@ Teil 4:
 **Inhalt:**
 
 > Einführung in den Aspect-Editor in **Version 1.30**<br>
-* Grundlegende Funktionen und Bedienung des Editors
-* kein expliziter Aufgabenentwurf
+* grundlegende Funktionen und Bedienung des Editors
+* es wird kein expliziter Aufgabenentwurf aufgezeigt
 
 </td></tr>
 <td>
@@ -142,7 +142,7 @@ Teil 4:
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
-> Dauer: 20:00 [h]:[min]<br>
+> Dauer: 18:00 [min]:[s]<br>
 
 </td></tr>
 <tr>
@@ -190,7 +190,7 @@ Teil 4:
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
-> Dauer: 20:00 [h]:[min]<br>
+> Dauer: 42:00 [min]:[s]<br>
 
 </td></tr>
 <tr>
@@ -198,7 +198,7 @@ Teil 4:
 
 **Stand:**
 
-> März 2022 <br>
+> Dezember 2021 <br>
 > Editorversion: 1.19.0
 
 </td></tr>
@@ -241,7 +241,7 @@ Teil 4:
 > Kategorie: Schulung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
-> Dauer: 05:54 [h]:[min]<br>
+> Dauer: 05:54 [min]:[s]<br>
 
 </td></tr>
 <tr>
