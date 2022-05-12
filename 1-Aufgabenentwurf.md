@@ -15,7 +15,9 @@ todo: - weitere Inhalte
 <tr>
 <td>
 
-füllen
+Eingabe der Adresse des Teststudios in einem Browser. Das Teststudio muss dazu auf einem Server installiert sein.
+
+
 
 </td></tr>
 <td>
