@@ -24,13 +24,15 @@ Eingabe der Adresse des Teststudios in einem Browser.
 </td></tr>
 <td>
 
-### Arbeitsbereich wählen
+### Anmeldung
 
 </td></tr>
 <tr>
 <td>
 
-Inhalt
+Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
+:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator*innen.
+
 
 </td></tr>
 <tr>
