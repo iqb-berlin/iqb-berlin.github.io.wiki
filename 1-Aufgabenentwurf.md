@@ -19,7 +19,7 @@ Eingabe der Adresse des Teststudios in einem Browser.
  
 :heavy_exclamation_mark: Das Teststudio muss dazu auf einem Server installiert sein.
 
-![TS_Adresseingabe](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Adresseingabe_001.gif)
+![TS_Adresseingabe](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Adresseingabe_002.gif)
 
 </td></tr>
 <td>
