@@ -39,7 +39,7 @@ Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 <tr>
 <td>
 
-## Arbeitsbereich wählen
+### Arbeitsbereich wählen
 
 </td></tr>
 <tr>
