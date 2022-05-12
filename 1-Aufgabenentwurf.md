@@ -34,7 +34,7 @@ Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 
 :heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator*innen.
 
-[!TS_Anmeldung]()
+![TS_Anmeldung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Anmeldung.gif)
 
 
 </td></tr>
