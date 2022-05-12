@@ -19,7 +19,7 @@ Eingabe der Adresse des Teststudios in einem Browser.
  
 :heavy_exclamation_mark: Das Teststudio muss dazu auf einem Server installiert sein.
 
-**www.teststudio.iqb.hu-berlin.de**
+**www.iqb-teststudio.de**
 
 </td></tr>
 <td>
