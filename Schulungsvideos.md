@@ -127,7 +127,7 @@ Teil 4:
 
 **Inhalt:**
 
-> Einführung in den Aspect-Editor<br>
+> Einführung in den Aspect-Editor in Version 1.30<br>
 * Grundlegende Funktionen und Bedienung des Editors
 
 </td></tr>
