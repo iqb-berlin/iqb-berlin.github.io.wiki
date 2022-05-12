@@ -30,7 +30,7 @@ Eingabe der Adresse des Teststudios in einem Browser.
 <tr>
 <td>
 
-Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
+Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.<br>
 :heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator*innen.
 
 
