@@ -58,7 +58,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 ### :heavy_check_mark: Anmeldung
 
-</td></tr>
+</td>
 
 
 </table>
