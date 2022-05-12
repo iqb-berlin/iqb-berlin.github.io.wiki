@@ -22,7 +22,7 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
 </td></tr>
 <td>
 
-### Anmeldung
+### :heavy_check_mark: Anmeldung
 
 </td></tr>
 <tr>
@@ -39,7 +39,7 @@ Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 <tr>
 <td>
 
-### Arbeitsbereich wählen
+### :heavy_check_mark: Arbeitsbereich wählen
 
 </td></tr>
 <tr>
