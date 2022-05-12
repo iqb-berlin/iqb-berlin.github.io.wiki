@@ -2,6 +2,6 @@
 
 > Diese Videos sind auch im Verlauf der einzelnen Kapitel zu finden.
 
-* [TBA Einführende Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Einf%C3%BChrende-Videos)
+* [Einführende Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Einf%C3%BChrende-Videos)
 * [Schulungsvideos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/SCHULUNGSVIDEOS)
 * [Gut zu wissen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Gut-zu-wissen-Videos)
