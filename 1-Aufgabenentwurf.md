@@ -8,7 +8,7 @@ todo: - weitere Inhalte
 <tr>
 <th align=left width=1000>
 
-### Teststudio öffnen
+:white_check_mark: ### Teststudio öffnen
 
 </th>
 </tr>
