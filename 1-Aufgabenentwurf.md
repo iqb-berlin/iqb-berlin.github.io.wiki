@@ -15,7 +15,8 @@ todo: - weitere Inhalte
 <tr>
 <td>
 
-Eingabe der Adresse des Teststudios in einem Browser. Das Teststudio muss dazu auf einem Server installiert sein.
+Eingabe der Adresse des Teststudios in einem Browser. 
+:heavy_exclamation_mark: Das Teststudio muss dazu auf einem Server installiert sein.
 
 
 
