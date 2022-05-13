@@ -11,12 +11,12 @@ Werden Aufgaben mit dem **Teststudio** entworfen, können diese abschließend in
 
 Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter** in diesem Schnelleinstieg:
 
-<table border=0>
+<table border=0 >
     <tr>
-        <th align=center>
+        <th align=center width=500>
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio">DAS TESTSTUDIO</a>
         </th>
-        <th align=center>
+        <th align=center width=500>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Das Testcenter</a>
         </th>
     </tr>
