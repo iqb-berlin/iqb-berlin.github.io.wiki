@@ -9,9 +9,17 @@ Eine Anwendung wird für die Aufgabenentwicklung verwendet und trägt den Namen 
 Werden Aufgaben mit dem **Teststudio** entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Teststudio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
 
 
-Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter** in diesem Schnelleinstieg.
+Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter** in diesem Schnelleinstieg:
 
-### [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
-### [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+<table border=0>
+    <tr>
+        <th align=center width=1000>
+            ## [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
+        </th>
+        <th align=center width=1000>
+            ## [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+        </th>
+    </tr>
+</table>
 
 Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
