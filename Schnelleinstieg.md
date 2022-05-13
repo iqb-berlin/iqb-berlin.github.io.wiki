@@ -22,4 +22,4 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
     </tr>
 </table>
 
-Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
+:information_source: Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
