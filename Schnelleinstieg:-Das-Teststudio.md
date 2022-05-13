@@ -5,13 +5,13 @@ todo: - weitere Inhalte
       
 ```
 <table border=1>
-<tr>
-<th align=center width=1000>
+    <tr>
+        <th align=center width=1000>
 
-### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
+        ### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
 
-</th>
-</tr>
+        </th>
+    </tr>
 <tr>
 <td>
 
