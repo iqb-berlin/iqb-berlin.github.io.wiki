@@ -4,7 +4,7 @@ Stand: 12.05.22
 todo: - weitere Inhalte
       
 ```
-Im Rahmen der digitalisierten Testung hat das IQB 2 webbasierte Anwendungen entwickelt.
+Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
 Eine Anwendung wird für die Aufgabenentwicklung verwendet und trägt den Namen **Teststudio**. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung verwendet.
 Werden Aufgaben mit dem **Teststudio** entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Teststudio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
 
@@ -13,3 +13,5 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
 
 ## [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
 ## [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+
+Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
