@@ -119,7 +119,7 @@ Jetzt gehts los! Starten Sie den zuvor ausgewählten Editor mithilfe des gleichn
 
 Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. Ich wähle einmal ein Textelement.
 
-![TS_Elementauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementauswahl.gif)
+![TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl.gif)
 
 Vielleicht möchten Sie die Aufgabe vorher betrachten bevor sie ausgegeben wird? Dann klicken Sie auf den Reiter Vorschau.
 
