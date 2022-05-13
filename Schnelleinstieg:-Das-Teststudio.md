@@ -9,10 +9,13 @@ todo: - weitere Inhalte
 <table border=0>
 <tr>
 <th align=left width=1000>
-
-### :heavy_check_mark: Teststudio öffnen
-
+##Entwerfen Sie Ihre erste Aufgabe!
 </th>
+</tr>
+<tr>
+<td>
+### :heavy_check_mark: Teststudio öffnen
+</td>
 </tr>
 <tr>
 <td>
