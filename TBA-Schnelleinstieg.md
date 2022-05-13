@@ -13,10 +13,10 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
 
 <table border=0>
     <tr>
-        <th align=center width=100>
+        <th align=center width=500>
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio">DAS TESTSTUDIO</a>
         </th>
-        <th align=center width=100>
+        <th align=center width=500>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Das Testcenter</a>
         </th>
     </tr>
