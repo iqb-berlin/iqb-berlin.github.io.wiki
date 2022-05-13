@@ -20,4 +20,5 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
     </tr>
 </table>
 
+
 :information_source: Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
