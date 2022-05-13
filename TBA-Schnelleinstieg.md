@@ -14,7 +14,7 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
 <table border=0>
     <tr>
         <th align=center width=1000>
-            jfhgjhfjghf
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Link-Text</a>
         </th>
         <th align=center width=1000>
             [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
