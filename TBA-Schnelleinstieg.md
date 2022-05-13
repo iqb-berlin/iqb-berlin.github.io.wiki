@@ -15,12 +15,12 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
     <tr>
         <th align=center width=1000>
 
-            ## [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
+            [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
         
         </th>
         <th align=center width=1000>
 
-            ## [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+            [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
         
         </th>
     </tr>
