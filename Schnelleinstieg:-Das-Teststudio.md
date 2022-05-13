@@ -93,20 +93,21 @@ Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Edito
 Ist der Editor ausgewählt muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann in der Vorschau, aber auch später bei der Testdurchführung im **Testcenter** wieder.
 
 
-:information_source: Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
+:heavy_exclamation_mark: Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
+
+:heavy_exclamation_mark: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
 
 </td></tr>
+<tr>
+<td>
 
+### :heavy_check_mark: Der Editor
 
+</td></tr>
+<tr>
+<td>
 
-
-
-
-
-
-
-
-
+Jetzt gehts los! Starten Sie die gewählten Editor mithilfe des gleichnamigen Reiters.
 
 
 
