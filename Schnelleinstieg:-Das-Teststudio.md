@@ -4,11 +4,11 @@ Stand: 12.05.22
 todo: - weitere Inhalte
       
 ```
-<table border=0>
+<table border=1>
 <tr>
 <th align=center width=1000>
 
-## Entwerfen Sie Ihre erste Aufgabe!
+### Entwerfen Sie Ihre erste Aufgabe!
 
 </th>
 </tr>
