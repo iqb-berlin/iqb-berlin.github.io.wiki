@@ -14,10 +14,10 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
 <table border=0>
     <tr>
         <th align=center width=1000>
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Link-Text</a>
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center width=1000>
-            [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Das Testcenter</a>
         </th>
     </tr>
 </table>
