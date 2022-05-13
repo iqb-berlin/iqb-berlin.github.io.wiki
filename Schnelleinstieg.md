@@ -1,6 +1,12 @@
+```yaml
+Dokumentstatus: in Bearbeitung (THuste)
+Stand: 12.05.22
+todo: - weitere Inhalte
+      
+```
 Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
 
-Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Teststudio**. Für die Entwicklung ist dann ein entsprechender **Editor** in das **Teststudio** intergriert. 
+Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Teststudio**. Ein intigrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. 
 
 Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
 
