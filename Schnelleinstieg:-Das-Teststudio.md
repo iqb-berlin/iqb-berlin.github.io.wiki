@@ -107,15 +107,35 @@ Ist der Editor ausgewählt muss auch ein zum Editor passender Player gewählt we
 <tr>
 <td>
 
-Jetzt gehts los! Starten Sie die gewählten Editor mithilfe des gleichnamigen Reiters.
+Jetzt gehts los! Starten Sie den zuvor ausgewählten Editor mithilfe des gleichnamigen Reiters.
+
+
+Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an. Ich wähle einmal ein Textelement.
 
 
 
+:heavy_exclamation_mark: Speichern Sie die Aufgabe mal wieder!
+
+</td></tr>
+<tr>
+<td>
+
+### :heavy_check_mark: Ausgabe der Aufgabe
+
+</td></tr>
+<td>
+
+Jetzt können Sie Ihre Aufgabe mit dem **Teststudio** ausgeben lassen.
 
 
 
+Was hat das **Teststudio** erzeugt?
 
+Es wird zu jeder Aufgabe jeweils eine Voud-Datei und eine Xml-Datei erzeugt. Außerdem werden noch 2 andere Dateien erzeugt, eine `Testtakers.xml` und eine `Booklet.xml`. Im Schnelleinstieg zum **Testcenter** werden wir uns diese beiden Dateien noch einmal näher anschauen. Alles wird in einer Zip-Datei verpackt ausgegeben.
 
+:information_source: Hiermit ist der Aufgabenentwurf mit dem Teststudio abgeschlossen!
+
+</td></tr>
 
 
 </table>
