@@ -8,7 +8,7 @@ todo: - weitere Inhalte
 <tr>
 <th align=center width=1000>
 
-### Entwerfen Sie Ihre erste Aufgabe!
+### E n t w e r f e n  S i e  I h r e  e r s t e  A u f g a b e !
 
 </th>
 </tr>
