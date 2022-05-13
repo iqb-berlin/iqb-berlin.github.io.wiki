@@ -4,56 +4,57 @@ Stand: 12.05.22
 todo: - weitere Inhalte
       
 ```
-## Entwerfen Sie Ihre erste Aufgabe!
-
 <table border=0>
-<tr>
-<th align=left width=1000>
-##Entwerfen Sie Ihre erste Aufgabe!
-</th>
-</tr>
-<tr>
-<td>
-### :heavy_check_mark: Teststudio öffnen
-</td>
-</tr>
-<tr>
-<td>
+    <tr>
+        <th align=left width=1000>
+            ##Entwerfen Sie Ihre erste Aufgabe!
+        </th>
+    </tr>
+    <tr>
+        <td>
+            ### :heavy_check_mark: Teststudio öffnen
+        </td>
+    </tr>
+    <tr>
+        <td>
 
-Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
- 
-:heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
+            Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
 
-</td></tr>
-<tr>
-<td>
+            :heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein. 
+        
+        </td>
+    </tr>
+    <tr>
+        <td>
 
-### :heavy_check_mark: Anmeldung
+            ### :heavy_check_mark: Anmeldung
+        
+        </td>
+    </tr>
+    <tr>
+        <td>
 
-</td></tr>
-<tr>
-<td>
+            Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
 
-Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
+            :heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
 
-:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
+            ![TS_Anmeldung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Anmeldung.gif)
+        
+        </td>
+    </tr>
+    <tr>
+        <td>
+            
+            ### :heavy_check_mark: Arbeitsbereich wählen
+        
+        </td>
+    </tr>
+    <tr>
+        <td>
+            
+            Wählen Sie Ihren Arbeitsbereich aus.
 
-![TS_Anmeldung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Anmeldung.gif)
-
-
-</td></tr>
-<tr>
-<td>
-
-### :heavy_check_mark: Arbeitsbereich wählen
-
-</td></tr>
-<tr>
-<td>
-
-Wählen Sie Ihren Arbeitsbereich aus.
-
-:heavy_exclamation_mark: Die Administrator\*innen geben Bereiche für Sie frei.
+            :heavy_exclamation_mark: Die Administrator\*innen geben Bereiche für Sie frei.
 
 ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
