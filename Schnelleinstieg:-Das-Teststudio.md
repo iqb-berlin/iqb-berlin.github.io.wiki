@@ -5,27 +5,24 @@ todo: - weitere Inhalte
       
 ```
 <table border=1>
-<tr>
-<th align=center width=1000>
-
-### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
-
-</th>
-</tr>
-<tr>
-<td>
-
-### :heavy_check_mark: Teststudio öffnen
-
-</td></tr>
-<tr>
-<td>
-
-Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
+    <tr>
+        <th align=center width=1000>
+            ### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
+        </th>
+    </tr>
+    <tr>
+        <td>
+            ### :heavy_check_mark: Teststudio öffnen
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
  
-:heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
+            :heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
 
-</td></tr>
+</td>
+</tr>
 <tr>
 <td>
 
