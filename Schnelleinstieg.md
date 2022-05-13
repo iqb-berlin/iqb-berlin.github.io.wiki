@@ -17,7 +17,7 @@ Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter*
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center width=500>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter">Das Testcenter</a>
+             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Testcenter">Das Testcenter</a>
         </th>
     </tr>
 </table>
