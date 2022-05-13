@@ -11,7 +11,7 @@ Werden Aufgaben mit dem **Teststudio** entworfen, können diese abschließend in
 
 Erfahren Sie mehr über die beiden Anwendungen: **Teststudio** und **Testcenter** in diesem Schnelleinstieg.
 
-## [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
-## [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
+### [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Teststudio)
+### [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Das-Testcenter)
 
 Detailiertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
