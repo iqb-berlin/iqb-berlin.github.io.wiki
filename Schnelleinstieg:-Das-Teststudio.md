@@ -6,7 +6,7 @@ todo: - weitere Inhalte
 ```
 <table border=0>
 <tr>
-<th align=left center=1000>
+<th align=center width=1000>
 
 ## Entwerfen Sie Ihre erste Aufgabe!
 
