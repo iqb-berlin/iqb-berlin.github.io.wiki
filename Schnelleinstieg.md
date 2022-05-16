@@ -13,7 +13,7 @@ Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdur
 Sind Aufgaben mit dem **Teststudio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Teststudio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
 
 
-Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz kennen:
+Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** anhand eines kleinen Beispiels doch einmal kurz kennen:
 
 <table border=0 >
     <tr>
