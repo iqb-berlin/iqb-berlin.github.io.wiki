@@ -30,22 +30,9 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
  
 :heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
 
-</td></tr>
-<tr>
-<td>
-
-### :heavy_check_mark: Anmeldung
-
-</td></tr>
-<tr>
-<td>
-
-Melden Sie sich mit Ihren Zugangsdaten am Teststudio an.
+Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
 
 :heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
-
-![TS_Anmeldung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Anmeldung.gif)
-
 
 </td></tr>
 <tr>
