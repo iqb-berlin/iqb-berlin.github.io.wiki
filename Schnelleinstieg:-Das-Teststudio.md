@@ -1,7 +1,7 @@
 ```yaml
-Dokumentstatus: in Bearbeitung (THuste)
-Stand: 13.05.22
-todo: - weitere Inhalte
+Dokumentstatus: Review (THuste)
+Stand: 16.05.22
+todo: - warte auf Feedback
       
 ```
 <table border=1>
