@@ -1,6 +1,6 @@
 ## [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
-### [TBA Schnelleinstieg](Schnelleinstieg)
+### [Schnelleinstieg](Schnelleinstieg)
 
 ### [1 Einführung](1-Einführung)
 
