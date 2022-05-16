@@ -2,6 +2,8 @@
 
 ### [Schnelleinstieg](Schnelleinstieg)
 
+[Das Teststudio](Schnelleinstieg:-Das-Teststudio)<br>
+[Das Testcenter](Schnelleinstieg:-Das-Testcenter)
 ---
 
 ### [1 Einführung](1-Einführung)
