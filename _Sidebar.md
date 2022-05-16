@@ -2,7 +2,7 @@
 
 ### [Schnelleinstieg](Schnelleinstieg)
 
-[Das Teststudio](Schnelleinstieg:-Das-Teststudio)<br>
+[Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio)<br>
 
 ---
 
