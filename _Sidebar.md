@@ -2,7 +2,7 @@
 
 ### [Schnelleinstieg](Schnelleinstieg)
 
-[Das Teststudio](1.1-Überblick)<br>
+[Das Teststudio](Schnelleinstieg:-Das-Teststudio)<br>
 
 ---
 
