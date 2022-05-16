@@ -42,7 +42,7 @@ Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
 
 Wählen Sie Ihren Arbeitsbereich aus.
 
-:heavy_exclamation_mark: Die Administrator\*innen geben Bereiche für Sie frei.
+:heavy_exclamation_mark: Die Administrator\*innen geben die Bereiche für Sie frei.
 
 ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
@@ -59,11 +59,13 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch Markierung der Aufgabe.
 
+Es besteht bereits eine Aufgabe mit dem Namen: *Aufgabe 1* in meinem Arbeitsbereich und ich füge eine weiterer Aufgabe mit dem Namen: *Aufgabe 2* hinzu.
+
 :information_source: Eine Aufgabe wird auch Unit genannt!
 
 ![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen.gif)
 
-:heavy_exclamation_mark: Vergeben Sie für den Kurznamen eindeutige ID-fähige Namen. Der hier aufgezeigte Name soll nur als Beispiel dienen und wäre eigentlich nicht günstig.
+:heavy_exclamation_mark: Vergeben Sie für den Kurznamen eindeutige ID-fähige Namen. Der hier aufgezeigte Name soll an dieser Stelle nur als Beispiel dienen und ist daher nicht repräsentativ. Wählen Sie kurze Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.
 
 </td></tr>
 <tr>
@@ -75,9 +77,9 @@ Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch
 <tr>
 <td>
 
-Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über eigene Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und Sie responsives Verhalten wünschen . Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf responsives Verhalten verzichten können.
+Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über eigene Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufagebansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können.
 
-Ist der Editor ausgewählt muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann in der Vorschau, aber auch später bei der Testdurchführung im **Testcenter** wieder.
+Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder.
 
 ![TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.gif)
 
@@ -104,7 +106,7 @@ Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die A
 
 ![TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl.gif)
 
-Vielleicht möchten Sie die Aufgabe vorher betrachten bevor sie ausgegeben wird? Dann klicken Sie auf den Reiter Vorschau.
+Vielleicht möchten Sie die Aufgabe vorher betrachten bevor sie ausgegeben wird? Klicken Sie dazu auf den Reiter: *Vorschau*. Dort wird Ihre Aufgabe genau so angezeigt wie sie auch im **Testcenter** angezeigt werden würde.
 
 ![TS_Editorvorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorvorschau.gif)
 
