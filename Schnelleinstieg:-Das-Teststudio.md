@@ -1,9 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 16.05.22
-todo: - warte auf Feedback
-      
-```
 <table border=1>
 <tr>
 <th align=center width=1000>
@@ -129,9 +123,11 @@ Jetzt können Sie Ihre Aufgabe mit dem **Teststudio** ausgeben lassen.
 
 Was hat das **Teststudio** erzeugt?
 
-Es wird zu jeder Aufgabe jeweils eine Voud-Datei und eine Xml-Datei erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine `Testtakers.xml`, eine `Booklet.xml` und eine `iqb-player-aspect@1.24.html` . Im Schnelleinstieg zum **Testcenter** werden wir uns diese Dateien noch einmal näher anschauen. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
+Es wird zu jeder Aufgabe jeweils eine Voud-Datei und eine Xml-Datei erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine `Testtakers.xml`, eine `Booklet.xml` und eine `iqb-player-aspect@1.24.html`. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
 
 ![TS_Outputdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Outputdateien_03.gif)
+
+Wollen Sie noch etwas mehr zu den Testdateien erfahren? Dann ist vielleicht dieses kleine [Video](https://box.hu-berlin.de/f/2f2e553260584d20a762/) hilfreich.
 
 :information_source: Hiermit ist der Aufgabenentwurf mit dem **Teststudio** abgeschlossen!
 
