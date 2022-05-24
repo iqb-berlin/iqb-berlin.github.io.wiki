@@ -56,7 +56,7 @@
 [Newsletter-Archiv](Newsletter-Archiv)<br>
 [Testtaker‐Xml](Testtaker‐Xml)<br>
 [Unit‐Xml](Unit‐Xml)<br>
-[Verona Editor Aspect v1.21](Verona-Editor-Aspect-v1.21)<br>
+[Verona Editor Aspect v1.30](Verona-Editor-Aspect-v1.30)<br>
 [Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
 [Verona Player Aspect v1.15](Verona-Player-Aspect-v1.15)<br>
