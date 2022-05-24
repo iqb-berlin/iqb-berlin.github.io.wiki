@@ -5,11 +5,7 @@ und man sieht ein Formular zum Anmelden. Alle Daten für einen Test sind vorher 
 Das kann über ein integriertes Verwaltungsportal erfolgen oder über andere Webanwendungen, die auf den Server zugreifen.
 
 Eine grobe Einführung in das Testcenter geben auch die nachfolgenden Verlinkungen.                        
-Das IQB bietet folgende Video-Präsentationen bzgl. des Testcenters an:
-
-* [Einführung in das IQB-Testcenter](https://box.hu-berlin.de/f/a8f7aea9c751493c8d35/)
-* [Diskussion der Optionen Testcenter-Einsatz oder Implementation der Verona-Schnittstelle](https://box.hu-berlin.de/f/d23af87168fa4e9f9bb0/)
-
+Das IQB bietet folgende [Video-Präsentationen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Testcenter) bzgl. des Testcenters an.
 
 **Installation**
 
