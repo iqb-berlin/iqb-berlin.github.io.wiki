@@ -1,9 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 20.07.2021
-todo: - Weiter mit Inhalten füllen      
-```
-
 <table border=1>
   <tr>
     <td><a href="#Allgemein">Allgemein</a></td>    
