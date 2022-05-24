@@ -3,7 +3,7 @@
 <tr>
 <th align=left width=1000>
 
-### Dan-Editor
+### Dan
 
 </th>
 </tr>
@@ -54,7 +54,7 @@
 <tr>
 <th align=left width=1000>
 
-### Aspect-Editor
+### Aspect
 
 </th>
 </tr>
@@ -106,7 +106,7 @@
 <tr>
 <th align=left width=1000>
 
-### Aspect-Editor
+### Aspect
 
 </th>
 </tr>
