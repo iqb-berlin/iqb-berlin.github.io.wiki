@@ -52,7 +52,7 @@
 <tr>
 <th align=left width=1000>
 
-### Verona Player-API
+### Player-API
 
 </th>
 </tr>
