@@ -1,0 +1,52 @@
+
+
+</th>
+</tr>
+<tr>
+<td>
+
+**Inhalt:**
+
+> Einführung in den Aspect-Editor in **Version 1.19**<br>
+* Grundlegende Funktionen und Bedienung des Editors
+* Anhand eines Beispiels wird eine Aufgabe Schritt für Schritt entworfen
+
+</td></tr>
+<td>
+
+**Format:**
+
+> 16:9<br>
+> UT: nein<br>
+> Inhaltsverzeichnis: nein<br>
+> Kategorie: Schulung<br>
+> Sprache: Deutsch<br>
+> techn. Niveau: niedrig<br>
+> Dauer: 42:00 [min]:[s]<br>
+
+</td></tr>
+<tr>
+<td>
+
+**Stand:**
+
+> Dezember 2021 <br>
+> Editorversion: 1.19.0
+
+</td></tr>
+<tr>
+<td>
+
+**Link:**
+
+> https://moodle.hu-berlin.de/mod/scorm/view.php?id=3475931
+
+</td>
+</tr>
+</table>
+
+<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos">
+<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bw_Button_final.png" align="left">
+</a>
+</div>
