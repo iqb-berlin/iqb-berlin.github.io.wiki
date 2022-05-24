@@ -11,7 +11,7 @@
 
 **Inhalt:**
 
-> Vorführung der IQB Testsysteme (Teststudio und Testcenter) und deren Zusammenwirken
+> Vorführung der TBA Testsysteme (Teststudio und Testcenter) und deren Zusammenwirken
 
 </td></tr>
 <td>
