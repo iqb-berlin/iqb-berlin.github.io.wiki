@@ -3,9 +3,7 @@
 
 Die folgenden [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Editor:-Dan) werden direkt zum **Dan-Editor** angeboten
 
-Die folgenden [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Editor:-Dan) beschäftigen sich vorwiegend mit dem Aufgabenentwurf, aber auch hier werden Aufgaben mit den **Dan-Editor** erzeugt:
-
-* [Aufgabenentwurf mit dem Teststudio](https://moodle.hu-berlin.de/course/view.php?id=107279)
+Das folgende [Video:](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-TBA-Einf%C3%BChrung) "Vom Entwurf zum Test" beschäftigt sich vorwiegend mit dem Aufgabenentwurf, aber auch hier werden auch Aufgaben mit den **Dan-Editor** erzeugt:
   
 ### Übersicht
 
