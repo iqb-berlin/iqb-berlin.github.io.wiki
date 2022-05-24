@@ -47,7 +47,6 @@
 [Arbeiten mit Xml‐Dateien](Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](Booklet‐Xml)<br>
 [IQB Konventionen Aufgabengestaltung](IQB-Konventionen-Aufgabengestaltung)<br>
-[itc Toolbox: SysCheck](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/itc-Toolbox:-SysCheck)<br>
 [itc‐ToolBox](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/itc%E2%80%90ToolBox)<br>
 [Login: Anmeldeverfahren](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Anmeldeverfahren)<br>
 [Login: Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung)<br>
