@@ -2,12 +2,6 @@
 
 > Diese Videos sind auch im Verlauf der einzelnen Kapitel zu finden.
 
-* [Einführende Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Einf%C3%BChrende-Videos)
-* [Schulungsvideos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/SCHULUNGSVIDEOS)
-* [Gut zu wissen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Gut-zu-wissen-Videos)
-
-
-
 * [TBA Instrumente](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-TBA-Instrumente)
 * [Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Teststudio)
 * [Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Testcenter)
