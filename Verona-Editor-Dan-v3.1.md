@@ -1,7 +1,7 @@
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan/releases)** finden Sie die letzten aktuellen Versionsstände.
 
-Die folgenden [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Editor:-Dan)werden direkt zum **Dan-Editor** angeboten
+Die folgenden [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Editor:-Dan) werden direkt zum **Dan-Editor** angeboten
 
 Die folgenden [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Editor:-Dan) beschäftigen sich vorwiegend mit dem Aufgabenentwurf, aber auch hier werden Aufgaben mit den **Dan-Editor** erzeugt:
 
