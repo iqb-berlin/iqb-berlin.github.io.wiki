@@ -2,7 +2,7 @@
 <tr>
 <th align=left width=1000>
 
-### Verona Player
+### Player Modell
 
 </th>
 </tr>
