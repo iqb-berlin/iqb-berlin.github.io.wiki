@@ -2,57 +2,6 @@
 <tr>
 <th align=left width=1000>
 
-### Verona Schnittstelle
-
-</th>
-</tr>
-<tr>
-<td>
-
-**Inhalt:**
-
-> Beschreibung der Schnittstelle
-
-</td></tr>
-<td>
-
-**Format:**
-
-> 4:3<br>
-> UT: nein<br>
-> Inhaltsverzeichnis: nein<br>
-> Kategorie: Einführung<br>
-> Sprache: Deutsch<br>
-> techn. Niveau: mittel<br>
-> Dauer: 13:49 [min]:[s]
-
-</td></tr>
-<tr>
-<td>
-
-**Stand:**
-
-> April 2020
-
-</td></tr>
-<tr>
-<td>
-
-**Link:**
-
-> https://box.hu-berlin.de/f/a6de8bd03626451a93d0/
-
-</td>
-</tr>
-
-</table>
-
-<!--############################################# Testcenter und Verona Interface #########################################################-->
-
-<table border=1>
-<tr>
-<th align=left width=1000>
-
 ### Testcenter und Verona Schnittstelle
 
 </th>
