@@ -73,4 +73,4 @@
 ---
 
 ### [Videos](Videos)
-> Auflistung aller IQB Schulungsvideos
+> Auflistung aller Videos
