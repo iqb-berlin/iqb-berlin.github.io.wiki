@@ -8,7 +8,7 @@ todo: - warte auf Feedback
 <tr>
 <th align=center width=1000>
 
-## Führen Sie die erste Testung durch
+### Führen Sie die erste Testung durch
 
 </th>
 
@@ -26,9 +26,11 @@ Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab di
 
 :information_source: Wollen Sie noch etwas mehr zu den Testdateien erfahren? Schauen Sie sich gerne die [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Die-Testdateien) zu diesem Thema an.
 
-* öffnen der Testtakers.xml mit einem Editor
-* Anlegen einer Testperson
+Öffnen wir zuerst einmal die Testtakers1.xml mit einem Editor. Anschließend legen wir eine Testperson an. Durch das **Teststudio** wurden bereits einige zufällig 6 generierte Logins mit einem Passwort erzeugt. In diesem Fall nutzen wir diese und ändern Sie nicht.
 
+![TC_Testdateien_Testtakers_Login](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Testtakers_Login.gif)
+
+:heavy_exclamation_mark: Wählen Sie als Loginname möglichst ID-fähige Namen und vermeiden Sie Klarnamen. Das **Testcenter** prüft ob der Login bereits in einem anderen Arbeitsbereich existiert. So verringern Sie die Wahrscheinlichkeit eines Duplikates.
 
 
 </td></tr>
