@@ -16,7 +16,7 @@ todo: - warte auf Feedback
 <tr>
 <td>
 
-### :heavy_check_mark: Die Testdateien
+### :heavy_check_mark: Die Testdateien: Testtakers: Testpersonen anlegen
 
 </td></tr>
 <tr>
@@ -24,9 +24,30 @@ todo: - warte auf Feedback
 
 Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab die gewünschten Dateien für die Testung in das **Testcenter** geladen werden. Wie im Schnelleinstieg zum **Teststudio** bereits beschrieben wurde, gibt das **Teststudio** nach dem Aufgabenentwurf die zugehörigen Testdateien aus. Um nun eine Testung den spezifischen Anforderungen entsprechend durchführen zu können, können die Testdateien vor dem Laden in das **Testcenter** angepasst werden. 
 
-**Wollen Sie noch etwas mehr zu den Testdateien erfahren? Schauen Sie sich gerne die [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Die-Testdateien) zu diesem Thema an.**
+:information_source: Wollen Sie noch etwas mehr zu den Testdateien erfahren? Schauen Sie sich gerne die [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Die-Testdateien) zu diesem Thema an.
 
-#### Anlegen Login für die Testpersonen
+* öffnen der Testtakers.xml mit einem Editor
+* Anlegen einer Testperson
+
+
+
+</td></tr>
+<tr>
+<td>
+
+### :heavy_check_mark: Die Testdateien: Testtakers: Testmodus festlegen
+
+</td></tr>
+<tr>
+<td>
+
+Für jede Testung kann mithilfe eines festgelegten Modus bestimmt werden wie die Testung ablaufen soll. Soll es sich bspw. nur um einen Probelauf oder um eine finale Testung handeln.
+
+:information_source: Mehr über die Modi und deren Funktionen erfahren Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung)
+
+Wir wollen hier einmal einmal einmal eine finale Testung durchführen und wählen hierfür den Modus: run-hot-return
+
+
 
 </td></tr>
 <tr>
