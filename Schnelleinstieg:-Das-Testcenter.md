@@ -28,8 +28,7 @@ Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab di
 
 Es können für die Testung Gruppen angelegt werden, die einen bestimmten Personenkreis (Logins) enthalten.
 
-Öffnen wir zuerst einmal die Testtakers1.xml mit einem Editor. Anschließend legen wir eine Testperson an. Durch das **Teststudio** wurde bereits eine Gruppe mit Logins für Testpersonen angelegt.
-
+![TC_Testdateien_Testtakers_Group](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Testtakers_Group.gif)
 
 
 :heavy_exclamation_mark: Das **Testcenter** prüft ob der Gruppenname bereits in einem anderen Arbeitsbereich besteht. Verwenden Sie daher für den Gruppennamen Bezeichner die die Wahrscheinlichkeit verringern, dass eine solche Gruppe bereits existiert. Ein schlechter Name wäre bspw. ""Gruppe1".
