@@ -18,36 +18,36 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
 <table border=0 >
     <tr>
         <th align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Teststudio Symbol" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_002.png" alt="Alt-Text" title="Optionaler Titel" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_002.png" alt="Alt-Text" title="TS Output Symbol" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png" alt="Alt-Text" title="Die Testdateien" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_002.png" alt="Alt-Text" title="Optionaler Titel" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_002.png" alt="Alt-Text" title="Output Symbol" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Testcenter Symbol" />
         </th>
     </tr>
     <tr>
         <th align=center>
-            <a href="">Output</a>
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Teststudio</a>
         </th>
         <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
+           <a href="">Teststudio Output</a>
         </th>
         <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Die-Testdateien">Die Testdateien</a>
         </th>
         <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
+           <a href="">Testcenter Upload</a>
         </th>
         <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Testcenter">Das Testcenter</a>
         </th>
     </tr>
 </table>
