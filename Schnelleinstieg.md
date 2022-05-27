@@ -15,13 +15,13 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** und die Bearbeitun
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Teststudio Symbol" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_003.png" alt="Alt-Text" title="TS Output Symbol" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
         </th>
         <th align=center>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png" alt="Alt-Text" title="Die Testdateien" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_003.png" alt="Alt-Text" title="Output Symbol" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Input_Symbol_001.png" alt="Alt-Text" title="Output Symbol" />
         </th>
         <th align=center>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Testcenter Symbol" />
@@ -32,13 +32,13 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** und die Bearbeitun
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Teststudio</a>
         </th>
         <th align=center>
-           <a href="">Output</a>
+           <a href=""></a>
         </th>
         <th align=center>
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Die-Testdateien">Testdateien</a>
         </th>
         <th align=center>
-           <a href="">Upload</a>
+           <a href=""></a>
         </th>
         <th align=center>
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Testcenter">Testcenter</a>
