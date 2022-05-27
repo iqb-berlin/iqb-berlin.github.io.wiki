@@ -3,6 +3,7 @@
 ### [Schnelleinstieg](Schnelleinstieg)
 
 > [Das Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio)<br>
+> [Die Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Die-Testdateien)<br>
 > [Das Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Testcenter)
 
 ---
