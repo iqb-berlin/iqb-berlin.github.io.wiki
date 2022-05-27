@@ -35,7 +35,7 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
     </tr>
     <tr>
         <th align=center>
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
+            <a href="">Output</a>
         </th>
         <th align=center>
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
