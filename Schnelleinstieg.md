@@ -1,7 +1,7 @@
 ```yaml
-Dokumentstatus: Review (THuste)
-Stand: 16.05.22
-todo: - warte auf Feedback
+Dokumentstatus: in Bearbeitung (THuste)
+Stand: 13.05.22
+todo: - weitere Inhalte
       
 ```
 Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
@@ -13,15 +13,14 @@ Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdur
 Sind Aufgaben mit dem **Teststudio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Teststudio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
 
 
-Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** anhand eines kleinen Beispiels doch einmal kurz kennen:
+Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz kennen:
 
 <table border=0 >
     <tr>
         <th align=center width=500>
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
-        </th>
+            ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png)
         <th align=center width=500>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Testcenter">Das Testcenter</a>
+           ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png)
         </th>
     </tr>
 </table>
