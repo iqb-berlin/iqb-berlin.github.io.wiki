@@ -12,7 +12,7 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** und die Bearbeitun
 <table border=0 >
     <tr>
         <th align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Teststudio Symbol" />
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Teststudio Symbol" />
         </th>
         <th align=center>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
@@ -24,7 +24,7 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** und die Bearbeitun
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Input_Symbol_001.png" alt="Alt-Text" title="Output Symbol" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Testcenter Symbol" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
         </th>
     </tr>
     <tr>
