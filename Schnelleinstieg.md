@@ -18,9 +18,9 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
 <table border=0 >
     <tr>
         <th align=center width=500>
-            ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png)
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
         <th align=center width=500>
-           ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png)
+           
         </th>
     </tr>
 </table>
