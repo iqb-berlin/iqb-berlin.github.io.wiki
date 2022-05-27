@@ -19,20 +19,35 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
     <tr>
         <th align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+        </th>
+        <th align=center>
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+        </th>
+        <th align=center>
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+        </th>
+        <th align=center>
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+        </th>
+        <th align=center>
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+        </th>
+    </tr>
+    <tr>
+        <th align=center>
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Das-Teststudio">Das Teststudio</a>
         </th>
     </tr>
 </table>
