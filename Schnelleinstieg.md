@@ -17,12 +17,12 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
 
 <table border=0 >
     <tr>
-        <th align=center width=300>
+        <th align=center width=100>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
-        <th align=center width=300>
+        <th align=center width=100>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
         </th>
-        <th align=center width=300>
+        <th align=center width=100>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
         </th>
     </tr>
