@@ -24,7 +24,7 @@ Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** doch einmal kurz k
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
         </th>
         <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Testdateien_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
         </th>
         <th align=center>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Optionaler Titel" />
