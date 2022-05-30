@@ -9,7 +9,7 @@ Sind Aufgaben mit dem **Teststudio** final entworfen, können diese abschließen
 
 Lernen Sie beiden Anwendung **Teststudio** und **Testcenter** und die Bearbeitung der **Testdateien** doch einmal kurz kennen:
 
-<table border=0 >
+<table>
     <tr>
         <th align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_004.png" alt="Alt-Text" title="Teststudio Symbol" />
