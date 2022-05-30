@@ -24,13 +24,27 @@ Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab di
 <tr>
 <td>
 
-### :heavy_check_mark: Testtakers: Group anlegen
+### :heavy_check_mark: Kurze Einführung
 
 </td></tr>
 <tr>
 <td>
 
-Es können für die Testung Gruppen angelegt werden, die einen bestimmten Personenkreis (Logins) enthalten.
+Die Funktionen der Testdateien:
+
+Voud.xml
+* Inhalte einer Aufgabe (Aufgabenelemente
+
+Unit.xml
+
+* Verweis auf entsprechende Ressourcen, wie die zugehörige Voud-Datei und der verwendete Player
+* ID der Unit
+
+</td></tr>
+<tr>
+<td>
+
+Es können für die Testung Gruppen angelegt werden. Diese enthalten dann Logins für entsprechende Personenkreise.
 
 ![TC_Testdateien_Testtakers_Group](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Testtakers_Group.gif)
 
@@ -65,12 +79,26 @@ Durch das **Teststudio** wurden bereits 6 zufällig generierte Logins mit einem 
 <tr>
 <td>
 
-Für jede Testung kann mithilfe eines festgelegten Modus bestimmt werden wie die Testung ablaufen soll. Soll es sich bspw. nur um einen Probelauf oder um eine finale Testung handeln.
+Für jede Testung kann mithilfe eines festgelegten Modus bestimmt werden wie die Testung ablaufen soll. Soll es sich bspw. nur um einen Probelauf oder um eine finale Testung handeln. Wir wollen hier einmal einmal einmal eine finale Testung durchführen und wählen hierfür den Modus: run-hot-return
+
+
 
 :information_source: Mehr über die Modi und deren Funktionen erfahren Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung)
 
 Wir wollen hier einmal einmal einmal eine finale Testung durchführen und wählen hierfür den Modus: run-hot-return
 
+
+</td></tr>
+<tr>
+<td>
+
+### :heavy_check_mark: Testtakers: Booklet auswählen
+
+</td></tr>
+<tr>
+<td>
+
+Jeder angelegten Testperson kann ein entsprechendes Booklet zugewiesen werden.
 
 </td></tr>
 </table>
