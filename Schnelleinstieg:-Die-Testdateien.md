@@ -44,6 +44,12 @@ Unit.xml
 <tr>
 <td>
 
+### :heavy_check_mark: Testtakers: Gruppen anlegen
+
+</td></tr>
+<tr>
+<td>
+
 Es können für die Testung Gruppen angelegt werden. Diese enthalten dann Logins für entsprechende Personenkreise.
 
 ![TC_Testdateien_Testtakers_Group](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Testtakers_Group.gif)
