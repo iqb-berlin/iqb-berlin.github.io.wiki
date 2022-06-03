@@ -30,6 +30,7 @@
 [2.6 Player Testwiedergabe (Verona)](2.6-Player-Testwiedergabe-(Verona))<br>
 [2.7 System Check](2.7-System-Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
+[2.9 Typische Probleme - Troubleshooting](2.9-Typische-Probleme---Troubleshooting)
 
 ---
 
