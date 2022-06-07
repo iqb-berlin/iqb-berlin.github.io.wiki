@@ -1,6 +1,6 @@
 <table border=1>
 <tr>
-<th align=center width=1000>
+<th align=center>
 
 ### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
 
