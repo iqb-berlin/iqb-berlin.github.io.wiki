@@ -29,6 +29,19 @@ Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab di
 <tr>
 <td>
 
+### :heavy_check_mark: XML-Schema Definition
+
+</td></tr>
+<tr>
+<td>
+
+Die verwendeten Testdateien sind XML-Dateien. Damit diese XML-Dateien auch vom **Testcenter** gelesen werden können, dürfen diese nur definierte Inhalte aufweisen. Welche Inhalte das sind definiert eine so genannte Schema-Definition. Hierbei handelt grob gesagt um eine Vorlage wie die entsprechende Xml-Datei auszusehen hat. Spezielle Editoren gleichen bereits bei der manuellen Berbreitung auf Wunsch den aktuellen Inhalt mit der Schema-Definition ab und melden eventuelle fehlerhafte Inhalte. Diese können dann bereits vor dem Laden in das **Testcenter** korrigiert werden. Spätestens bei Laden in das **Testcenter** erfolgt ein Abgleich der zu ladenden Xml-Datei mit der deklarierten Schema-Definition. Wo diese Definition zu finden ist, wird in der jeweiligen Xml-Datei direkt am Anfang angegeben. Der Verweis auf diese Schema-Definition beginnt dann mit `xmlns:xsi`.
+
+
+</td></tr>
+<tr>
+<td>
+
 ### :heavy_check_mark: Ressourcendatei für den Player
 
 </td></tr>
@@ -59,7 +72,7 @@ Zu jeder im **Teststudio** erzeugten Aufgabe werden je 2 Dateien erstellt. Eine 
 <tr>
 <td>
 
-### :heavy_check_mark: Kurze Einführung in die Booklet.xml
+### :heavy_check_mark: Die Booklet.xml
 
 </td></tr>
 <tr>
@@ -68,14 +81,15 @@ Zu jeder im **Teststudio** erzeugten Aufgabe werden je 2 Dateien erstellt. Eine 
 Mittels **Booklet.xml** wird festgelegt in welcher Reihenfolge Aufgaben der Testperson präsentiert werden. Werden Aufgaben in Testheften zusammengefasst ist es weiterhin möglich Zugangsbeschränkungen und zeitliche Limits festzulegen. Außerdem kann in der **Booklet.xml** mittels spezifischer Parameter (Booklet Konfiguration) festgelegt werden, wie zwischen den Aufgaben navigiert werden kann. Bspw. kann das Weiterblättern zur nächsten Aufgabe von bestimmten Bedingungen abhängig gemacht werden. 
 Nachfolgend werden die Strukturen der **Booklet.xml** einmal kurz aufgezeigt.
 
-:information_source: Die heir gezeigte **Booklet.xml** ist beim Export durch das **Teststudio** automatisch erzeugt wurden. Hier werden nur grundsätzliche Strukturen erzeugt. Es fehlen bspw. Testhefte und spezifische Booklet Konfigurationen.
+:information_source: Die hier gezeigte **Booklet.xml** ist beim Export durch das **Teststudio** automatisch erzeugt wurden. Hier werden nur grundsätzliche Strukturen erzeugt. Es fehlen bspw. Testhefte und spezifische Booklet Konfigurationen.
 
+![Booklet-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Xml.png)
 
 </td></tr>
 <tr>
 <td>
 
-### :heavy_check_mark: Booklet: Testheft hinzufügen
+### :heavy_check_mark: Booklet.xml: Testheft hinzufügen
 
 </td></tr>
 <tr>
