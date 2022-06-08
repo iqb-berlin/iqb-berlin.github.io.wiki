@@ -1,6 +1,6 @@
 ```yaml
 Dokumentstatus: In Bearbeitung (THuste)
-Stand: 27.05.22
+Stand: 08.06.22
 todo: - weitere Inhalte
       
 ```
