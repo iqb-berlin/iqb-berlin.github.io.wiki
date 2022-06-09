@@ -5,6 +5,8 @@ todo: - weitere Inhalte
       
 ```
 
+[hier](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_05.gif)
+
 <table border=1>
 <tr>
 <th align=center>
