@@ -1,11 +1,9 @@
 ```yaml
 Dokumentstatus: In Bearbeitung (THuste)
-Stand: 08.06.22
+Stand: 27.05.22
 todo: - weitere Inhalte
       
 ```
-
-[hier](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_05.gif)
 
 <table border=1>
 <tr>
@@ -86,6 +84,8 @@ Nachfolgend werden die Strukturen der **Booklet.xml** einmal kurz aufgezeigt.
 :information_source: Die hier gezeigte **Booklet.xml** ist beim Export durch das **Teststudio** automatisch erzeugt wurden. Hier werden nur grundsätzliche Strukturen erzeugt. Es fehlen bspw. Testhefte und spezifische Booklet Konfigurationen.
 
 ![Booklet-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Xml.png)
+
+[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Unit_Xml_01.md) können Sie den Code kopieren.
 
 </td></tr>
 <tr>
