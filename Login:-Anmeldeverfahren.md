@@ -19,7 +19,7 @@ aber nur Punkte, d. h. man kann nicht mitlesen.
 
 Das Kennwort kann weggelassen werden. Hier hat man keine geringere Sicherheit, wenn die Länge und Zeichenzusammensetzung 
 des Namens hinreichend ungewöhnlich ist. Eine laufende Nummer am Ende ist z. B. problematisch, denn sie kann bei Kenntnis eines Namens 
-erraten werden. Diese Anmeldeform sollte gewählt werden, wenn das Verbergen des Kennwortes stört.
+erraten werden. Die Länge sollte dann min. 8 Zeichen betragen. Diese Anmeldeform sollte gewählt werden, wenn das Verbergen des Kennwortes stört.
 
 ```xml
    <Group id="TestakerGroup1" label="TestakerGroup1">
@@ -31,7 +31,7 @@ erraten werden. Diese Anmeldeform sollte gewählt werden, wenn das Verbergen des
 
 ### Noch kürzer: Link
 
-Wenn nur ein Anmeldename ohne Kennwort (das Attribut: **pw** darf dann nicht aufgeführt sein) als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken.
+Wenn nur ein Anmeldename ohne Kennwort (das Attribut: **pw** muss leer oder gar nicht vorhanden sein) als Login festgelegt wurde, dann kann man auch einen Link an die Testpersonen verschicken. Zu beachten ist hierbei, dass der Name aus Sicherheitsgründen min. 8 Zeichen lang sein sollte und die Zeichenzusammensetzung hinreichend ungewöhnlich ist.
 
 ```xml
    <Group id="TestakerGroup1" label="TestakerGroup1">
