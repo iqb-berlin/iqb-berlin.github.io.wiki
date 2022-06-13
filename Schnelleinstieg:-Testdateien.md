@@ -20,7 +20,7 @@ Folgende Anhängigkeiten werden zwischen den Testdateien erzeugt:
 
 ![Abhängigkeiten Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Abhängigkeiten_Testdateien_01.png)
 
-Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein. Das **Testcenter** prüft diese Abhängigkeiten beim Laden der Testdateien. Fehlt die einzubindende Datei, lehnt das **Testcenter** die entsprechende Datei ab. Es ist also bspw. nicht möglich die **Testtaker-Xml** vor der **Booklet-Xml** zu laden, da beim Laden der **Testtaker-Xml** sich die **Booklet-Xml** noch nicht im Arbeitsbereich befindet.
+Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein.
 
 Um nun eine Testung den spezifischen Anforderungen entsprechend durchführen zu können, können die Testdateien vor dem Laden in das **Testcenter** angepasst werden. 
 
