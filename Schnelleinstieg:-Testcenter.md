@@ -4,6 +4,7 @@ Stand: 13.06.22
 todo: - weitere Inhalte
       
 ```
+
 <table border=1>
 <tr>
 <th align=center>
@@ -28,7 +29,7 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-testcenter.de**
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Testcenter an.
 
-:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
+:information_source: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
 
 </td></tr>
 <tr>
@@ -59,7 +60,7 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel werde ich meinen Arbeit
 
 Nun ist es an der Zeit die Testdateien: **Testtakers.xml**, **Booklet.xml**, **MEA01.xml** und die zugehörigen Ressourcen: **MEA01.voud** und **Player.html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt wie unser Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen sollen. Das Laden der Dateien findet im Arbeitsbereich unter dem **Reiter: Dateien** statt.
 
-:heavy_exclamation_mark: Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihefolge in welcher Sie die Dateien in das **Testcenter** laden. Wird dies nicht bachtet, lehnt das **Testcenter** die Datei mit einem entsprechendem Hinweis ab.   
+:heavy_exclamation_mark: Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihenfolge in welcher Sie die Dateien in das **Testcenter** laden. Wird dies nicht bachtet, lehnt das **Testcenter** die Datei mit einem entsprechendem Hinweis ab.   
 
 Wurden alle Dateien in das Testcenter geladen, sieht das Ergebnis so aus:
 
