@@ -18,7 +18,7 @@ Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab di
 
 Folgende Anhängigkeiten werden zwischen den Testdateien erzeugt: 
 
-![Abhängigkeiten Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Abhängigkeiten_Testdateien_01.png)
+![Abhängigkeiten Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Abhängigkeiten_Testdateien_02.png)
 
 Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein.
 
