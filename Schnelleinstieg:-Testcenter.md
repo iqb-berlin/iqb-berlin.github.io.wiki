@@ -1,9 +1,3 @@
-```yaml
-Dokumentstatus: In Bearbeitung (THuste)
-Stand: 13.06.22
-todo: - weitere Inhalte
-
-```
 <table border=1>
 <tr>
 <th align=center>
@@ -57,9 +51,11 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel werde ich meinen Arbeit
 <tr>
 <td>
 
-Nun ist es an der Zeit die Testdateien: **Testtakers.xml**,**Booklet.xml**, **MEA01.xml** und die zugehörigen Ressourcen: **MEA01.voud** und die **Player.html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt wie unser Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen sollen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter: **Dateien** statt.
+Nun ist es an der Zeit die Testdateien: **Testtakers.xml**, **Booklet.xml**, **MEA01.xml** und die zugehörigen Ressourcen: **MEA01.voud** und **Player.html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt wie unser Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen sollen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter: Dateien statt.
 
-:heavy_exclamation_mark: Es bestehen folgende Anhängigkeiten zwischen den Testdateien: Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein. Das **Testcenter** prüft diese Abhängigkeiten beim Laden der Testdateien. Fehlt die einzubindende Datei, lehnt das **Testcenter** die entsprechende Datei ab. Es ist also bspw. nicht möglich die **Testtaker-Xml** vor der **Booklet-Xml** zu laden, da beim Laden der **Testtaker-Xml** sich die **Booklet-Xml** noch nicht im Arbeitsbereich befindet. Laden Sie daher die Dateien immer von unten nach oben, beginnen Sie also mit den **Ressourcen-Dateien**, der **Aufgaben-Xml**, der **Booklet-Xml** und abschließend die **Testtaker-Xml**.   
+Es bestehen folgende Anhängigkeiten zwischen den Testdateien: Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein. Das **Testcenter** prüft diese Abhängigkeiten beim Laden der Testdateien. Fehlt die einzubindende Datei, lehnt das **Testcenter** die entsprechende Datei ab. Es ist also bspw. nicht möglich die **Testtaker-Xml** vor der **Booklet-Xml** zu laden, da beim Laden der **Testtaker-Xml** sich die **Booklet-Xml** noch nicht im Arbeitsbereich befindet.
+
+:heavy_exclamation_mark: Beachten Sie beim Laden der Testdateien die Reihefolge in welcher Sie die Dateien in das **Testcenter** laden. Wird dies nicht bachtet, lehnt das **Testcenter** die Datei mit einem entsprechendem Hinweis ab.   
 
 Wurden alle Dateien in das Testcenter geladen, sieht das Ergebnis so aus:
 
