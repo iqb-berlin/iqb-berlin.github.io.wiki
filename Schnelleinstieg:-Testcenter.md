@@ -40,7 +40,7 @@ Melden Sie sich anschließend mit Ihren Zugangsdaten am Testcenter an.
 <tr>
 <td>
 
-Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel werde ich meinen Arbeitsbreich: *Tobias* öffnen.
+Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel werde ich meinen Arbeitsbreich: *Sandbox Tobias* öffnen.
 
 :heavy_exclamation_mark: Die Administrator\*innen geben die Bereiche für Sie frei.
 
@@ -57,7 +57,15 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel werde ich meinen Arbeit
 <tr>
 <td>
 
-Nun ist es an der Zeit die Testdateien: **Testtakers.xml**,**Booklet.xml**, **MEA01.xml** und die zugehörigen Ressourcen: **MEA01.voud** und die **Player.html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt wie unser Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen sollen.
+Nun ist es an der Zeit die Testdateien: **Testtakers.xml**,**Booklet.xml**, **MEA01.xml** und die zugehörigen Ressourcen: **MEA01.voud** und die **Player.html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt wie unser Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen sollen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter: **Dateien** statt.
+
+:heavy_exclamation_mark: Es bestehen folgende Anhängigkeiten zwischen den Testdateien: Die **Testtaker-Xml** bindet die **Booklet-Xml** ein. Die **Booklet-Xml** bindet die **Aufgaben-Xml** ein. Die **Aufgaben-Xml** wiederum bindet die **Ressourcen-Dateien** ein. Das **Testcenter** prüft diese Abhängigkeiten beim Laden der Testdateien. Fehlt die einzubindende Datei, lehnt das **Testcenter** die entsprechende Datei ab. Es ist also bspw. nicht möglich die **Testtaker-Xml** vor der **Booklet-Xml** zu laden, da beim Laden der **Testtaker-Xml** sich die **Booklet-Xml** noch nicht im Arbeitsbereich befindet. Laden Sie daher die Dateien immer von unten nach oben, beginnen Sie also mit den **Ressourcen-Dateien**, der **Aufgaben-Xml**, der **Booklet-Xml** und abschließend die **Testtaker-Xml**.   
+
+Wurden alle Dateien in das Testcenter geladen, sieht das Ergebnis so aus:
+
+![TC_Laden_Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Laden_Testdateien_01.png)
+
+:information_source: Möchten Sie die Dateien nicht einzeln in das **Testcenter** laden, ist es auch möglich diese in einem Zip-Format zu verpacken und die gesamte Zip-Datei zu laden.
 
 
 </td></tr>
