@@ -114,17 +114,18 @@ In der Testtakers können Logins für die Testpersonen angelegt werden. Dabei st
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Testtaker_Xml.md) können Sie den Code kopieren.
 
 </td></tr>
-<td>
 <tr>
+<td>
 
 ### :heavy_check_mark: Weitere Infos zu den Testdateien
 
 </td></tr>
-<td>
 <tr>
+<td>
 
 Da es sich um einen Schnelleinstieg handelt, werden nicht alle Möglichkeiten der Bearbeitung detailliert aufgeführt. Mehr Details erfahren Sie auch in diesem Wiki unter: **Direkt zu anderen Seiten** / Booklet-Xml, Testtaker-Xml und Unit-Xml.
 
+</td></tr>
 </table>
 
 <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
