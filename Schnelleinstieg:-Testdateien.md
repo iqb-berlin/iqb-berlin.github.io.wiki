@@ -1,10 +1,3 @@
-```yaml
-Dokumentstatus: In Bearbeitung (THuste)
-Stand: 27.05.22
-todo: - weitere Inhalte
-      
-```
-
 <table border=1>
 <tr>
 <th align=center>
@@ -121,6 +114,17 @@ In der Testtakers können Logins für die Testpersonen angelegt werden. Dabei st
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Testtaker_Xml.md) können Sie den Code kopieren.
 
 </td></tr>
+<td>
+<tr>
+
+### :heavy_check_mark: Weitere Infos zu den Testdateien
+
+</td></tr>
+<td>
+<tr>
+
+Da es sich um einen Schnelleinstieg handelt, werden nicht alle Möglichkeiten der Bearbeitung detailliert aufgeführt. Mehr Details erfahren Sie auch in diesem Wiki unter: **Direkt zu anderen Seiten** / Booklet-Xml, Testtaker-Xml und Unit-Xml.
+
 </table>
 
 <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
