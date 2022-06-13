@@ -1,6 +1,6 @@
 <table border=1>
 <tr>
-<th align=center width=1000>
+<th align=center>
 
 ### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
 
@@ -22,7 +22,7 @@ Eingabe der Adresse des Teststudios in einem Browser: **www.iqb-teststudio.de**
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
 
-:heavy_exclamation_mark: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
+:information_source: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
 
 </td></tr>
 <tr>
@@ -78,7 +78,7 @@ Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt w
 ![TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.gif)
 
 
-:heavy_exclamation_mark: Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
+ Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
 
 :heavy_exclamation_mark: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
 
@@ -132,8 +132,6 @@ Es wird zu jeder Aufgabe jeweils eine Voud-Datei und eine Xml-Datei erzeugt. All
 :information_source: Hiermit ist der Aufgabenentwurf mit dem **Teststudio** abgeschlossen!
 
 </td></tr>
-
-
 </table>
 
 <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++backward++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
