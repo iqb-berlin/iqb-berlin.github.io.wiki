@@ -92,7 +92,7 @@ Nach der Anmeldung wird Ihnen das zu dieser Person angegebene Booklet angeboten.
 
 Nach Auswahl des Booklets müssen Sie wie in der **Booklet-Xml** ein Freigabewort eingeben. Erst dann wird Ihnen die in der **Booklet-Xml** angelegte Unit angezeigt. Nun haben Sie 10 Minuten Zeit die Aufgabe zu beantworten. Beantworten Sie die Aufgabe in dieser Zeit nicht, wird das Testheft gesperrt und Sie können keine Antwort mehr geben. 
 
-![Booklet Beschraenkungen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Beschraenkungen.png)
+![Booklet Beschraenkungen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Beschraenkungen_01.png)
 
 Sobald Sie die Aufgabe beantwortet haben, klicken Sie im Menu oben rechts auf Test beenden. Sie werden daraufhin gewiesen, dass Sie einen zeitbeschränkten Bereich betreten und nicht zurückkehren können. Bestätigen Sie die Meldung.
 
