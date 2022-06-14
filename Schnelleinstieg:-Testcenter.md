@@ -78,7 +78,7 @@ Wurden alle Dateien in das Testcenter geladen, befinden sich abschließend alle 
 <tr>
 <td>
 
-In der **Testtaker-Xml** sind Zugangsdaten für 6 Testpersonen angelegt. Um die Testung durchzuführen, müssen Sie sich mit den Zugangsdaten einer dieser Testpersonen am **Testcenter** anmelden. Die Testung wird dann in dem festgelegten Modus für diese Person abgespielt. Wie im **Schnelleinstieg: Testdateien aufgezeigt**, haben wir den Testmodus für eine Person von `run-review` in `run-hot-return` geändert. In diesem Modus können Sie nach der Testdurchführung auch die gespeicherten Antworten herunterladen. Melden wir uns nun also als diese Testperson an. Dazu öffnen wir noch einmal die **Testtaker-Xml** und kopieren oder notieren uns die Zugangsdaten für diese Testperson.
+In der **Testtaker-Xml** sind Zugangsdaten für 6 Testpersonen angelegt. Um die Testung durchzuführen, müssen Sie sich mit den Zugangsdaten einer dieser Testpersonen am **Testcenter** anmelden. Die Testung wird dann in dem festgelegten Modus für diese Person abgespielt. Wie im **Schnelleinstieg: Testdateien** aufgezeigt, haben wir den Testmodus für eine Person von `run-review` in `run-hot-return` geändert. In diesem Modus können Sie nach der Testdurchführung auch die gespeicherten Antworten herunterladen. Melden wir uns nun also als diese Testperson an. Dazu öffnen wir noch einmal die **Testtaker-Xml** und kopieren oder notieren uns die Zugangsdaten für diese Testperson.
 
 ![Testtaker_Login_kopieren](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testtaker_Login_kopieren.gif)
 
@@ -86,9 +86,9 @@ Melden Sie sich anschließend vom **Testcenter** ab. Klicken Sie dazu auf das IQ
 
 :information_source: Testpersonen melden sich über die **Schaltfläche: Weiter** am **Testcenter** an. Die Testleitung verwendet für die Anmeldung die **Schaltfläche: Weiter als Admin**!
 
-Nach der Anmeldung wird Ihnen, dass zu dieser Person angegebene Booklet angeboten. Das Booklet trägt dann den Namen der unter `Label` eingetragen ist.
+Nach der Anmeldung wird Ihnen das zu dieser Person angegebene Booklet angeboten. Das Booklet trägt dann den Namen der unter `Label` eingetragen ist.
 
-![Bookletanzeige](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bookletanzeige.png)
+![Bookletanzeige](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bookletanzeige_01.png)
 
 Nach Auswahl des Booklets müssen Sie wie in der **Booklet-Xml** ein Freigabewort eingeben. Erst dann wird Ihnen die in der **Booklet-Xml** angelegte Unit angezeigt. Nun haben Sie 10 Minuten Zeit die Aufgabe zu beantworten. Beantworten Sie die Aufgabe in dieser Zeit nicht, wird das Testheft gesperrt und Sie können keine Antwort mehr geben. 
 
