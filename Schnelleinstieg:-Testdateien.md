@@ -125,6 +125,20 @@ In der Testtakers können Logins für die Testpersonen angelegt werden. Dabei st
 <tr>
 <td>
 
+### :heavy_check_mark: Die Testtaker.xml: Testmodus ändern
+
+</td></tr>
+<tr>
+<td>
+
+Jeder Testmodus weist spezifische Eigenschaften auf. So werden bspw. Anworten einer Testung im Modus: `run-review` nicht gespeichert, im Modus: `run-hot-return` oder `run-hot-restart` aber schon. Eine Übersicht welcher Modus welche Funktionen bietet finden Sie [hier](https://github.com/iqb-berlin/testcenter-frontend/blob/master/docs/test-mode.md). Da wir mit den hier verwendeten Dateien später im **Testcenter** eine Testung starten wollen und uns abschließend auch die gespeicherten Antworten ansehen möchten, werden wir den Testmodus nun für eine Testperson ändern.
+
+![Testmodus ändern](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testmodus_aendern_01.gif)
+
+</td></tr>
+<tr>
+<td>
+
 ### :heavy_check_mark: Weitere Infos zu den Testdateien
 
 </td></tr>
