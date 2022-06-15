@@ -106,7 +106,7 @@ Sobald Sie die Aufgabe beantwortet haben, klicken Sie im Menu oben rechts auf Te
 </div>
 <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++home++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
 <div align='center'>
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/Schnelleinstieg">
+<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
 </a>
 </div>
