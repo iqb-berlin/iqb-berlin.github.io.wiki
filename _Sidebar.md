@@ -2,10 +2,6 @@
 
 ### [Schnelleinstieg](Schnelleinstieg)
 
-> [Teststudio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Teststudio)<br>
-> [Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Testdateien)<br>
-> [Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Testcenter)
-
 ---
 
 ### [1 Einführung](1-Einführung)
