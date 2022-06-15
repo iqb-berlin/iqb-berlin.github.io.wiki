@@ -23,18 +23,15 @@ todo: - weitere Inhalte
 
 #### Anforderungen an die IT-Systeme
 
-Bevor eine Testung durchgeführt wird, sollte sichergestellt werden, dass diese auch erfolgreich durchgeführt werden kann. Das **Testcenter** stellt bestimmte Anforderungen an die Computer auf denen eine Testung durchgeführt wird. Hier sind einmal bspw. die Internetgeschwindigkeit und die Browserversion zu nennen. Die Anwendung **Testcenter** verfügt über eine weitere interne Komponente mit dem Namen **System-Check**. Der **System-Check** kann dazu verwendet werden, die Systeme auf denen die Testungen durchgeführt werden sollen, hinsichtlich dieser Anforderungen zu überprüfen. [Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check) finden Sie mehr Informationen zum **System-Check**.
-
-Welche Anforderungen das **Testcenter** stellt, finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter) unter der Überschrift **Anforderungen**.
+Bevor eine Testung durchgeführt wird, sollte sichergestellt werden, dass diese auch erfolgreich durchgeführt werden kann. Das **Testcenter** stellt bestimmte Anforderungen an die Computer auf denen eine Testung durchgeführt wird. Hier sind einmal bspw. die Internetgeschwindigkeit und die Browserversion zu nennen. Die Anwendung **Testcenter** verfügt über eine weitere interne Komponente mit dem Namen **System-Check**. Der **System-Check** kann dazu verwendet werden, die Systeme hinsichtlich dieser Anforderungen zu überprüfen.<br> [Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check) finden Sie mehr Informationen zum **System-Check**. Welche Anforderungen das **Testcenter** stellt, finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter) unter der Überschrift **Anforderungen**.
 
 #### Zugang für die Testpersonen
 
-Im Vorfeld sollte sich die Testleitung Gedanken darüber machen welcher Personenkreis getestet werden soll und wie die Testpersonen die Zugangsdaten erhalten. Mehr Informationen dazu erhalten Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Anmeldeverfahren). Das IQB stellt ein weitere Anwendung mit dem Namen: **itc-Toolbox** zur Verfügung mit welchem Logins und bspw. QR-Codes für die Testpersonen erzeugt werden können. Mehr dazu finden Sie [hier](https://github.com/iqb-berlin/itc-toolbox).
+Im Vorfeld sollte sich die Testleitung Gedanken darüber machen welcher Personenkreis getestet werden soll und wie die Testpersonen die Zugangsdaten erhalten. Mehr Informationen dazu erhalten Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Anmeldeverfahren). Das IQB stellt ein weitere Anwendung mit dem Namen: **itc-Toolbox** zur Verfügung mit welcher Logins und bspw. QR-Codes für die Testpersonen erzeugt werden können. Mehr dazu finden Sie [hier](https://github.com/iqb-berlin/itc-toolbox).
 
 #### Teststeuerung
 
 Die Anwendung **Testcenter** beinhaltet neben dem **System-Check** noch einer weitere Komponente, die es erlaubt die Testung zu steuern. Diese Komponente trägt den Namen **Testleitungskonsole**. Mittels dieser kann die Testleitung den Test für bestimmte Personengruppen pausieren oder an eine andere Stelle im Test springen und einiges mehr. Mehr Informationen dazu finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole).
-
 </td></tr>
 <tr>
 <td>
