@@ -140,7 +140,9 @@ In der Spalte **Responses** befinden sich nun die gespeicherten Zustände unsere
 
 ![gespeicherte Anworten Wandlung itc](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten_itc.png)
 
-Hier ist nun eindeutig zu sehen, dass ich während der Testung die Option 1 gewählt habe.
+Hier ist nun eindeutig zu sehen, dass ich während der Testung die Option 1 gewählt habe. Damit ist nun auch die Auswertung abgeschlossen.
+
+Sie haben nun Ihre erste eigene Testung durchgeführt. Da hier nur ein sehr einfaches Bsp. zum Einsatz kam, probieren Sie gerne einmal mehr aus und binden Sie weitere Aufgaben zu Testheften und Booklets zusammen und führen Sie größere Testungen durch.
 
 </td></tr>
 
