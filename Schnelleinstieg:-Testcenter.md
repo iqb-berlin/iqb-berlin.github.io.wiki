@@ -38,7 +38,7 @@ Die Anwendung **Testcenter** beinhaltet neben dem **System-Check** noch eine wei
 
 Eingabe der Adresse des Teststudios in einen Browser: **www.iqb-testcenter.de**
  
-:heavy_exclamation_mark: Das Testcenter muss dazu auf Ihrem Server installiert sein.
+:heavy_exclamation_mark: **Das Testcenter muss dazu auf Ihrem Server installiert sein.**
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Testcenter an. Betätigen Sie nach Eingabe Ihrer Zugangsdaten die Schaltfläche: **Weiter als Admin**. Die Schaltfläche **Weiter** ist für die Anmeldung der Testpersonen gedacht.
 
@@ -72,7 +72,7 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel wird der Arbeitsbereich
 
 Nun ist es an der Zeit die Testdateien: **Testtakers-xml**, **Booklet-xml**, **MEA01-xml** und die zugehörigen Ressourcen: **MEA01-voud** und **Player-html** in das **Testcenter** zu laden. Auf diese Weise geben wir dem **Testcenter** bekannt, wie der Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter: **Dateien** statt.
 
-:heavy_exclamation_mark: Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihenfolge in welcher Sie die Dateien in das **Testcenter** laden. Wird dies nicht beachtet, lehnt das **Testcenter** die Datei mit einem entsprechendem Hinweis ab.   
+:heavy_exclamation_mark: **Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihenfolge in welcher Sie die Dateien in das Testcenter laden. Wird dies nicht beachtet, lehnt das Testcenter die Datei mit einem entsprechendem Hinweis ab.** 
 
 Wurden alle Dateien in das Testcenter geladen, befinden sich abschließend alle für den Test benötigten Dateien gruppiert im Arbeitsbereich:
 
