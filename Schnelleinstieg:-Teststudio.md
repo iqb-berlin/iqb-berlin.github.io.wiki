@@ -18,7 +18,7 @@
 
 Eingabe der Adresse des Teststudios in einen Browser: **www.iqb-teststudio.de**
  
-:heavy_exclamation_mark: Das Teststudio muss dazu auf Ihrem Server installiert sein.
+:heavy_exclamation_mark: **Das Teststudio muss dazu auf Ihrem Server installiert sein.**
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
 
@@ -36,7 +36,7 @@ Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
 
 Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel öffne ich den Arbeitsbereich: "Tobias".
 
-:heavy_exclamation_mark: Die Administrator\*innen geben die Bereiche für Sie frei.
+:information_source: Die Administrator\*innen geben die Bereiche für Sie frei.
 
 ![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_03.png)
 
@@ -59,7 +59,7 @@ In diesem Beispiel besteht bereits eine Aufgabe mit dem Namen: "UEA01" in dem ge
 
 ![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen_01.gif)
 
-:heavy_exclamation_mark: Wählen Sie kurze ID-fähige Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.
+:heavy_exclamation_mark: **Wählen Sie kurze ID-fähige Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.**
 
 </td></tr>
 <tr>
@@ -80,7 +80,7 @@ Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt w
 
  Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
 
-:heavy_exclamation_mark: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
+:information_source: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
 
 </td></tr>
 <tr>
