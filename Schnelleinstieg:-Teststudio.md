@@ -38,7 +38,7 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel öffne ich den Arbeitsb
 
 :information_source: Die Administrator\*innen geben die Bereiche für Sie frei.
 
-![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_04.png)
+![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_05.png)
 
 
 </td></tr>
