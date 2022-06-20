@@ -14,18 +14,6 @@
 <tr>
 <td>
 
-:information_source: Detaillierte Informationen zum **Testcenter** finden Sie im gleichnamigen Kapitel.
-
-</td></tr>
-<tr>
-<td>
-
-### :heavy_check_mark: Vorbereitung und Hilfsmittel
-
-</td></tr>
-<tr>
-<td>
-
 #### Anforderungen an die IT-Systeme
 
 Das Testcenter stellt bestimmte Anforderungen an die Computer auf denen eine Testung durchgeführt wird. Diese Anforderungen können mit der im Testcenter intergrierten Funktion **System-Check** überprüft werden.  [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check) finden Sie mehr Informationen zum **System-Check**. Welche Anforderungen das Testcenter stellt, finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter) unter der Überschrift: "Anforderungen".
@@ -39,6 +27,8 @@ Das IQB stellt eine weitere Anwendung mit dem Namen: **itc-Toolbox** zur Verfüg
 #### Teststeuerung
 
 Die Testleitung kann mittels einer weiteren integrierten Funktion des Testcenters den Ablauf einer Testung steuern. Diese Funktion trägt den Namen **Testleitungskonsole**. Mehr Informationen dazu finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole).
+
+:information_source: Detaillierte Informationen zum **Testcenter** finden Sie im gleichnamigen Kapitel.
 
 </td></tr>
 <tr>
