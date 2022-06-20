@@ -26,6 +26,8 @@ Um nun eine Testung den spezifischen Anforderungen entsprechend durchführen zu 
 
 :information_source: **Wollen Sie noch etwas mehr zu den Funktionen der Testdateien erfahren? Schauen Sie sich gerne das [Video](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos:-Die-Testdateien) zu diesem Thema an.**
 
+:information_source: Mehr Informationen zu den Testdateien finden Sie auch im Abschnitt: "Direkt zu anderen Seiten". 
+
 </td></tr>
 <tr>
 <td>
