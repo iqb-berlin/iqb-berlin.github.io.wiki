@@ -8,6 +8,18 @@
 <tr>
 <td>
 
+### :heavy_check_mark: Vorweg
+
+</td></tr>
+<tr>
+<td>
+
+:information_source: Detaillierte Informationen zum **Testcenter** finden Sie im gleichnamigen Kapitel.
+
+</td></tr>
+<tr>
+<td>
+
 ### :heavy_check_mark: Vorbereitung und Hilfsmittel
 
 </td></tr>
