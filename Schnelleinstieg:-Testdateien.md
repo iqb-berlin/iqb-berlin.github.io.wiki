@@ -143,18 +143,6 @@ Da mit den hier verwendeten Dateien später im **Testcenter** eine Testung gesta
 ![Testmodus ändern](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testmodus_aendern_01.gif)
 
 </td></tr>
-<tr>
-<td>
-
-### :heavy_check_mark: Weitere Infos zu den Testdateien
-
-</td></tr>
-<tr>
-<td>
-
-Da es sich um einen Schnelleinstieg handelt, werden nicht alle Möglichkeiten der Bearbeitung detailliert aufgeführt. Mehr Details finden Sie auch in diesem Wiki unter: **Direkt zu anderen Seiten / Booklet-Xml, Testtaker-Xml, Unit-Xml**.
-
-</td></tr>
 </table>
 
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
