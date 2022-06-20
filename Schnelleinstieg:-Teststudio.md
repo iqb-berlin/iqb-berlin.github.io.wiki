@@ -121,7 +121,7 @@ Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Teststudio** ausgeben.
 
 Was hat das **Teststudio** erzeugt?
 
-Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine **Testtakers-Xml**, eine **Booklet-xml** und eine **iqb-player-aspect@1.24.html**. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
+Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine **Testtakers-Xml**, eine **Booklet-Xml** und eine **iqb-player-aspect@1.24-Html**. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
 
 ![TS_Outputdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Outputdateien_03.gif)
 
