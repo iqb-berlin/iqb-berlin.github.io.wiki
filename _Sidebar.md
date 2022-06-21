@@ -44,7 +44,6 @@
 
 [Arbeiten mit Xml‐Dateien](Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](Booklet‐Xml)<br>
-[IQB Konventionen Aufgabengestaltung](IQB-Konventionen-Aufgabengestaltung)<br>
 [Login: Anmeldeverfahren](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Anmeldeverfahren)<br>
 [Login: Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung)<br>
 [Newsletter-Archiv](Newsletter-Archiv)<br>
