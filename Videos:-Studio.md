@@ -11,7 +11,7 @@
 
 **Inhalt:**
 
-> Struktur, Aufbau und Funktionen des Teststudios<br>
+> Struktur, Aufbau und Funktionen des Studios<br>
 > Aufbau und Funktion des integrierten Editors
 
 </td></tr>
