@@ -1,3 +1,5 @@
+Derzeitig befindet sich hier nur ein Video zur älteren Version **Teststudio**. Ein aktuelles Video zum **Studio** ist in Arbeit und wird an dieser Stelle demnächst veröffentlicht.
+
 <table border=1>
 <tr>
 <th align=left width=1000>
