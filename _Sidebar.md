@@ -30,13 +30,13 @@
 
 ---
 
-### [3 Teststudio](3-Teststudio)
+### [3 Studio](3-Studio)
 
-[3.1 Unit Organisation](3.1-Unit-Organisation)<br>
-[3.2 Unit Bearbeitung](3.2-Unit-Bearbeitung)<br>
-[3.3 Editor](3.3-Editor)<br>
-[3.4 Player Vorschau (Verona)](3.4-Player-Vorschau-(Verona))<br>
-[3.5 Portal zur Verwaltung](3.5-Portal-zur-Verwaltung)
+[3.1 Verwaltung und Organisation](3.1-Verwaltung-und--Organisation)<br>
+[3.2 Zugriffsrechte](3.2-Zugriffsrechte)<br>
+[3.3 Aufgabenbearbeitung und Erstellung](3.3-Aufgabenbearbeitung-und-Erstellung)<br>
+[3.4 Editor](3.4-Editor)<br>
+[3.5 Player Vorschau (Verona)](3.5-Player-Vorschau-(Verona))
 
 ---
 
