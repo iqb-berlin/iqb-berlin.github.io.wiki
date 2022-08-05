@@ -32,7 +32,7 @@
 
 ### [3 Studio](3-Studio)
 
-[3.1 Verwaltung und Organisation](3.1-Verwaltung-und--Organisation)<br>
+[3.1 Verwaltung und Organisation](3.1-Verwaltung-und-Organisation)<br>
 [3.2 Zugriffsrechte](3.2-Zugriffsrechte)<br>
 [3.3 Aufgabenbearbeitung und Erstellung](3.3-Aufgabenbearbeitung-und-Erstellung)<br>
 [3.4 Editor](3.4-Editor)<br>
