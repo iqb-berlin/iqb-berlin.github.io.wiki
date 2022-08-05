@@ -37,6 +37,7 @@
 [3.3 Aufgabenbearbeitung und Erstellung](3.3-Aufgabenbearbeitung-und-Erstellung)<br>
 [3.4 Editor](3.4-Editor)<br>
 [3.5 Player Vorschau (Verona)](3.5-Player-Vorschau-(Verona))
+[3.6 Kodierung](3.6-Kodierung)
 
 ---
 
