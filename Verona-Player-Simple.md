@@ -1,10 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 29.06.2021
-todo: - Es ist keine Ressourcendatei auf GitHub zu finden. Warum?
-      - Weiter mit Leben füllen!
-      
-```
 > **[Hier](https://github.com/iqb-berlin/verona-player-simple)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-player-simple/releases)** finden Sie die letzten aktuellen Versionsstände.
 
