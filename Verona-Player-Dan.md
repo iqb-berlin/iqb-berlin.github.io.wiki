@@ -1,9 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 29.06.2021
-todo: - weitere Inhalte
-      
-```
 > **[Hier](https://github.com/iqb-berlin/verona-player-dan)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-player-dan/releases)** finden Sie die letzten aktuellen Versionsstände.
 
