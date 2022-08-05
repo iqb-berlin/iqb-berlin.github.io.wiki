@@ -2,7 +2,7 @@
 <tr>
 <th align=center>
 
-### Entwerfen Sie Ihre erste Aufgabe mit dem Teststudio
+### Entwerfen Sie Ihre erste Aufgabe mit dem Studio
 
 </th>
 
@@ -16,23 +16,23 @@
 <tr>
 <td>
 
-:information_source: Detaillierte Informationen zum **Teststudio** finden Sie im gleichnamigen Kapitel.
+:information_source: Detaillierte Informationen zum **Studio** finden Sie im gleichnamigen Kapitel.
 
 </td></tr>
 <tr>
 <td>
 
-### :heavy_check_mark: Teststudio öffnen
+### :heavy_check_mark: Studio öffnen
 
 </td></tr>
 <tr>
 <td>
 
-Eingabe der Adresse des Teststudios in einen Browser: **www.iqb-teststudio.de**
+Eingabe der Adresse des Studios in einen Browser.
  
-:heavy_exclamation_mark: **Das Teststudio muss dazu auf Ihrem Server installiert sein.**
+:heavy_exclamation_mark: **Das Studio muss dazu auf Ihrem Server installiert sein.**
 
-Melden Sie sich anschließend mit Ihren Zugangsdaten am Teststudio an.
+Melden Sie sich anschließend mit Ihren Zugangsdaten am Studio an.
 
 :information_source: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
 
@@ -114,7 +114,7 @@ Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die A
 
 ![TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
 
-Sie können die Aufgabe vor der finalen Ausgaben durch das **Teststudio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter: "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
+Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter: "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
 ![TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_05.png)
 
@@ -127,17 +127,17 @@ Sie können die Aufgabe vor der finalen Ausgaben durch das **Teststudio** in ein
 </td></tr>
 <td>
 
-Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Teststudio** ausgeben.
+Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Studio** ausgeben.
 
 ![TS_Output](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_01.gif)
 
-Was hat das **Teststudio** erzeugt?
+Was hat das **Studio** erzeugt?
 
 Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine **Testtakers-Xml**, eine **Booklet-Xml** und eine **iqb-player-aspect@1.24-Html**. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
 
 ![TS_Outputdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Outputdateien_03.gif)
 
-:information_source: Hiermit ist der Aufgabenentwurf mit dem **Teststudio** abgeschlossen!
+:information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen!
 
 </td></tr>
 </table>
