@@ -52,10 +52,10 @@
 [Verona Editor Aspect v1.30](Verona-Editor-Aspect-v1.30)<br>
 [Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
-[Verona Player Aspect v1.15](Verona-Player-Aspect-v1.15)<br>
-[Verona Player Dan v3.0](Verona-Player-Dan-v3.0)<br>
-[Verona Player Abi v3.3](Verona-Player-Abi-v3.3)<br>
-[Verona Player Simple v1.1](Verona-Player-Simple-v1.1)<br>
+[Verona Player Aspect](Verona-Player-Aspect)<br>
+[Verona Player Dan](Verona-Player-Dan)<br>
+[Verona Player Abi](Verona-Player-Abi)<br>
+[Verona Player Simple](Verona-Player-Simple)<br>
 [Verona](Verona)<br>
 
 ---
