@@ -142,6 +142,8 @@ Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erze
 </td></tr>
 </table>
 
+---
+
 <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg:-Testdateien">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
@@ -158,3 +160,5 @@ Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erze
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
 </a>
 </div>
+
+---
