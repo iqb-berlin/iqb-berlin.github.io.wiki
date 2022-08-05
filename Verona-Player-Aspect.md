@@ -1,9 +1,3 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 19.01.22
-todo: - weitere Inhalte
-      
-```
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** finden Sie die letzten aktuellen Versionsstände.
 
