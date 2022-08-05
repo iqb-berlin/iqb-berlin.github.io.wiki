@@ -61,7 +61,7 @@
 ---
 
 ### [FAQs](FAQs)
-> Allgemein, Testcenter, Teststudio
+> Allgemein, Testcenter, Studio
 
 ---
 
