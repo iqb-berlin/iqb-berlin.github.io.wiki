@@ -31,7 +31,7 @@ An dieser Stelle soll ein allgemeiner Überblick bzgl. Aufbau, Bedienung und Fun
 Der Editor ist wie folgt aufgebaut:
 
 **Mitte:** Seitenansicht mit Abschnitt
-* Seitenansicht einer Unit und dem darin enthaltenen Abschnitt
+* Seitenansicht einer Unit mit den enthaltenen Abschnitten
 * auf einer Seite können mehrere Abschnitte angelegt und Elemente darin angeordnet werden
 * die Abschnitte können dynamisch oder statisch angelegt werden
 
@@ -78,7 +78,7 @@ Nach der Auswahl eines Elements, linke Maustaste, wird es im Abschnitt angelegt.
 
 ### Elementen Eigenschaften (Parameter)
 
-:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal kleinere optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik etwas vom Stand des aktuellen Editors und des aktuellen Studios abweichen. Funktional hat sich aber nichts geändert.
+:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand des Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
 
 Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
