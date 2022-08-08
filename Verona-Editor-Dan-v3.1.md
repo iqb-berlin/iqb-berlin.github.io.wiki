@@ -7,7 +7,7 @@ Das folgende [Video: Vom Entwurf zum Test](https://github.com/iqb-berlin/iqb-ber
 
 ### Übersicht
 
-:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
+:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand des Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
 
 Der Editor wird über den Tab: **Editor** im Bereich der Unitbearbeitung geöffnet. Nachfolgend wird dann die Editoransicht angezeigt:
 
