@@ -31,25 +31,24 @@ An dieser Stelle soll ein allgemeiner Überblick bzgl. Aufbau, Bedienung und Fun
 Der Editor ist wie folgt aufgebaut:
 
 **Mitte:** Seitenansicht mit Abschnitt
-* Ansicht der Seite einer Unit und des Abschnitts auf dieser Seite
+* Seitenansicht einer Unit und dem darin enthaltenen Abschnitt
 * auf einer Seite können mehrere Abschnitte angelegt und Elemente darin angeordnet werden
 * die Abschnitte können dynamisch oder statisch angelegt werden
 
 **Links:** Aufgabenelemente
-* Auswahl aller von diesem Editor zur Verfügung gestellten Elementen
-* Unterteilung der Elemente in 2 Gruppen/ Reiter
+* Aufgabenelemente gruppiert nach Funktion
 
 **Rechts:** Eigenschaftenbereich der Elemente
 * Aufführung der Eigenschaften eines Elements, aufgeteilt in Gruppen (spez. Parameter des Elements, Positionierung und Dimensionierung, Gestaltung) 
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Elements
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_05.gif)
+![Aspect Editor Aufbau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Aufbau_01.gif)
 
 ### Aufteilung einer Unit in Seiten
 
 Units können in Seiten aufgeteilt werden. Jede Unit kann aus einer oder mehreren Seiten bestehen.<br> Der Seitenwechsel innerhalb der Unit kann dann mittels einer Schaltfläche in der Vorschau oder Wiedergabe erfolgen. Für jede Seite können bestimmte Einstellungen vorgenommen werden. Zum einen kann Einfluss auf die Darstellung der Seite genommen werden (Randabstand etc.), zum anderen kann festgelegt werden wie sich die Seite bei der Wiedergabe verhalten soll. Es kann dann bspw. eine Seite immer angezeigt (fixiert) und ihr Anteil auf dem Bildschirm festgelegt werden.
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Seiten.gif)
+![Aspect Editor Aufbau Seiten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Seiten_01.png)
 
 ### Aufteilung einer Seite in Abschnitte
 
@@ -67,21 +66,19 @@ Wird ein dynamischer Abschnitt angelegt, werden die Elemente nicht mehr fix im A
 
 Da die dynamische Anordnung der Elemente ein entsprechender Algorithmus übernimmt und dieser erst in der eigentlichen Vorschau bzw. während der Wiedergabe der Aufgabe aktiv wird, müssen Benutzer\*innen schon im Vorfeld die Möglichkeit haben, die Anordnung in irgendeiner Weise festzulegen. Damit es möglich ist Elemente bestimmten Bereichen im Abschnitt und somit auf dem Wiedergabebildschirm zuzuweisen, kann in den Eigenschaften eines Elements die Position im Abschnitt festgelegt werden. Auf diese Weise findet eine Unterteilung des Abschnittes in Zeilen und Spalten statt. Um die Gestaltungsmöglichkeiten auf einer Seite offen zu halten, können weitere Abschnitte mit unterschiedlichen Rastern angelegt werden.
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_05.gif)
+![AE_Dynamsich](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_dynamisch_01.gif)
 
 Es ist auch möglich teildynamisch zu arbeiten. Die Spaltenbreite und Zeilenhöhe kann auch <u>statische</u> Werte erhalten. Diese Werte können entweder in Bildanteilen oder in Bildpunkten angegeben werden.
 
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Settings_dynamisch_01.gif)
+![AE_Statisch_Settings](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Settings_dynamisch_02.png)
 
 ## <a name="Die Aufgabenelemente"></a>Die Aufgabenelemente
-
-Die Elemente werden auf 2 Gruppen verteilt (Reiter 1 und 2). 
-
-![iqb online assessment applications: workflow](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Gruppen_Elemente_03.png)
 
 Nach der Auswahl eines Elements, linke Maustaste, wird es im Abschnitt angelegt. Ist der Abschnitt dynamisch, wird das zuerst gewählte Element in der ersten Abschnittszeile angelegt. Kommen weitere Elemente hinzu, werden diese aufsteigend der nächsten Zeile innerhalb des Abschnittes zugeordnet. Die so angelegten Elemente haben noch keine feste Positionszuordnung im Abschnitt. Sie werden erst einmal in eine freie Zeile des Abschnittes gelegt, damit sie dort markiert und deren Eigenschaften verändert werden können. In den Eigenschaften des Elements kann dann die finale Position festgelegt werden. Die Positionierung erfolgt innerhalb eines dynamischen Abschnitts in Zeilen und Spalten. Innerhalb eines statischen Abschnitts erfolgt die Positionierung in X-, und Y-Position.
 
 ### Elementen Eigenschaften (Parameter)
+
+:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal kleinere optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik etwas vom Stand des aktuellen Editors und des aktuellen Studios abweichen. Funktional hat sich aber nichts geändert.
 
 Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
