@@ -37,7 +37,7 @@
 [3.3 Aufgabenbearbeitung und Erstellung](3.3-Aufgabenbearbeitung-und-Erstellung)<br>
 [3.4 Editor](3.4-Editor)<br>
 [3.5 Player Vorschau (Verona)](3.5-Player-Vorschau-(Verona))<br>
-[3.6 Kodierung](3.6-Kodierung)
+[3.6 Kodierung (Schemer)](3.6-Kodierung-(Schemer)
 
 ---
 
@@ -49,6 +49,7 @@
 [Login: Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung)<br>
 [Newsletter-Archiv](Newsletter-Archiv)<br>
 [Testtaker‐Xml](Testtaker‐Xml)<br>
+[Schemer-Vxx](Schemer-Vxx)<br>
 [Unit‐Xml](Unit‐Xml)<br>
 [Verona Editor Aspect v1.30](Verona-Editor-Aspect-v1.30)<br>
 [Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
