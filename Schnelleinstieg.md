@@ -1,8 +1,6 @@
 Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
 
-Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. 
-
-Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
+Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
 
 Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
 
