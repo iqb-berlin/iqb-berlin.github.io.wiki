@@ -46,11 +46,11 @@ Melden Sie sich anschließend mit Ihren Zugangsdaten am Studio an.
 <tr>
 <td>
 
-Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel öffne ich den Arbeitsbereich: "Tobias".
+Wählen Sie Ihren Arbeitsbereich aus.
 
 :information_source: Die Administrator\*innen geben die Bereiche für Sie frei.
 
-![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_06.png)
+![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
 
 </td></tr>
@@ -65,11 +65,11 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel öffne ich den Arbeitsb
 
 Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch Markierung der Aufgabe.
 
-In diesem Beispiel besteht bereits eine Aufgabe mit dem Namen: "UEA01" in dem geöffneten Arbeitsbereich. Legen Sie nun einmal eine neue Aufgabe an und geben Sie der Aufgabe einen eindeutigen Namen. Bsph. könnte hier der Name: "MEA" gewählt werden.
+In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird er Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen.
 
-:information_source: Eine Aufgabe wird auch Unit genannt!
+:information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
-![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen.gif)
+![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen_01.gif)
 
 :heavy_exclamation_mark: **Wählen Sie kurze ID-fähige Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.**
 
@@ -83,11 +83,11 @@ In diesem Beispiel besteht bereits eine Aufgabe mit dem Namen: "UEA01" in dem ge
 <tr>
 <td>
 
-Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufagebansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können.
+Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufgabenansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können.
 
 Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder.
 
-![TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_03.png)
+![TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.png)
 
 
  Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
@@ -108,15 +108,15 @@ Jetzt gehts los! Starten Sie den zuvor ausgewählten Editor mithilfe des gleichn
 
 Soll sich Ihre Aufgabe dynamisch an entsprechende Bildschirmgrößen anpassen, wählen Sie zuvor einen dynamischen Abschnitt aus.
 
-![TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_01.png)
+![TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_02.png)
 
-Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. In diesem Beispiel wird ein Optionsfeld gewählt.
+Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. In diesem Beispiel wird ein Optionsfeld mit Text gewählt.
 
 ![TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
 
-Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter: "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
+Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch bei der Testdurchführung im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
-![TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_05.png)
+![TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_03.gif)
 
 </td></tr>
 <tr>
@@ -129,15 +129,32 @@ Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer V
 
 Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Studio** ausgeben.
 
-![TS_Output](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_01.gif)
+Bei der Ausgabe kann festgelegt werden, welche Dateien ausgegeben werden sollen. Es können entweder nur die Dateien zu einer Aufgabe ausgegeben werden oder zusätzliche Dateien, die den Ablauf und grundlegende Funktionen der Testdurchführung beeinflussen. Nachfolgend sind diese optionalen Dateien aufgeführt und deren Funktion wird kurz beschrieben. 
 
-Was hat das **Studio** erzeugt?
+**Player-Html**<br>
+Wiedergabe der Aufgaben im **Testcenter**. Diese Datei wird auch als **Player-Ressource** bezeichnet.
 
-Es wird zu jeder Aufgabe jeweils eine **Voud-Datei** und eine **Xml-Datei** erzeugt. Alle Inhalte einer Aufgabe befinden sich nun in diesen beiden Dateien. Wird der Haken bei: "Als Paket ausgeben" gesetzt, werden außerdem noch 3 andere Dateien erzeugt, eine **Testtakers-Xml**, eine **Booklet-Xml** und eine **iqb-player-aspect@1.24-Html**. Alles zusammen wird in einer Zip-Datei verpackt ausgegeben.
+**Booklet-Xml**<br>
+Bündelung ausgewählter Aufgaben in Testlets, auch genannt Blöcken.
 
-![TS_Outputdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Outputdateien_03.gif)
+**Testtaker-Xml**<br>
+Festlegungen in welchem Modus die Testung ablaufen soll und anlegen der Zugangsdaten für die Testpersonen.
 
-:information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen!
+Welche Dateien ausgegeben werden soll, kann im Ausgabeformular angegeben werden. Möchten Sie zusätzlich zur Aufgabe auch die oben aufgeführten optionalen Dateien ausgeben lassen, müssen Sie die Anzahl der Logins für die Testpersonen angeben. Dabei kann zwischen verschiedenen **Testmodi** gewählt werden. Der **Testmodus** legt fest wie eine Testung abläuft (Vorschau, finaler Test etc.). Welche Modi zur Verfügung stehen, finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login:-Modi-der-Testdurchf%C3%BChrung). 
+
+![Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_02.png)
+
+In diesem Fall werden 6 Logins im Review-Modus angelegt. Das **Studio** generiert dann automatisch Zeichenfolgen für den Namen und das Passwort in der **Testtaker-Xml** unter `Login`. Optional können die Logins auch ohne Passwort angelegt werden. Außerdem generiert das **Studio** eine Gruppe, der diese Logins zugeordnet werden. Auch hierfür wird eine eindeutige Zeichenfolge generiert. Sobald eine Testperson in einem Testmodus angelegt wurde, wird aber nicht nur die **Testtaker-Xml** erzeugt, sondern auch eine **Bookelt-Xml**. Dieser fügt das **Studio** dann gleich die gewählte Aufgabe unter `Units` hinzu. Es können noch weitere Werte im Formular angegeben werden, die sich hauptsächlich auf die Seitennavigation im Testverlauf beziehen. Eine Auswahl finden Sie im Formular unter "Button für Unit-Navigation" und "Unit Seitenwechsel". Die hier gewählten Werte werden dann in der **Booklet-Xml** unter `BookletConfig` angelegt. 
+
+Außerdem wird in diesem Beispiel die Player-Ressource zur Aufgabe ausgegeben. 
+
+Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicherort: 
+
+* die beiden Steuerdateien: **Testtaker1.xml**, **Booklet1.xml**
+* die beiden Dateien zur Aufgabe "MEA": **MEA.xml**, **MEA.voud**
+* die Playerressource: **iqb-player-aspect@1.25-Html**
+
+:information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen! Im nächsten Kapitel erfahren Sie mehr zu den Testdateien und deren Inhalten.
 
 </td></tr>
 </table>
