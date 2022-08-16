@@ -30,7 +30,8 @@
 
 Eingabe der Adresse des Studios in einen Browser.
  
-:heavy_exclamation_mark: Das Studio muss dazu auf Ihrem Server installiert sein. Mehr Information dazu sind auf GitHub im jeweiligen Repository: https://github.com/iqb-berlin/studio-lite zu finden.
+:heavy_exclamation_mark: Das Studio muss dazu auf Ihrem Server installiert sein.<br>
+Mehr Information dazu sind auf GitHub im jeweiligen Repository: https://github.com/iqb-berlin/studio-lite zu finden.
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Studio an.
 
