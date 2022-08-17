@@ -189,5 +189,3 @@ Da mit den hier verwendeten Dateien später im **Testcenter** eine Testung gesta
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
 </a>
 </div>
-
----
