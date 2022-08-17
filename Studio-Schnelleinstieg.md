@@ -50,7 +50,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 :information_source: Die Administrator\*innen geben die Bereiche für Sie frei.
 
-![TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
+![PictureLoad: TS_AB_Auswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_AB_Auswahl_01.png)
 
 
 </td></tr>
@@ -69,7 +69,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 
 :information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
-![TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen_01.gif)
+![PictureLoad: TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabe_anlegen_01.gif)
 
 :heavy_exclamation_mark: **Wählen Sie kurze ID-fähige Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.**
 
@@ -87,7 +87,7 @@ Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Edito
 
 Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder.
 
-![TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.png)
+![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.png)
 
 
  Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
@@ -108,15 +108,15 @@ Jetzt gehts los! Starten Sie den zuvor ausgewählten Editor mithilfe des gleichn
 
 Soll sich Ihre Aufgabe dynamisch an entsprechende Bildschirmgrößen anpassen, wählen Sie zuvor einen dynamischen Abschnitt aus.
 
-![TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_02.png)
+![PictureLoad: TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_02.png)
 
 Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. In diesem Beispiel wird ein Optionsfeld mit Text gewählt.
 
-![TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
+![PictureLoad: TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
 
 Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch bei der Testdurchführung im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
-![TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_03.gif)
+![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_03.gif)
 
 </td></tr>
 <tr>
@@ -142,7 +142,7 @@ Festlegungen in welchem Modus die Testung ablaufen soll und anlegen der Zugangsd
 
 Welche Dateien ausgegeben werden soll, kann im Ausgabeformular angegeben werden. Möchten Sie zusätzlich zur Aufgabe auch die oben aufgeführten optionalen Dateien ausgeben lassen, müssen Sie die Anzahl der Logins für die Testpersonen angeben. Dabei kann zwischen verschiedenen **Testmodi** gewählt werden. Der **Testmodus** legt fest wie eine Testung abläuft (Vorschau, finaler Test etc.). Welche Modi zur Verfügung stehen, finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung). 
 
-![Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_02.png)
+![PictureLoad: Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_02.png)
 
 In diesem Fall werden 6 Logins im Review-Modus angelegt. Das **Studio** generiert dann automatisch Zeichenfolgen für den Namen und das Passwort in der **Testtaker-Xml** unter `Login`. Optional können die Logins auch ohne Passwort angelegt werden. Außerdem generiert das **Studio** eine Gruppe (`group`), der diese Logins zugeordnet werden. Auch hierfür wird eine eindeutige Zeichenfolge generiert. Sobald eine Testperson in einem Testmodus angelegt wurde, wird zusätzlich zur **Testtaker-Xml** auch eine **Bookelt-Xml** erzeugt. Dieser fügt das **Studio** dann gleich die gewählte Aufgabe unter `Units` hinzu. Es können noch weitere Werte im Formular angegeben werden, die sich hauptsächlich auf die Seitennavigation im Testverlauf beziehen. Eine Auswahl finden Sie im Formular unter "Button für Unit-Navigation" und "Unit Seitenwechsel". Die hier gewählten Werte werden dann in der **Booklet-Xml** unter `BookletConfig` angelegt. 
 
