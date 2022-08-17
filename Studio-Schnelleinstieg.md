@@ -152,7 +152,7 @@ Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicheror
 
 * die beiden Steuerdateien: **Testtaker1.xml**, **Booklet1.xml**
 * die beiden Dateien zur Aufgabe "MEA": **MEA.xml**, **MEA.voud**
-* die Playerressource: **iqb-player-aspect@amp;1.25-Html**
+* die Playerressource: **iqb-player-aspect@1.25-Html**
 
 :information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen! Im nächsten Kapitel erfahren Sie mehr zu den Testdateien und deren Inhalten.
 
