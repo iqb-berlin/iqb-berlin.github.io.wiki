@@ -40,9 +40,9 @@ Die Testleitung kann mittels einer weiteren integrierten Funktion des Testcenter
 <tr>
 <td>
 
-Eingabe der Adresse des Testcenters in einen Browser: **www.iqb-testcenter.de**
+Eingabe der Adresse in einen Browser.
  
-:information_source: Das Testcenter muss auf einem Server installiert sein. Mehr Informationen dazu sind [hier](https://github.com/iqb-berlin/testcenter) zu finden.
+:information_source: Das Testcenter muss dafür auf einem Server installiert sein. Mehr Informationen dazu sind [hier](https://github.com/iqb-berlin/testcenter) zu finden.
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Testcenter an. Betätigen Sie nach Eingabe Ihrer Zugangsdaten die Schaltfläche: **Weiter als Admin**. Die Schaltfläche **Weiter** ist für die Anmeldung der Testpersonen gedacht.
 
