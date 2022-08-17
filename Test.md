@@ -1,1 +1,1 @@
-[ein Beispiel][Test2.md/id]
+[ein Beispiel][Test2.md[id]]
