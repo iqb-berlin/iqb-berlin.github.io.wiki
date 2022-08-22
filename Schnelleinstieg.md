@@ -2,7 +2,7 @@ Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendung
 
 Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
 
-Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** ausgegeben werden. Die so ausgegebenen Dateien können bei Bedarf nachträglich verändert werden. Zur Testdurchführung werden diese Dateien dann in das **Testcenter** geladen und wiedergegeben.
+Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** exportiert werden. Es können weitere Dateien ausgegeben werden, die Struktur und Ablauf einer Testung beeinflussen. Weil all diese Dateien für eine Testung benötigt werden, werden sie hier auch immer wieder als Testdateien bezeichnet. Um eine Testung den individuellen Bedürfnissen anzupassen, können diese Dateien manuell bearbeitet werden. Zur Testdurchführung werden diese dann in das **Testcenter** geladen, anschließend kann die Testung gestartet werden.
 
 
 Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung der **Testdateien** doch einmal anhand eines vereinfachten Beispiels kurz kennen:
