@@ -11,6 +11,8 @@
 
 **Inhalt:**
 
+:information_source: In diesem Video ist eine veraltete Version des **Studios** zu sehen. 
+
 > Einführung in den Aspect-Editor in **Version 1.30**<br>
 * grundlegende Funktionen und Bedienung des Editors
 * es wird kein expliziter Aufgabenentwurf aufgezeigt
