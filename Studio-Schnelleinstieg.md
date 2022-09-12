@@ -114,9 +114,25 @@ Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die A
 
 ![PictureLoad: TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
 
+</td></tr>
+<tr>
+<td>
+
+### :heavy_check_mark: Aufgaben Review
+
+</td></tr>
+<tr>
+<td>
+
 Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch bei der Testdurchführung im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
 ![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_03.gif)
+
+Möchten Sie Aufgaben im Verbund betrachtet, sprich eine Aufgabenfolge, ist dies ebensfall möglich. Klicken Sie dazu auf "Aufgabenfolgen". 
+
+![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen.png)
+
+Im nachfolgenden Formular können Sie anschließend festlegen welche Aufgaben im Verbund betrachtet werden sollen. Hier können dann auch Optionen bzgl. der Navigation zwischen den gewählten Aufgaben vorgenommen werden. Weiterhin können Sie diesen Aufgabenvorschau auch via Link anderen zugänglich machen. Mehr hierzu finden Sie auch im Kapitel: **3.2 Aufgabenbearbeitung und Erstellung**.
 
 </td></tr>
 <tr>
@@ -125,6 +141,7 @@ Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer V
 ### :heavy_check_mark: Ausgabe der Aufgabe
 
 </td></tr>
+<tr>
 <td>
 
 Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Studio** ausgeben.
