@@ -132,7 +132,7 @@ Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Au
 
 ![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen_01.png)
 
-Im nachfolgenden Formular können Sie anschließend festlegen welche Aufgaben im Verbund betrachtet werden sollen. Hier können dann auch Optionen bzgl. der Navigation zwischen den gewählten Aufgaben vorgenommen werden. Weiterhin können Sie diesen Aufgabenvorschau auch via Link anderen zugänglich machen. Mehr hierzu finden Sie auch im Kapitel: **3.2 Aufgabenbearbeitung und Erstellung**.
+Im nachfolgenden Formular können Sie anschließend die Aufgaben wählen, die im Verbund betrachtet werden sollen. Hier können dann auch Optionen bzgl. der Navigation zwischen den gewählten Aufgaben vorgenommen werden. Weiterhin können Sie diesen Aufgabenvorschau auch via Link anderen zugänglich machen. Mehr hierzu finden Sie auch im Kapitel: **3.2 Aufgabenbearbeitung und Erstellung**.
 
 </td></tr>
 <tr>
