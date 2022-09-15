@@ -1,3 +1,58 @@
+Hier finden Sie Videos zu älteren Versionen des Editors (1.19 und 1.30) intergriert in die ältere Anwendung **Teststudio** und Videos zu einer neueren Version des Editors (1.32) integriert in die aktuelle Anwendung **Studio**. Hier befinden sich auch noch Videos zum **Studio** selbst, zum Kodierer etc..
+
+<table border=1>
+<tr>
+<th align=left width=1000>
+
+### Einführung v1.19
+
+</th>
+</tr>
+<tr>
+<td>
+
+**Inhalt:**
+
+> Einführung in den Aspect-Editor in **Version 1.19**<br>
+* Grundlegende Funktionen und Bedienung des Editors
+* Anhand eines Beispiels wird eine Aufgabe Schritt für Schritt entworfen
+
+</td></tr>
+<td>
+
+**Format:**
+
+> 16:9<br>
+> UT: nein<br>
+> Inhaltsverzeichnis: nein<br>
+> Kategorie: Schulung<br>
+> Sprache: Deutsch<br>
+> techn. Niveau: niedrig<br>
+> Dauer: 42:00 [min]:[s]<br>
+
+</td></tr>
+<tr>
+<td>
+
+**Stand:**
+
+> Dezember 2021 <br>
+> Editorversion: 1.19.0
+
+</td></tr>
+<tr>
+<td>
+
+**Link:**
+
+> https://moodle.hu-berlin.de/mod/scorm/view.php?id=3475931
+
+</td>
+</tr>
+</table>
+
+<!--###############################################################################################################-->
+
 <table border=1>
 <tr>
 <th align=left width=1000>
@@ -52,11 +107,12 @@
 </table>
 
 <!--###############################################################################################################-->
+
 <table border=1>
 <tr>
 <th align=left width=1000>
 
-### Einführung v1.19
+### Einführung v1.32
 
 </th>
 </tr>
@@ -65,9 +121,8 @@
 
 **Inhalt:**
 
-> Einführung in den Aspect-Editor in **Version 1.19**<br>
-* Grundlegende Funktionen und Bedienung des Editors
-* Anhand eines Beispiels wird eine Aufgabe Schritt für Schritt entworfen
+> Einführung in den Aspect-Editor in **Version 1.32**<br>
+* Grundlegende Funktionen und Bedienung des Editors (Stimulus anpassen, Offene Items anpassen etc.)
 
 </td></tr>
 <td>
@@ -77,10 +132,9 @@
 > 16:9<br>
 > UT: nein<br>
 > Inhaltsverzeichnis: nein<br>
-> Kategorie: Schulung<br>
+> Kategorie: Einführung<br>
 > Sprache: Deutsch<br>
 > techn. Niveau: niedrig<br>
-> Dauer: 42:00 [min]:[s]<br>
 
 </td></tr>
 <tr>
@@ -88,8 +142,7 @@
 
 **Stand:**
 
-> Dezember 2021 <br>
-> Editorversion: 1.19.0
+> Stand: September 2022
 
 </td></tr>
 <tr>
@@ -97,7 +150,7 @@
 
 **Link:**
 
-> https://moodle.hu-berlin.de/mod/scorm/view.php?id=3475931
+> https://moodle.hu-berlin.de/course/view.php?id=114701#section-3
 
 </td>
 </tr>
