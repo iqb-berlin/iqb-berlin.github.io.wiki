@@ -1,5 +1,5 @@
 
-:information_source: Weitergehende Informationen bspw. zur Installation finden Sie im entsprechenden [GitHub-Repository](https://github.com/iqb-berlin/testcenter zum **Testcenter**.
+:information_source: Weitergehende Informationen bspw. zur Installation finden Sie im entsprechenden [GitHub-Repository](https://github.com/iqb-berlin/testcenter) zum **Testcenter**.
 
 Das IQB-Testcenter ist eine Webanwendung für die Durchführung von Kompetenztests oder Befragungen. 
 Nach der Installation auf einem Webserver wählt man diesen Server über seine Adresse an, d. h. man schreibt 
