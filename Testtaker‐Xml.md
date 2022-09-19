@@ -161,7 +161,7 @@ Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt wer
 
 ---
 
-**[Hier](https://github.com/iqb-berlin/testcenter-frontend/blob/master/docs/custom-texts.md) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
+**[Hier](https://iqb-berlin.github.io/testcenter/dist/custom-texts) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
 

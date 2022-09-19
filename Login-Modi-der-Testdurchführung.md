@@ -44,4 +44,4 @@ Die Festlegung erfolgt in der Testtaker-Xml im Element `Login` im Attribut `mode
 
 ### Die Modi konkret
 
-Eine Übersicht zu den spezifischen Funktionen jedes Modis finden Sie [**hier**](https://github.com/iqb-berlin/testcenter-frontend/blob/master/docs/test-mode.md)
+Eine Übersicht zu den spezifischen Funktionen jedes Modis finden Sie [**hier**](https://iqb-berlin.github.io/testcenter/dist/test-mode)
