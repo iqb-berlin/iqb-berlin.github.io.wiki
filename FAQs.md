@@ -213,6 +213,14 @@
 > Das **Testcenter** speichert in bestimmten **Testmodi** die Egebnisse eines Tests in dem Arbeitsbereich ab, in welchem sich auch die Testdateien für den Test befinden. Öffnen Sie den jeweiligen Arbeitsbereich und klicken Sie auf den Tab: **Ergebnisse/Antworten**. Dort können Sie die Ergebnisse herunterladen. Die Dateien werden dann in einem Csv-Format gespeichert.
 
 </td></tr>
+<tr>
+<td>
+
+#### Aufgabeninhalte werden unter Chrome nur kurz angezeigt und verschwinden dann wieder
+
+> Bitte prüfen, ob für Chrome eine Erweiterung mit dem Namen "Urban VPN proxy Unblocker" installiert ist. Falls ja diese bitte entfernen und noch einmal probieren.
+
+</td></tr>
 </table>
 
 
