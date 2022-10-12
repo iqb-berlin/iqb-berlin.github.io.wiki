@@ -23,7 +23,7 @@
 [2.3 Verwaltung und Organisation](2.3-Verwaltung-und-Organisation)<br>
 [2.4 Testinhalte hochladen](2.4-Testinhalte-hochladen)<br>
 [2.5 Ergebnisse herunterladen](2.5-Ergebnisse-herunterladen)<br>
-[2.6 Player Testwiedergabe (Verona)](2.6-Player-Testwiedergabe-(Verona))<br>
+[2.6 Player zur Testwiedergabe](2.6-Player-zur-Testwiedergabe)<br>
 [2.7 System Check](2.7-System-Check)<br>
 [2.8 Testleitungskonsole](2.8-Testleitungskonsole)<br>
 [2.9 Typische Probleme - Troubleshooting](2.9-Typische-Probleme---Troubleshooting)
@@ -35,8 +35,8 @@
 [3.1 Verwaltung und Organisation](3.1-Verwaltung-und-Organisation)<br>
 [3.2 Aufgabenbearbeitung und Erstellung](3.2-Aufgabenbearbeitung-und-Erstellung)<br>
 [3.3 Editor](3.3-Editor)<br>
-[3.4 Player Vorschau (Verona)](3.4-Player-Vorschau-(Verona))<br>
-[3.5 Kodierung (Schemer)](3.5-Kodierung-(Schemer))
+[3.4 Player zur Vorschau](3.4-Player-zur-Vorschau)<br>
+[3.5 Aufgabenkodierung](3.5-Aufgabenkodierung)
 
 ---
 

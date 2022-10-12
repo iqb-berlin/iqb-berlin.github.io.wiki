@@ -154,7 +154,7 @@ Detailierte Informationen zum **Aspect-Editor** finden Sie in dem gleichnamigen 
 
 ---
 
-# 3.4 Player Vorschau (Verona)
+# 3.4 Player zur Vorschau
 
 Damit die Aufgabe in der Vorschau wiedergegeben werden kann, muss der zum Editor passende Player gewählt werden. Eine Aufgabe die bspw. mit dem **PlainText-Editor** erstellt wurde, kann nicht von einem **Dan-Player** wiedergegeben werden, da ihm schlicht die enthaltenen Elemente nicht bekannt sind. Zum Zeitpunkt der Erstellung dieser Dokumentation stehen die zwei folgenden Player zur Verfügung:<br>
 	
