@@ -32,25 +32,25 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
       </td>
     </tr>
     <tr>
-      <td>
+      <td align=center>
          <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
       </td>
-      <td>
+      <td align=center>
          <a href=""></a>
       </td>
-      <td>
+      <td align=center>
          <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
       </td>
-      <td>
+      <td align=center>
          <a href=""></a>
       </td>
-      <td>
+      <td align=center>
          <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
       </td>
-      <td>
+      <td align=center>
          <a href=""></a>
       </td>
-      <td>
+      <td align=center>
          <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Auswertung</a>
       </td>
    </tr>
