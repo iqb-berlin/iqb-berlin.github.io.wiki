@@ -24,6 +24,9 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
         <th align=center>
            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
         </th>
+        <th align=center>
+           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
+        </th>
     </tr>
     <tr>
         <th align=center>
@@ -37,6 +40,9 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
         </th>
         <th align=center>
            <a href=""></a>
+        </th>
+        <th align=center>
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
         </th>
         <th align=center>
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
