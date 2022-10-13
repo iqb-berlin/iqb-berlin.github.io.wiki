@@ -9,25 +9,25 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
 
 <table border=0 >
     <tr>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_006.png" alt="Alt-Text" title="Studio Symbol" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
       </td>
       <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Die Testdateien" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Input_Symbol_001.png" alt="Alt-Text" title="Output Symbol" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertungs Symbol" />
       </td>
     </tr>
