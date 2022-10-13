@@ -51,7 +51,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
          <a href=""></a>
       </td>
       <td align=center>
-         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Auswertung</a>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">Auswertung</a>
       </td>
    </tr>
 </table>
