@@ -15,7 +15,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
       <td>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
       </td>
-      <td>
+      <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Die Testdateien" />
       </td>
       <td>
