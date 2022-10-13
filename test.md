@@ -48,10 +48,10 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
         </th>
         <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
+           <a href=""></a>
         </th>
          <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
+           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Auswertung</a>
         </th>
     </tr>
 </table>
