@@ -10,7 +10,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
 <table border=0 >
     <tr>
       <td align=center>
-         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_002.png" alt="Alt-Text" title="Studio Symbol" />
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Studio Symbol" />
       </td>
       <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
