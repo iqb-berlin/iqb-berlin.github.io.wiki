@@ -9,39 +9,54 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
 
 <table border=0 >
     <tr>
-        <th align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_004.png" alt="Alt-Text" title="Studio Symbol" />
-        </th>
-        <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
-        </th>
-        <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_002.png" alt="Alt-Text" title="Die Testdateien" />
-        </th>
-        <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Input_Symbol_001.png" alt="Alt-Text" title="Output Symbol" />
-        </th>
-        <th align=center>
-           <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
-        </th>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Studio Symbol" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Die Testdateien" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Input_Symbol_001.png" alt="Alt-Text" title="Output Symbol" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter Symbol" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
+      </td>
+      <td align=center>
+         <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertungs Symbol" />
+      </td>
     </tr>
     <tr>
-        <th align=center>
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
-        </th>
-        <th align=center>
-           <a href=""></a>
-        </th>
-        <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
-        </th>
-        <th align=center>
-           <a href=""></a>
-        </th>
-        <th align=center>
-           <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
-        </th>
-    </tr>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Auswertung</a>
+      </td>
+   </tr>
 </table>
+
+
+
 
 :information_source: Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
