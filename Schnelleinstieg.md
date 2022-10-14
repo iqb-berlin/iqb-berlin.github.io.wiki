@@ -11,7 +11,6 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
     <tr>
       <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Studio Symbol" />
-         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
       </td>
       <td align=center>
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Output_Symbol_004.png" alt="Alt-Text" title="TS Output Symbol" />
@@ -32,7 +31,29 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
          <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertungs Symbol" />
       </td>
     </tr>
-   
+    <tr>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
+      </td>
+      <td align=center>
+         <a href=""></a>
+      </td>
+      <td align=center>
+         <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">Auswertung</a>
+      </td>
+   </tr>
 </table>
 
 
