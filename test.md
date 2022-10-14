@@ -36,7 +36,6 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
       <tr>
         <td align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislTop_008.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
-            Export
         </td>
         <td align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_004.png" alt="Alt-Text" title="Studio" /> <br>            
