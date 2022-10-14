@@ -21,14 +21,14 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
      </tr>
      <tr>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Testdateien" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Testdateien" /> <br>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
         </td>
         <td align=center>
              <img src="" alt="Alt-Text" title="Pfeil waagerecht right " /> 
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertung" />
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertung" /> <br>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">Auswertung</a>
         </td>
       </tr>
@@ -37,7 +37,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
              <img src="" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" />
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /> <br>
               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
         </td>
         <td align=center>
