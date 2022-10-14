@@ -1,11 +1,14 @@
-Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
+Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt. Die beiden Anwendungen tragen die Namen **Studio**  und **Testcenter**.
 
-Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. Ein intergriertes Kodiermodul kann entsprechenden Kodieranweisungen zu den Aufgaben erstellen. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
+### Studio
 
-Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** exportiert werden (VOUD und XML). Es können zusätzliche Dateien ausgegeben werden, die Struktur und Ablauf einer Testung beeinflussen(XML). Weiterhin ist es möglich, wie bereits erwähnt, eine Kodieranweisung im **Studio** zu erstellen. Diese kann dann mit den zugehörigen Aufgaben ebenfalls ausgegeben werden (VOCS). All dieses Dateien werden in diesem Bsp. als Testdateien bezeichnet. Um eine Testung den individuellen Bedürfnissen anzupassen, können diese Dateien manuell bearbeitet werden. Zur Testdurchführung werden diese dann in das **Testcenter** geladen, anschließend kann die Testung gestartet werden.
+Das **Studio** übernimmt den eigentlichen Aufgabenentwurf. Hierfür ist ein **Editor** in das **Studio** integriert, der die Aufgabenelemente zur Verfügung stellt. Nach finalem Entwurf können die Aufgaben in bestimmten Dateiformaten (VOUD und XML) vom **Studio** ausgegeben werden. Es ist auch möglich zu den Aufgaben Kodieranweisungen für die spätere Studienauswertung anzulegen. Hierfür wird ein zusätzliches Modul mit dem Namen **Schemer** verwendet. Auch die Kodieranweisung kann in einem speziellen Dateiformat (VOCS) zu den Aufgaben vom **Studio** ausgegeben werden. Weiterhin bietet das **Studio** Funktionen zur Teamarbeit und Organisation an. So können Bereichsgruppen, Arbeitsbereiche und weitere Unterteilungen einer Studie vorgenommen werden.
 
+### Testcenter
 
-Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien** doch einmal anhand eines vereinfachten Beispiels kurz kennen. 
+Das **Testcenter** wird für die Studiendurchführung und Auswertung verwendet. Zur Durchführung einer Studie werden die zuvor vom **Studio** ausgegebenen Aufgaben in das **Testcenter** geladen. Zur individuellen Anpassung einer Studie, können weitere Dateien geladen werden, die die Studiendurchführung hinsichtlich Verhalten und Aussehen beeinflussen. Die Gesamtheit dieser in das **Testcenter** zu ladenden Dateien werden hier als **Testdateien** bezeichnet.
+
+Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher kennen. Auch zu den **Testdateien** und zur **Auswertung** können Sie an dieser Stelle mehr erfahren.
 
 <table border=0 >
     <tr>
