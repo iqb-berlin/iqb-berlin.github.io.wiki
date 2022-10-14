@@ -26,7 +26,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg"><b>TESTDATEIEN</b></a>
         </td>
         <td align=center>
-             <img src="" alt="Alt-Text" title="Pfeil waagerecht right " /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Pfeil_wgr_right_002.png" alt="Alt-Text" title="Pfeil waagerecht right " /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_002.png" alt="Alt-Text" title="Auswertung" /> <br>
