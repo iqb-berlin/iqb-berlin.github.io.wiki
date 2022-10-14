@@ -35,7 +35,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien*
       </tr>
       <tr>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_002.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_003.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
         </td>
         <td align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Studio" /> <br>            
