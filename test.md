@@ -23,14 +23,14 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
      <tr>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Testdateien" /> <br>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">Testdateien</a>
+             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg"><b>TESTDATEIEN</b></a>
         </td>
         <td align=center>
              <img src="" alt="Alt-Text" title="Pfeil waagerecht right " /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertung" /> <br>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">Auswertung</a>
+             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg"><b>AUSWERTUNGF</b></a>
         </td>
       </tr>
       <tr>
