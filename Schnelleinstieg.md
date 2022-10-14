@@ -10,7 +10,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien*
 <table border=0 >
     <tr>
     <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_001.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_002.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Testcenter" /> <br>
