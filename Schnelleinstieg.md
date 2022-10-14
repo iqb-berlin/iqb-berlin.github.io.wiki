@@ -41,7 +41,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_005.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
         </td>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_002.png" alt="Alt-Text" title="Studio" /> <br>            
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Studio" /> <br>            
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg"><b>STUDIO</b></a>
         </td>
         <td align=center>
