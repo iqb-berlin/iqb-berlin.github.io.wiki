@@ -42,7 +42,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien*
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg"><b>STUDIO</b></a>
         </td>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_002.png" alt="Alt-Text" title="Planung" /> <br>   
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_001.png" alt="Alt-Text" title="Planung" /> <br>   
         </td>       
       </tr>
 </table>
