@@ -17,7 +17,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreisBottom_001.png" alt="Alt-Text" title="Pfeil Kreislauf bottom" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislBottom_002.png" alt="Alt-Text" title="Pfeil Kreislauf bottom" /> 
         </td>        
      </tr>
      <tr>
