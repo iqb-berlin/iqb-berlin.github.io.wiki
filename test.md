@@ -9,15 +9,16 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
 
 <table border=0 >
     <tr>
-        <td align=center>
-            <img src="" alt="Alt-Text" title="Pfeil Kreislauf top" />
+    <td align=center>
+             <img src="" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
         </td>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Studio" /> <br>            
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /> <br>
+              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
         </td>
         <td align=center>
-        </td>
+             <img src="" alt="Alt-Text" title="Pfeil Kreislauf bottom" /> 
+        </td>        
      </tr>
      <tr>
         <td align=center>
@@ -34,15 +35,14 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
       </tr>
       <tr>
         <td align=center>
-             <img src="" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
+            <img src="" alt="Alt-Text" title="Pfeil Kreislauf top" />
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /> <br>
-              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">Testcenter</a>
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Studio" /> <br>            
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
         </td>
         <td align=center>
-             <img src="" alt="Alt-Text" title="Pfeil Kreislauf bottom" /> 
-        </td>
+        </td>       
       </tr>
 </table>
 
