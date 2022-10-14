@@ -25,7 +25,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
      </tr>
      <tr>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_003.png" alt="Alt-Text" title="Testdateien" /> <br>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png" alt="Alt-Text" title="Testdateien" /> <br>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg"><b>TESTDATEIEN</b></a>
         </td>
         <td align=center>
