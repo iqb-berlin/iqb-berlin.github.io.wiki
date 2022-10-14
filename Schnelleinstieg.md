@@ -32,7 +32,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_002.png" alt="Alt-Text" title="Pfeil Kodieranweisung" /> 
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_002.png" alt="Alt-Text" title="Auswertung" /> <br>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertung" /> <br>
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg"><b>AUSWERTUNG</b></a>
         </td>
       </tr>
