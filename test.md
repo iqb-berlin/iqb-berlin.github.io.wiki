@@ -13,7 +13,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
             <img src="" alt="Alt-Text" title="Pfeil Kreislauf top" />
         </td>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_003.png" alt="Alt-Text" title="Studio" /> <br>            
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Studio" /> <br>            
             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">Studio</a>
         </td>
         <td align=center>
