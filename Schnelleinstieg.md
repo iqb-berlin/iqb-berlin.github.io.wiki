@@ -43,8 +43,6 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
         </td>
         <td align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_001.png" alt="Alt-Text" title="Planung" /> <br>   
-
-
         </td>       
       </tr>
 </table>
