@@ -17,7 +17,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien*
               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_002.png" alt="Alt-Text" title="Pfeil TC Antworten" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" /> 
         </td>        
      </tr>
      <tr>
