@@ -10,7 +10,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
 <table border=0 >
     <tr>
     <td align=center>
-             <img src="" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislRight_001.png" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /> <br>
