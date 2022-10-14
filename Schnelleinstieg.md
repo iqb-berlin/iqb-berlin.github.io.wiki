@@ -1,23 +1,23 @@
 Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt.
 
-Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
+Eine Anwendung wird für das Aufgabenmanagement und die Aufgabenentwicklung verwendet und trägt den Namen **Studio**. Ein integrierter **Editor** übernimmt dabei den eigentlichen Aufgabenentwurf. Ein intergriertes Kodiermodul kann entsprechenden Kodieranweisungen zu den Aufgaben erstellen. Eine weitere Anwendung trägt den Namen **Testcenter** und wird für die Testdurchführung und Auswertung einer Testung verwendet.
 
-Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** exportiert werden. Es können weitere Dateien ausgegeben werden, die Struktur und Ablauf einer Testung beeinflussen. Weil all diese Dateien für eine Testung benötigt werden, werden sie hier auch immer wieder als Testdateien bezeichnet. Um eine Testung den individuellen Bedürfnissen anzupassen, können diese Dateien manuell bearbeitet werden. Zur Testdurchführung werden diese dann in das **Testcenter** geladen, anschließend kann die Testung gestartet werden.
+Sind Aufgaben mit dem **Studio** final entworfen, können diese abschließend in einem bestimmten Dateiformat vom **Studio** exportiert werden (VOUD und XML). Es können zusätzliche Dateien ausgegeben werden, die Struktur und Ablauf einer Testung beeinflussen(XML). Weiterhin ist es möglich, wie bereits erwähnt, eine Kodieranweisung im **Studio** zu erstellen. Diese kann dann mit den zugehörigen Aufgaben ebenfalls ausgegeben werden (VOCS). All dieses Dateien werden in diesem Bsp. als Testdateien bezeichnet. Um eine Testung den individuellen Bedürfnissen anzupassen, können diese Dateien manuell bearbeitet werden. Zur Testdurchführung werden diese dann in das **Testcenter** geladen, anschließend kann die Testung gestartet werden.
 
 
-Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung der **Testdateien** doch einmal anhand eines vereinfachten Beispiels kurz kennen:
+Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die **Testdateien** doch einmal anhand eines vereinfachten Beispiels kurz kennen. 
 
 <table border=0 >
     <tr>
     <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislRight_003.png" alt="Alt-Text" title="Pfeil Kreislauf right" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_001.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png" alt="Alt-Text" title="Testcenter" /> <br>
               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislBottom_002.png" alt="Alt-Text" title="Pfeil Kreislauf bottom" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_001.png" alt="Alt-Text" title="Pfeil TC Antworten" /> 
         </td>        
      </tr>
      <tr>
@@ -26,7 +26,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg"><b>TESTDATEIEN</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Pfeil_wgr_right_003.png" alt="Alt-Text" title="Pfeil waagerecht right " /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_001.png" alt="Alt-Text" title="Pfeil Kodieranweisung" /> 
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_002.png" alt="Alt-Text" title="Auswertung" /> <br>
@@ -35,7 +35,7 @@ Lernen Sie beiden Anwendung **Studio** und **Testcenter** und die Bearbeitung de
       </tr>
       <tr>
         <td align=center>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKreislTop_004.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_001.png" alt="Alt-Text" title="Pfeil Kreislauf top" /> <br>
         </td>
         <td align=center>
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_001.png" alt="Alt-Text" title="Studio" /> <br>            
