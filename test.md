@@ -12,18 +12,16 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
 
 <table border=0 >
     <tr>
-    <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload"/><br>
-             <br>
+    <td align="center">
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_001.png" alt="Alt-Text" title="Pfeil TC Upload"/>
           </td>
-          <td align=center>
+          <td align="center">
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_001.png"/>
                </a>
           </td>
           <td align="center">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" /><br>
-               <br>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_001.png" alt="Alt-Text" title="Pfeil TC Antworten"/>
           </td>        
      </tr>
      <tr>
@@ -37,7 +35,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
           </td>
           <td align="center">
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_002.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png"/>
                </a>               
           </td>
      </tr>
