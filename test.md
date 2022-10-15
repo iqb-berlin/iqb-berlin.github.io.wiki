@@ -49,7 +49,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_002.png"/>
             </a>         
         </td>
-        <td align="right">
+        <td align="left">
             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_001.png"/> 
         </td>       
       </tr>
