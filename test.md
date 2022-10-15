@@ -29,15 +29,15 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
      <tr>
           <td align="center">
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_002.png"/>
                </a>             
           </td>
           <td align=center>
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_001.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_002.png"/>
           </td>
           <td align="center">
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_002.png"/>
                </a>               
           </td>
      </tr>
