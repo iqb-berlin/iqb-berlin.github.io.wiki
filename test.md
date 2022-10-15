@@ -13,7 +13,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
 <table border=0 >
     <tr>
     <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_test.png" alt="Alt-Text" title="Pfeil TC Upload"/>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_test.png" alt="Alt-Text" title="Pfeil TC Upload"/> <br>
           </td>
           <td align=center>
                <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /><br>
