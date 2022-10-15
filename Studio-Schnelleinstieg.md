@@ -182,7 +182,6 @@ Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicheror
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
 </a>
-</div>
 <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++home++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
 <div align='center'>
 <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg">
