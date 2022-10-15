@@ -50,7 +50,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
             </a>         
         </td>
         <td>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_001.png" align=right/> 
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_001.png" align= "right"/> 
         </td>       
       </tr>
 </table>
