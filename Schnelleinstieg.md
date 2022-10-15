@@ -13,17 +13,17 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
 <table border=0 >
     <tr>
     <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload"/> 
              <a href=""><b>UPLOAD</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
-             <a href=""><b>UPLOAD</b></a>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" />
+              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" />
              <a href=""><b>UPLOAD</b></a>
-        </td>
+        </td>        
      </tr>
      <tr>
         <td align=center>
