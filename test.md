@@ -21,38 +21,39 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
                <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png"/>
                </a>
           </td>
-          <td align=center>
+          <td align="center">
                <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" /><br>
                <br>
           </td>        
      </tr>
      <tr>
-        <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_002.png" alt="Alt-Text" title="Testdateien" /><br>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg"><b>TESTDATEIEN</b></a>
-        </td>
-        <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_003.png" alt="Alt-Text" title="Pfeil Kodieranweisung"/><br>
-             <br>
-        </td>
-        <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png" alt="Alt-Text" title="Auswertung" /><br>
-             <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg"><b>AUSWERTUNG</b></a>
-        </td>
-      </tr>
-      <tr>
-        <td align="center">
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_002.png"/>
-        </td>
-        <td align="center"">
-            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_002.png"/>
-            </a>         
-        </td>
-        <td align="center">
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_003.png"/> 
-        </td>       
-      </tr>
+          <td align="center">
+               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testdateien_Symbol_001.png"/>
+               </a>             
+          </td>
+          <td align=center>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilKodieranweisung_001.png"/>
+          </td>
+          <td align="center">
+               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Auswertung_Symbol_001.png"/>
+               </a>               
+          </td>
+     </tr>
+     <tr>
+          <td align="center">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilExport_002.png"/>
+          </td>
+          <td align="center"">
+               <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Studio-Schnelleinstieg">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Symbol_002.png"/>
+               </a>         
+          </td>
+          <td align="center">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_Planung_003.png"/> 
+          </td>       
+     </tr>
 </table>
 
 :information_source: Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
