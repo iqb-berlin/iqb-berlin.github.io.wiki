@@ -22,7 +22,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
         </td>
         <td align=center>
              <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" />
-             <a href=""><b>UPLOAD</b></a>
+              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
         </td>        
      </tr>
      <tr>
