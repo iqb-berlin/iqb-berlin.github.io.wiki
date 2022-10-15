@@ -17,13 +17,13 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
              <a href=""><b>UPLOAD</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Symbol_002.png" alt="Alt-Text" title="Testcenter" /> <br>
-              <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg"><b>TESTCENTER</b></a>
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
+             <a href=""><b>UPLOAD</b></a>
         </td>
         <td align=center>
-             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilAntworten_003.png" alt="Alt-Text" title="Pfeil TC Antworten" />
+             <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/PfeilUpload_003.png" alt="Alt-Text" title="Pfeil TC Upload" /> 
              <a href=""><b>UPLOAD</b></a>
-        </td>        
+        </td>
      </tr>
      <tr>
         <td align=center>
