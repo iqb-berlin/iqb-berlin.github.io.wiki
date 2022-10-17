@@ -69,7 +69,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 
 :information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
-![PictureLoad: TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_neue_Aufgabe_01.gif)
+![PictureLoad: TS_Aufgabe_anlegen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_neue_Aufgabe_02.gif)
 
 :heavy_exclamation_mark: **Wählen Sie kurze ID-fähige Namen, die Ihre Aufgabe eindeutig identifizieren und diese von anderen Aufgaben sehr wahrscheinlich unterscheiden.**
 
