@@ -65,7 +65,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch Markierung der Aufgabe.
 
-In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich: **Probierbereich/ Übungen**. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird der Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen. In diesem Fall wird eine Gruppe: **Entwürfe** hinzugefügt.
+In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich: **Probierbereich/ Übungen**. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird der Name "MEA01" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen. In diesem Fall wird eine Gruppe: **Entwürfe** hinzugefügt.
 
 :information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
@@ -197,8 +197,9 @@ Außerdem wird in diesem Beispiel die Player-Ressource zur Aufgabe ausgegeben.
 Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicherort: 
 
 * die beiden Steuerdateien: **Testtaker1.xml**, **Booklet1.xml**
-* die beiden Dateien zur Aufgabe "MEA": **MEA.xml**, **MEA.voud**
-* die Playerressource: **iqb-player-aspect@1.25-Html**
+* die beiden Dateien zur Aufgabe "MEA01": **MEA01.xml**, **MEA01.voud**
+* die Playerressource: **iqb-player-aspect@1.26-Html**
+* die Kodieranweisung: **MEA01.vocs**
 
 :information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen! Im nächsten Kapitel erfahren Sie mehr zu den Testdateien und deren Inhalten.
 
