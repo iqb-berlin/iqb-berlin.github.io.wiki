@@ -133,7 +133,7 @@ Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die A
 
 Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch bei der Testdurchführung im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
-![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_02.gif)
+![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_01.gif)
 
 Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Aufgaben im Verbund betrachten, ist dies ebensfall möglich. Klicken Sie dazu auf "Aufgabenfolgen": 
 
