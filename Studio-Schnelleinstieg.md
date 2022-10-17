@@ -89,9 +89,9 @@ Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt w
 
 Zu den Aufgaben können auch Kodieranweisung erstellt werden. Ähnlich wie bei Editor und Player wird auch hierfür ein separates Modul mit dem Namen **Schemer** im **Studio** verwendet. Welche Version des Moduls verwendet werden soll, muss auch hier wieder in den Eigenschaften festgelegt werden.
 
-:information_source: **Schemer** und **Editor** müssen zwecks Bereitstellung von Variablen über eine gemeinsame Schnittstelle verfügen. Diese gemeinsame Schnittstelle steht erst ab der Editorversion 1.33.0 zur Verfügung. Soll eine Kodieranweisung angelegt werden, kann dies nur für Aufgaben erfolgen, die mit einer Aspect-Editor Version > 1.33.0 erstellt wurden.
+:information_source: **Schemer** und **Editor** müssen zwecks Bereitstellung von Variablen über eine gemeinsame Schnittstelle verfügen. Diese gemeinsame Schnittstelle steht erst ab der Editorversion **1.33.0** zur Verfügung. Soll eine Kodieranweisung angelegt werden, kann dies nur für Aufgaben erfolgen, die mit einer Aspect-Editor Version größer **1.33.0** erstellt wurden.
 
-![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.png)
+![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.png)
 
 :information_source: Es ist zu empfehlen bei allen Modulen immer die aktuellsten Versionsstände zu wählen.
 
