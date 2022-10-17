@@ -75,7 +75,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 
 :information_source: Gruppen können später auch mit der Funktion: **Gruppen verwalten** bearbeitet werden.
 
-![PictureLoad: TS_Gruppen_verwalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_Gruppen_verwalten_01.gif)
+![PictureLoad: TS_Gruppen_verwalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_Gruppen_verwalten_01.png)
 
 </td></tr>
 <tr>
