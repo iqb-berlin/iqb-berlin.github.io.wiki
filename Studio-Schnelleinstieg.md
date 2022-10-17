@@ -83,14 +83,18 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 <tr>
 <td>
 
-Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufgabenansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können.
+Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufgabenansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können. In diesem Beispiel soll einmal der Aspect-Editor in der aktuellsten Version zum Einsatz kommen.
 
-Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder.
+Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder. In diesem Fall muss also ein Apsect-Player gewählt werden. An dieser Stelle wird die aktuellste Version gewählt.
 
-![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.png)
+Zu den Aufgaben können auch Kodieranweisung erstellt werden. Ähnlich wie bei Editor und Player wird auch hierfür ein separates Modul mit dem Namen **Schemer** im **Studio** verwendet. Welche Version des Moduls verwendet werden soll, muss auch hier wieder in den Eigenschaften festgelegt werden.
+
+:information_source: **Schemer** und **Editor** müssen zwecks Bereitstellung von Variablen über eine gemeinsame Schnittstelle verfügen. Diese gemeinsame Schnittstelle steht erst ab der Editorversion 1.33.0 zur Verfügung. Soll eine Kodieranweisung angelegt werden, kann dies nur für Aufgaben erfolgen, die mit einer Aspect-Editor Version > 1.33.0 erstellt wurden.
+
+![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.png)
 
 
- Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
+Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
 
 :information_source: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
 
