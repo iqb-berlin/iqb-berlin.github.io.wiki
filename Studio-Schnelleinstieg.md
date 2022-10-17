@@ -95,7 +95,7 @@ Zu den Aufgaben können auch Kodieranweisung erstellt werden. Ähnlich wie bei E
 
 :information_source: Es ist zu empfehlen bei allen Modulen immer die aktuellsten Versionsstände zu wählen.
 
-Speichern Sie nun die Aufgabe abschließend einmal ab.
+Speichern Sie nun die Aufgabe abschließend einmal ab. Die Speicher-Schaltfläche befindet sich oberhalb der Aufgabenliste.
 
 </td></tr>
 <tr>
@@ -115,7 +115,7 @@ Soll sich Ihre Aufgabe dynamisch an entsprechende Bildschirmgrößen anpassen, w
 
 Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. In diesem Beispiel wird ein Optionsfeld mit Text gewählt.
 
-![PictureLoad: TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_02.gif)
+![PictureLoad: TS_Elementenauswahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Elementenauswahl_01.gif)
 
 </td></tr>
 <tr>
