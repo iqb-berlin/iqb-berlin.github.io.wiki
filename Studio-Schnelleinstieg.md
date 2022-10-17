@@ -65,7 +65,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch Markierung der Aufgabe.
 
-In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird er Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen.
+In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich **Probierbereich/ Übungen**. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird er Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen.
 
 :information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
