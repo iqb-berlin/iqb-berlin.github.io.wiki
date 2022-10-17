@@ -155,9 +155,9 @@ In den Eigenschaften der Aufgabe: **MEA01** wurde in diesem Fall ein **Schemer-M
 
 Jedes im Editor angelegte Aufgabenelement erhält eine eindeutige ID. Diese ID wird an das **Schemer-Modul** gemeldet. Der **Schemer** legt automatisch eine Variable an, die die entsprechende Elementen-ID erhält. Für diese Variable kann dann eine Kodierwanweisung angelegt werden. 
 
-Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Diese Optionsfeld hat automatisch die ID: **radio_3** im Editor zugewiesen bekommen. Im **Schemer** ist nun eine Variable mit diesem Namen zu finden. Legen Sie nur eine einfache Kodieranweisung für diese Variable an. Hier könnten Sie nun bspw. festlegen, dass das Optionsfeld mit dem Wert 1 die richtige Antwort auf eine Frage darstellt.
+Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Diese Optionsfeld hat automatisch die ID: **radio_3** im Editor zugewiesen bekommen. Im **Schemer** ist nun eine Variable mit diesem Namen zu finden. Legen Sie nun eine einfache Kodieranweisung für diese Variable an. Hier könnten Sie nun bspw. festlegen, dass das Optionsfeld mit dem Wert 1 die richtige Antwort auf eine Frage darstellt.
 
-![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_01.gif)
+![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_02.gif)
 
 Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine VOCS-Datei zur Aufgabe mit ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nur zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
 
