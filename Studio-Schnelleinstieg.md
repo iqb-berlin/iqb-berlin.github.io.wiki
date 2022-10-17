@@ -133,13 +133,30 @@ Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die A
 
 Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer Vorschau betrachten. Klicken Sie dazu auf den Reiter "Vorschau". Dort wird Ihre Aufgabe genau so angezeigt, wie sie auch bei der Testdurchführung im **Testcenter** angezeigt werden würde. So erkennen Sie schon vor der Ausgabe Fehler und können diese beheben!
 
-![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_01.gif)
+![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_02.gif)
 
 Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Aufgaben im Verbund betrachten, ist dies ebensfall möglich. Klicken Sie dazu auf "Aufgabenfolgen": 
 
 ![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen_01.png)
 
 Im nachfolgenden Formular können Sie anschließend die Aufgaben wählen, die im Verbund betrachtet werden sollen. Hier können dann auch Optionen bzgl. der Navigation zwischen den gewählten Aufgaben vorgenommen werden. Weiterhin können Sie diese Aufgabenvorschau auch via Link anderen zugänglich machen. Mehr hierzu finden Sie auch im Kapitel: **3.2 Aufgabenbearbeitung und Erstellung**.
+
+</td></tr>
+<tr>
+<td>
+
+### :heavy_check_mark: Kodieranweisung hinzufügen
+
+</td></tr>
+<tr>
+<td>
+
+In den Eigenschaften der Aufgabe: **MEA01** wurde in diesem Fall ein **Schemer-Modul** ausgewählt. Dieses Modul wird zum Anlegen einer Kodierwanweisung verwendet. Legen Sie nun einmal eine Kodierwanweisung für die Aufgabe: **MEA01** an. 
+
+Jedes im Editor angelegte Aufgabenelement erhält eine eindeutige ID. Diese ID wird an das **Schemer-Modul** gemeldet. Der **Schemer** legt automatisch eine Variable an, die die entsprechende Elementen-ID erhält. Für diese Variable kann dann eine Kodierwanweisung angelegt werden. 
+
+
+</td></tr>
 
 </td></tr>
 <tr>
