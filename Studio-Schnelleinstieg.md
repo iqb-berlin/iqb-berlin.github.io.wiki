@@ -81,7 +81,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 <tr>
 <td>
 
-### :heavy_check_mark: Auswahl Editor und Player
+### :heavy_check_mark: Auswahl Editor, Player und Schemer
 
 </td></tr>
 <tr>
@@ -157,7 +157,7 @@ Jedes im Editor angelegte Aufgabenelement erhält eine eindeutige ID. Diese ID w
 
 Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Diese Optionsfeld hat automatisch die ID: **radio_3** im Editor zugewiesen bekommen. Im **Schemer** ist nun eine Variable mit diesem Namen zu finden. Legen Sie nur eine einfache Kodieranweisung für diese Variable an. Hier könnten Sie nun bspw. festlegen, dass das Optionsfeld mit dem Wert 1 die richtige Antwort auf eine Frage darstellt.
 
-![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_01.png)
+![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_01.gif)
 
 Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine VOCS-Datei zur Aufgabe mit ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nur zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
 
