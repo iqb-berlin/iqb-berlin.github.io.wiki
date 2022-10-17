@@ -159,7 +159,7 @@ Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Dies
 
 ![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_02.gif)
 
-Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine VOCS-Datei zur Aufgabe mit ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nur zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
+Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine **VOCS-Datei** zur Aufgabe ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nur zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
 
 </td></tr>
 
@@ -188,7 +188,7 @@ Festlegungen in welchem Modus die Testung ablaufen soll und anlegen der Zugangsd
 
 Welche Dateien ausgegeben werden soll, kann im Ausgabeformular angegeben werden. Möchten Sie zusätzlich zur Aufgabe auch die oben aufgeführten optionalen Dateien ausgeben lassen, müssen Sie die Anzahl der Logins für die Testpersonen angeben. Dabei kann zwischen verschiedenen **Testmodi** gewählt werden. Der **Testmodus** legt fest wie eine Testung abläuft (Vorschau, finaler Test etc.). Welche Modi zur Verfügung stehen, finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung). 
 
-![PictureLoad: Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_02.png)
+![PictureLoad: Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_01.png)
 
 In diesem Fall werden 6 Logins im Review-Modus angelegt. Das **Studio** generiert dann automatisch Zeichenfolgen für den Namen und das Passwort in der **Testtaker-Xml** unter `Login`. Optional können die Logins auch ohne Passwort angelegt werden. Außerdem generiert das **Studio** eine Gruppe (`group`), der diese Logins zugeordnet werden. Auch hierfür wird eine eindeutige Zeichenfolge generiert. Sobald eine Testperson in einem Testmodus angelegt wurde, wird zusätzlich zur **Testtaker-Xml** auch eine **Bookelt-Xml** erzeugt. Dieser fügt das **Studio** dann gleich die gewählte Aufgabe unter `Units` hinzu. Es können noch weitere Werte im Formular angegeben werden, die sich hauptsächlich auf die Seitennavigation im Testverlauf beziehen. Eine Auswahl finden Sie im Formular unter "Button für Unit-Navigation" und "Unit Seitenwechsel". Die hier gewählten Werte werden dann in der **Booklet-Xml** unter `BookletConfig` angelegt. 
 
