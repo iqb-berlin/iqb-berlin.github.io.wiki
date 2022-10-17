@@ -65,7 +65,7 @@ Wählen Sie Ihren Arbeitsbereich aus.
 
 Legen Sie eine neue Aufgabe an oder bearbeiten Sie eine bestehende Aufgabe durch Markierung der Aufgabe.
 
-In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich **Probierbereich/ Übungen**. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird er Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen.
+In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsbereich: **Probierbereich/ Übungen**. Fügen Sie nun eine neue Aufgabe hinzu. Wählen Sie anschließend einen eindeutigen Namen für die Aufgabe. In diesem Beispiel wird der Name "MEA" vergeben. "MEA" soll für "Meine erste Aufgabe" stehen. Zur besseren Übersicht können Sie die Aufgabe abschließend noch einer Gruppe innerhalb des Arbeitsbereichs zuordnen. In diesem Fall wird eine Gruppe: **Entwürfe** hinzugefügt.
 
 :information_source: Eine Aufgabe wird übrigens im IQB-Umfeld auch **Unit** genannt!
 
@@ -91,7 +91,7 @@ Zu den Aufgaben können auch Kodieranweisung erstellt werden. Ähnlich wie bei E
 
 :information_source: **Schemer** und **Editor** müssen zwecks Bereitstellung von Variablen über eine gemeinsame Schnittstelle verfügen. Diese gemeinsame Schnittstelle steht erst ab der Editorversion **1.33.0** zur Verfügung. Soll eine Kodieranweisung angelegt werden, kann dies nur für Aufgaben erfolgen, die mit einer Aspect-Editor Version größer **1.33.0** erstellt wurden.
 
-![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_02.png)
+![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.png)
 
 :information_source: Es ist zu empfehlen bei allen Modulen immer die aktuellsten Versionsstände zu wählen.
 
@@ -111,7 +111,7 @@ Jetzt gehts los! Starten Sie den zuvor ausgewählten Editor mithilfe des gleichn
 
 Soll sich Ihre Aufgabe dynamisch an entsprechende Bildschirmgrößen anpassen, wählen Sie zuvor einen dynamischen Abschnitt aus.
 
-![PictureLoad: TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_02.png)
+![PictureLoad: TS_Editor_dynamisch](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editor_dynamisch_01.png)
 
 Legen Sie ihr erstes Aufgabenelement in Ihrer Aufgabe an und speichern Sie die Aufgabe. In diesem Beispiel wird ein Optionsfeld mit Text gewählt.
 
