@@ -14,6 +14,8 @@
 <tr>
 <td>
 
+:information_source: Im Schnelleinstig zum **Studio** wurde die Aufgabe **MEA01** angelegt. Nachfolgend wird die Aufgabe aber als nur **MEA** genannt, lassen Sie sich davon nicht verwirren.
+
 Um eine Testung mit dem **Testcenter** durchführen zu können, müssen vorab die Testdateien für die Testung in das **Testcenter** geladen werden. Wie im Schnelleinstieg zum **Studio** bereits beschrieben wurde, gibt das **Studio** nach dem Aufgabenentwurf die zugehörigen Testdateien aus. Werden vom **Studio** nicht nur die Dateien zur Aufgabe ausgegeben, sondern auch noch die optionalen Dateien **Booklet-Xml** und **Testtakers-Xml**, werden automatisch Abhängigkeiten zwischen den Testdateien beim Export hergestellt.
 
 Nachfolgend sind die Abhängigkeiten der Testdateien und die Einbindungspunkte dargestellt.
