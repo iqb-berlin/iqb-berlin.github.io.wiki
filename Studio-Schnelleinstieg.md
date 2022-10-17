@@ -75,7 +75,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 
 :information_source: Gruppen können später auch mit der Funktion: **Gruppen verwalten** bearbeitet werden.
 
-![PictureLoad: TS_Gruppen_verwalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_Gruppen_verwalten_01.png)
+![PictureLoad: TS_Gruppen_verwalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/SE_TS_Gruppen_verwalten_02.png)
 
 </td></tr>
 <tr>
@@ -137,7 +137,7 @@ Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer V
 
 Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Aufgaben im Verbund betrachten, ist dies ebensfall möglich. Klicken Sie dazu auf "Aufgabenfolgen": 
 
-![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen_02.png)
+![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen_01.png)
 
 Im nachfolgenden Formular können Sie anschließend die Aufgaben wählen, die im Verbund betrachtet werden sollen. Hier können dann auch Optionen bzgl. der Navigation zwischen den gewählten Aufgaben vorgenommen werden. Weiterhin können Sie diese Aufgabenvorschau auch via Link anderen zugänglich machen. Mehr hierzu finden Sie auch im Kapitel: **3.2 Aufgabenbearbeitung und Erstellung**.
 
