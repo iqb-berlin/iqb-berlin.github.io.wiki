@@ -93,10 +93,9 @@ Zu den Aufgaben können auch Kodieranweisung erstellt werden. Ähnlich wie bei E
 
 ![PictureLoad: TS_Editorwahl](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Editorwahl_01.png)
 
+:information_source: Es ist zu empfehlen bei allen Modulen immer die aktuellsten Versionsstände zu wählen.
 
-Player und Editor werden in verschieden Versionständen angeboten. Wählen Sie immer die aktuellste Version.
-
-:information_source: An dieser Stelle können Sie die Aufgabe auch schon einmal speichern.
+Speichern Sie nun die Aufgabe abschließend einmal ab.
 
 </td></tr>
 <tr>
