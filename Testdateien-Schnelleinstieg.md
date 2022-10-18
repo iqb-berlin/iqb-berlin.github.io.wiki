@@ -109,7 +109,7 @@ Nachfolgend werden die Strukturen der **Booklet-xml** einmal kurz aufgezeigt.
 
 :information_source: Die hier gezeigte **Booklet-Xml** ist beim Export durch das **Studio** automatisch erzeugt wurden. Hier werden nur grundsätzliche Strukturen erzeugt. Es fehlen bspw. **Testlets** und spezifische **Booklet Konfigurationen**.
 
-![PictureLoad: Booklet-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Xml_02.png)
+![PictureLoad: Booklet-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Booklet_Xml_01.png)
 
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Booklet_Xml_01.md) können Sie den Code kopieren.
 
