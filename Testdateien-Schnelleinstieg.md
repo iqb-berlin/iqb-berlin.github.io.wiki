@@ -192,7 +192,7 @@ Da mit den hier verwendeten Dateien später im **Testcenter** eine Testung gesta
           <td align="center">
                <!--+++++++++++++++++++++++++++++++++++Forward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testcenter-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Vorwaerts_oR_01.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Vorwaerts_oR_02.png"/>
                </a>
           </td>        
      </tr>
