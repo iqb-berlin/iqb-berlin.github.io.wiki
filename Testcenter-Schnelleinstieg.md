@@ -175,13 +175,13 @@ Sie haben nun Ihre erste eigene Testung durchgeführt. Da hier nur ein sehr einf
     <td align="center">
                <!--+++++++++++++++++++++++++++++++++++Backward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Zurueck_02.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Zurueck.png"/>
                </a>
           </td>
           <td align="center">
                <!--+++++++++++++++++++++++++++++++++++Home++++++++++++++++++++++++++++++++++++++++++++++++++++-->
                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg">
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Home_02.png"/>
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Home.png"/>
                </a>
           </td>
           <td align="center">
