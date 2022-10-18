@@ -54,4 +54,4 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
      </tr>
 </table>
 
-:information_source: Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieser Wiki.
+:information_source: Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieses Wikis.

@@ -159,7 +159,7 @@ Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Dies
 
 ![PictureLoad: TS_Kodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Kodierung_02.gif)
 
-Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine **VOCS-Datei** zur Aufgabe ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nur zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
+Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine **VOCS-Datei** zur Aufgabe ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nun zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
 
 </td></tr>
 
@@ -178,19 +178,22 @@ Im nächsten Schritt lassen Sie Ihre Aufgabe mit dem **Studio** ausgeben.
 Bei der Ausgabe kann festgelegt werden, welche Dateien ausgegeben werden sollen. Es können entweder nur die Dateien zu einer Aufgabe ausgegeben werden oder zusätzliche Dateien, die den Ablauf und grundlegende Funktionen der Testdurchführung beeinflussen. Nachfolgend sind diese optionalen Dateien aufgeführt und deren Funktion wird kurz beschrieben. 
 
 **Player-Html**<br>
-Wiedergabe der Aufgaben im **Testcenter**. Diese Datei wird auch als **Player-Ressource** bezeichnet.
+* Wiedergabe der Aufgaben im **Testcenter**. Diese Datei wird auch als **Player-Ressource** bezeichnet.
 
 **Booklet-Xml**<br>
-Bündelung ausgewählter Aufgaben in Testlets, auch genannt Blöcken.
+* Festlegung der Aufgabenfolgen
+* Bündelung ausgewählter Aufgaben in Testletsm, auch genannt Blöcke
+* Festlegung bestimmter Parameter bzgl. Seitennavigation, Beschränkungen etc.
 
 **Testtaker-Xml**<br>
-Festlegungen in welchem Modus die Testung ablaufen soll und anlegen der Zugangsdaten für die Testpersonen.
+* Festlegungen Modi der Testung (finaler Test oder Probelauf)
+* Anlegen der Zugangsdaten für die Testpersonen
 
 Welche Dateien ausgegeben werden soll, kann im Ausgabeformular angegeben werden. Möchten Sie zusätzlich zur Aufgabe auch die oben aufgeführten optionalen Dateien ausgeben lassen, müssen Sie die Anzahl der Logins für die Testpersonen angeben. Dabei kann zwischen verschiedenen **Testmodi** gewählt werden. Der **Testmodus** legt fest wie eine Testung abläuft (Vorschau, finaler Test etc.). Welche Modi zur Verfügung stehen, finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung). 
 
 ![PictureLoad: Studio Output Formular](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Studio_Output_Formular_01.png)
 
-In diesem Fall werden 6 Logins im Review-Modus angelegt. Das **Studio** generiert dann automatisch Zeichenfolgen für den Namen und das Passwort in der **Testtaker-Xml** unter `Login`. Optional können die Logins auch ohne Passwort angelegt werden. Außerdem generiert das **Studio** eine Gruppe (`group`), der diese Logins zugeordnet werden. Auch hierfür wird eine eindeutige Zeichenfolge generiert. Sobald eine Testperson in einem Testmodus angelegt wurde, wird zusätzlich zur **Testtaker-Xml** auch eine **Bookelt-Xml** erzeugt. Dieser fügt das **Studio** dann gleich die gewählte Aufgabe unter `Units` hinzu. Es können noch weitere Werte im Formular angegeben werden, die sich hauptsächlich auf die Seitennavigation im Testverlauf beziehen. Eine Auswahl finden Sie im Formular unter "Button für Unit-Navigation" und "Unit Seitenwechsel". Die hier gewählten Werte werden dann in der **Booklet-Xml** unter `BookletConfig` angelegt. 
+In diesem Fall werden 6 Logins im Review-Modus angelegt. Das **Studio** generiert dann automatisch Zeichenfolgen für den Namen und das Passwort in der **Testtaker-Xml** unter `Login`. Optional können die Logins auch ohne Passwort angelegt werden. Außerdem generiert das **Studio** eine Gruppe (`group`), der diese Logins zugeordnet werden. Auch hierfür wird eine eindeutige Zeichenfolge generiert. Sobald eine Testperson in einem Testmodus angelegt wurde, wird zusätzlich zur **Testtaker-Xml** auch eine **Booklet-Xml** erzeugt. Dieser fügt das **Studio** dann gleich die gewählte Aufgabe unter `Units` hinzu. Es können noch weitere Werte im Formular angegeben werden, die sich hauptsächlich auf die Seitennavigation im Testverlauf beziehen. Eine Auswahl finden Sie im Formular unter "Button für Unit-Navigation" und "Unit Seitenwechsel". Die hier gewählten Werte werden dann in der **Booklet-Xml** unter `BookletConfig` angelegt. 
 
 Außerdem wird in diesem Beispiel die Player-Ressource zur Aufgabe ausgegeben. 
 
