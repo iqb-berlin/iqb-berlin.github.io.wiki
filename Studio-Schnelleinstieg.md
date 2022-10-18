@@ -219,3 +219,25 @@ Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicheror
 <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
 </a>
 </div>
+
+
+<table border=0 >
+    <tr>
+    <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Backward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_leer_oR.png"/>
+        </td>
+        <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Home++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg">
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Home_oR_01.png"/>
+            </a>
+        </td>
+        <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Forward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testdateien-Schnelleinstieg">
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Vorwaerts_oR_01.png"/>
+            </a>
+        </td>        
+     </tr>
+</table>
