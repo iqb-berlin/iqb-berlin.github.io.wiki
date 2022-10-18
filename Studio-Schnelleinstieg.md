@@ -182,7 +182,7 @@ Bei der Ausgabe kann festgelegt werden, welche Dateien ausgegeben werden sollen.
 
 **Booklet-Xml**<br>
 * Festlegung der Aufgabenfolgen
-* Bündelung ausgewählter Aufgaben in Testletsm, auch genannt Blöcke
+* Bündelung ausgewählter Aufgaben in Testlets, auch genannt Blöcke
 * Festlegung bestimmter Parameter bzgl. Seitennavigation, Beschränkungen etc.
 
 **Testtaker-Xml**<br>
