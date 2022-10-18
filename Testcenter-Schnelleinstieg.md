@@ -186,7 +186,9 @@ Sie haben nun Ihre erste eigene Testung durchgeführt. Da hier nur ein sehr einf
           </td>
           <td align="center">
                <!--+++++++++++++++++++++++++++++++++++Forward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_leer_oR.png"/>
+                <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Auswertung-Schnelleinstieg">
+               <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Vorwaerts_oR.png"/>
+               </a>
           </td>        
      </tr>
 </table>
