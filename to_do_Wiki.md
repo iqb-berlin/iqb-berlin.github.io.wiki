@@ -1,8 +1,5 @@
 Stand: 20.10.22
 
-# to do wiki
-
-
 ### Schemer Einzeldokumente
 
 * schemerdoku allgemein anlegen sobald es eine finale Version gibt (mit Voransicht aus dem Editor)
