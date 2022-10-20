@@ -79,7 +79,7 @@ Zu jeder im **Studio** erzeugten Aufgabe werden je 3 Dateien erstellt. Eine **XM
 
 Metadaten der Aufgabe können in der **XML** auch außerhalb des **Studio**-Editors geändert werden. Die XML-Struktur ist leicht verständlich und überschaubar. Es ist prinzipiell auch möglich die Aufgabeninhalte in der **VOUD** außerhalb des **Studio**-Editors zu bearbeiten. Dieses Format ist aber deutlich schwieriger zu lesen und zu überschauen. Möchten Sie nachträglich in einer Aufgabe Inhalte ändern, wird daher empfohlen dies ausschließlich im **Studio**-Editor zu tun. Nachfolgend ist einmal die **XML** dargestellt, die durch das **Studio** ausgegeben wurde.
 
-![PictureLoad: Unit-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Unit_Xml_01.png)
+![PictureLoad: Unit-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Unit_Xml_02.png)
 
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Unit_Xml_01.md) können Sie den Code kopieren.
 
