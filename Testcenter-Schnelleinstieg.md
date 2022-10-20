@@ -152,11 +152,11 @@ Wurde eine Testung in einem entsprechenden Modus (nicht jeder Modus speichert An
 
 Um die Datei der gespeicherten Antworten zu öffnen, setzen Sie den Haken vor der Login-Gruppe **MEG** und betätigen Sie die Schaltfläche: "Antworten". Die Datei wird dann im angegebenen Verzeichnis gespeichert. Anschließend kann diese Datei mit Excel geöffnet werden.
 
-![PictureLoad: gespeicherte Anworten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten_01.png)
+![PictureLoad: gespeicherte Anworten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten.png)
 
 In der Spalte "Responses" befinden sich nun die gespeicherten Zustände der Aufgabenelemente, in diesem Fall des Optionsfelds mit der ID: **. Da das Optionsfeld aus mehreren Teilen besteht, wie bspw. einer Überschrift, mehreren Zeilen für die Optionen, sind auch all diese Teile in dieser Spalte aufgeführt. Damit es nun etwas übersichtlicher wird und nur die Teile des Aufgabenelements angezeigt werden, die in diesem Fall interessant sind, nämlich die eigentlichen Optionsfelder, ist es möglich diese Datei nachträglich zu bearbeiten. Hierfür kann die eingangs schon erwähnte Anwendung **itc-Toolbox** verwendet werden. Wird die Datei mittels dieser Anwendung gewandelt, sieht das Ergebnis wie folgt aus:
 
-![PictureLoad: gespeicherte Anworten Wandlung itc](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten_itc.png)
+![PictureLoad: gespeicherte Anworten Wandlung itc](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten_itc_01.png)
 
 Hier ist nun eindeutig zu sehen, dass in dieser Testung die Option 1 gewählt wurde. Damit ist nun auch die Auswertung abgeschlossen.
 
