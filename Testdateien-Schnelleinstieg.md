@@ -83,7 +83,7 @@ Metadaten der Aufgabe können in der **XML** auch außerhalb des **Studio**-Edit
 
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Unit_Xml_01.md) können Sie den Code kopieren.
 
-:information_source: Übrigens wird eine **Aufgabe** am IQB auch gerne als **Unit** bezeichnet.
+:information_source: Übrigens wird eine **Aufgabe** am IQB auch als **Unit** bezeichnet.
 
 </td></tr>
 <tr>
