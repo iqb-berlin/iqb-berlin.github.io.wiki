@@ -75,11 +75,13 @@ Während der Aufgabenerstellung im **Studio** wird festgelegt mit welchem Editor
 <tr>
 <td>
 
-Zu jeder im **Studio** erzeugten Aufgabe werden je 2 Dateien erstellt. Eine Datei mit der Endung **XML** und eine weitere mit der Endung **VOUD**. Beiden Dateien wird der Aufgabenname vorangestellt. In der **VOUD** befinden sich alle Aufgabeninhalte, sprich alle über den Editor angelegten Aufgabenelemente. In der Xml-Datei sind zugehörige Metadaten wie bspw. der Aufgabenname und Kurzbeschreibung der Aufgabe angelegt. Außerdem wird hier angegeben, welcher Editor und Player bei der Aufgabenerstellung verwendet wurde. Es findet weiterhin ein Verweis auf die zugehörige **VOUD** statt. Prinzipiell können beide Dateien manuell nachträglich bearbeitet werden bevor sie in das **Testcenter** geladen werden. In der **VOUD** sind manuelle Änderungen allerdings schwierig, da die Struktur unübersichtlich erscheint. In der Xml-Datei sind Änderungen hingegen mittels eines Editors einfach umzusetzen. Nachfolgend ist einmal die zur Aufgabe: **MEA** erzeugte Xml-Datei dargestellt.
+Zu jeder im **Studio** erzeugten Aufgabe werden je 3 Dateien erstellt. Eine **XML**-Datei, eine **VOUD**-Datei und eine **VOCS**-Datei. Allen wird der Aufgabenname vorangestellt. In der **VOUD** befinden sich alle Aufgabeninhalte, sprich alle über den Editor angelegten Aufgabenelemente. In der **XML** sind zugehörige Metadaten wie bspw. der Aufgabenname und Kurzbeschreibung der Aufgabe angelegt. Außerdem wird hier angegeben, welcher Editor und Player bei der Aufgabenerstellung verwendet wurde. Es findet weiterhin ein Verweis auf die zugehörige Aufgabenressource **VOUD** statt. In der **VOCS** befinden sich die angelegten Kodieranweisungen zu einer Aufgabe. Diese Datei wird natürlich nur erzeugt, wenn eine Kodieranweisung zur Aufgabe angelegt wurde.
+
+Metadaten der Aufgabe können in der **XML** auch außerhalb des **Studio**-Editors geändert werden. Die XML-Struktur ist leicht verständlich und überschaubar. Es ist prinzipiell auch möglich die Aufgabeninhalte in der **VOUD** außerhalb des **Studio**-Editors zu bearbeiten. Dieses Format ist aber deutlich schwieriger zu lesen und zu überschauen. Möchten Sie nachträglich in einer Aufgabe Inhalte ändern, wird daher empfohlen dies ausschließlich im **Studio**-Editor zu tun. Nachfolgend ist einmal die **XML** dargestellt, die durch das **Studio** ausgegeben wurde.
 
 ![PictureLoad: Unit-XML](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Unit_Xml_01.png)
 
-> [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Unit_Xml_02.md) können Sie den Code kopieren.
+> [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Unit_Xml_01.md) können Sie den Code kopieren.
 
 :information_source: Übrigens wird eine **Aufgabe** am IQB auch gerne als **Unit** bezeichnet.
 
