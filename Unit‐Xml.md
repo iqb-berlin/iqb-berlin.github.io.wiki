@@ -1,3 +1,6 @@
+> **Die in der XML-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die `Unit.xml` ist [hier](https://github.com/iqb-berlin/testcenter/blob/master/definitions/vo_Unit.xsd) ersichtlich.**
+
+
 <table>
 
 <tr>
