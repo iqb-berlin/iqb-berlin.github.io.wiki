@@ -8,7 +8,7 @@
 
 Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung von XML-Dateien erhalten Sie [hier](Arbeiten-mit-Xml‐Dateien).
 
-> **Die in der XML-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die `Testtakers.xml` ist [hier](https://github.com/iqb-berlin/testcenter-backend/blob/master/definitions/vo_Testtakers.xsd) ersichtlich.**
+> **Die in der XML-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die `Testtakers.xml` ist [hier](https://github.com/iqb-berlin/testcenter/blob/master/definitions/vo_Testtakers.xsd) ersichtlich.**
 
 ### <a name="Attr_Daten"></a>Attribute und Daten
 
@@ -161,7 +161,7 @@ Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt wer
 
 ---
 
-**[Hier](https://iqb-berlin.github.io/testcenter/dist/custom-texts) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
+**[Hier](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/custom-texts.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
 
