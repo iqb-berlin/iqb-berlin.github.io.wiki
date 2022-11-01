@@ -1,14 +1,41 @@
 <table>
 	<tr>
-		<td><a href="#Element:Text"><b>Text<b></a></td>
-		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
-		<td><a href="#Element:Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
-		<td><a href="#Element:Ablegeliste">Ablegeliste</a></td>
-		<td><a href="#Element:Bild">Bild</a></td>
-		<td><a href="#Element:Audio">Audio</a></td>
-		<td><a href="#Element:Video">Video</a></td>
-		<td><a href="#Element:Optionstabelle">Optionstabelle</a></td>
-		<td><a href="#Element:Lückentext">Lückentext</a></td>
+		<td>
+			<a href="#Element:Text"><b>Text</b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Eingabefeld"><b>Eingabefeld<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Optionsfeld (Bild)"><b>Optionsfeld (Bild)<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Ablegeliste"><b>Ablegeliste<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Bild"><b>Bild<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Audio"><b>Audio<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Video"><b>Video<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Optionstabelle"><b>Optionstabelle<b>
+			</a>
+		</td>
+		<td>
+			<a href="#Element:Lückentext"><b>Lückentext<b>
+			</a>
+		</td>
 	</tr>
 </table>
 
