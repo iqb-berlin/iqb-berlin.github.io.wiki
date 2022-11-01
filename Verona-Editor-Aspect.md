@@ -14,9 +14,9 @@
 
 ---
 
-> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.
-> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** sind die letzten aktuellen Versionsstände zu finden.
-> **[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Aspect-Editor-Videos)** sind Videos zu finden.<br>
+> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.<br>
+> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** sind die letzten aktuellen Versionsstände zu finden.<br>
+> **[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Aspect-Editor-Videos)** sind Videos zu finden.
 
 ---
 
