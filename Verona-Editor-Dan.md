@@ -1,16 +1,16 @@
+:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v3.1!**
+
+---
+
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan/releases)** finden Sie die letzten aktuellen Versionsstände.<br>
 > **[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Dan-Editor-Videos)** finden Sie Videos zum Editor.
 
 ---
 
-:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v3.1!**
-
----
-
 ### Übersicht
 
-:information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand des Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
+:information_source: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand des Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
 
 Der Editor wird über den Tab: **Editor** im Bereich der Unitbearbeitung geöffnet. Nachfolgend wird dann die Editoransicht angezeigt:
 
