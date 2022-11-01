@@ -1,27 +1,16 @@
 <table>
 	<tr>
 		<td><a href="#Element_Text">Text</a></td>
-		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
-		<td><a href="#Element:Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
-		<td><a href="#Element:Ablegeliste"><b>Ablegeliste</a></td>
-		<td><a href="#Element:Bild">Bild</a></td>
-		<td><a href="#Element:Audio">Audio</a></td>
-		<td><a href="#Element:Video">Video</a></td>
-		<td><a href="#Element:Optionstabelle">Optionstabelle</a></td>
-		<td><a href="#Element:Lückentext">Lückentext</a></td>
+		<td><a href="#Element_Eingabefeld">Eingabefeld</a></td>
+		<td><a href="#Element_Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
+		<td><a href="#Element_Ablegeliste"><b>Ablegeliste</a></td>
+		<td><a href="#Element_Bild">Bild</a></td>
+		<td><a href="#Element_Audio">Audio</a></td>
+		<td><a href="#Element_Video">Video</a></td>
+		<td><a href="#Element_Optionstabelle">Optionstabelle</a></td>
+		<td><a href="#Element_Lückentext">Lückentext</a></td>
 	</tr>
 </table>
-
-
-<table>
-  <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
-	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
-  </tr>
-</table>
-
-### <a name="Attr_Daten"></a>Attribute und Daten
-
 
 ---
 
