@@ -9,6 +9,8 @@
 		<td><a href="#Element_Video">Video</a></td>
 		<td><a href="#Element_Optionstabelle">Optionstabelle</a></td>
 		<td><a href="#Element_Lückentext">Lückentext</a></td>
+	</tr>
+	<tr>
 		<td><a href="#Element_Geometrie">Geometrie</a></td>
 	</tr>
 </table>
