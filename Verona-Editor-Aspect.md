@@ -1,6 +1,6 @@
 <table>
 	<tr>
-		<td><a href="#Element:Text"><b>Text<b><b></a></td>
+		<td><a href="#Element:Text">Text</a></td>
 		<td><a href="#Element:Eingabefeld"><b>Eingabefeld<b></a></td>
 		<td><a href="#Element:Optionsfeld (Bild)"><b>Optionsfeld (Bild)<b></a></td>
 		<td><a href="#Element:Ablegeliste"><b>Ablegeliste<b></a></td>
