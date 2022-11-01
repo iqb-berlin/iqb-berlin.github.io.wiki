@@ -1,14 +1,14 @@
 <table>
 	<tr>
-		<td><a href="#Element:Text">Text</a></td>
-		<td><a href="#Element:Eingabefeld"><b>Eingabefeld<b></a></td>
-		<td><a href="#Element:Optionsfeld (Bild)"><b>Optionsfeld (Bild)<b></a></td>
-		<td><a href="#Element:Ablegeliste"><b>Ablegeliste<b></a></td>
-		<td><a href="#Element:Bild"><b>Bild<b></a></td>
-		<td><a href="#Element:Audio"><b>Audio<b></a></td>
-		<td><a href="#Element:Video"><b>Video<b></a></td>
-		<td><a href="#Element:Optionstabelle"><b>Optionstabelle<b></a></td>
-		<td><a href="#Element:Lückentext"><b>Lückentext<b></a></td>
+		<td><a href="#Element_Text">Text</a></td>
+		<td><a href="#Element:Eingabefeld">Eingabefeld</a></td>
+		<td><a href="#Element:Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
+		<td><a href="#Element:Ablegeliste"><b>Ablegeliste</a></td>
+		<td><a href="#Element:Bild">Bild</a></td>
+		<td><a href="#Element:Audio">Audio</a></td>
+		<td><a href="#Element:Video">Video</a></td>
+		<td><a href="#Element:Optionstabelle">Optionstabelle</a></td>
+		<td><a href="#Element:Lückentext">Lückentext</a></td>
 	</tr>
 </table>
 
@@ -151,7 +151,7 @@ Es ist möglich den im Textelement enthaltenen Text in Spalten anzuordnen. Um de
 
 ![PictureLoad: AE Text,Spalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Text_Spalten.gif)
 
-### <a name="Element:Eingabefeld"></a>Element: Eingabefeld
+### <a name="Element_Eingabefeld"></a>Element: Eingabefeld
 
 **A:** `Muster:` <br>
 Hier können reguläre Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
