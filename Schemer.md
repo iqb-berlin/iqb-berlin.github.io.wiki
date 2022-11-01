@@ -5,3 +5,4 @@ todo: - In Bearbeitung
       
 ```
 
+:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version vX.XX!**

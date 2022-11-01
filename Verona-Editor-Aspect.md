@@ -256,3 +256,4 @@ Stand: 01.11.2022
 todo: - Einbindung GeoGebra --> In Bearbeitung.
 
 ```
+
