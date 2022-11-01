@@ -12,6 +12,13 @@
 	</tr>
 </table>
 
+
+<table>
+  <tr>
+    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
+	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
+  </tr>
+</table>
 ---
 
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.<br>
