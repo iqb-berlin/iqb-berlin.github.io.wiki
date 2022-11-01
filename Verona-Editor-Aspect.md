@@ -1,5 +1,3 @@
----
-
 <table>
 	<tr>
 		<td><a href="#Element:Text">Text</a></td>
@@ -16,10 +14,6 @@
 
 ---
 
-:information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!
-
----
-
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.
 
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** sind die letzten aktuellen Versionsstände zu finden.
@@ -27,6 +21,9 @@
 > **[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Aspect-Editor-Videos)** sind Videos zu finden.<br>
 
 ---
+
+:information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!
+
 
 ## <a name="Überblick"></a>Überblick
 
