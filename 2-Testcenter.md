@@ -1,6 +1,8 @@
 > **[Hier](https://github.com/iqb-berlin/testcenter)** ist der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/testcenter/releases)** sind die letzten aktuellen Versionsstände zu finden.<br>
 
+---
+
 Das IQB-Testcenter ist eine Webanwendung für die Durchführung von Kompetenztests oder Befragungen. 
 Nach der Installation auf einem Webserver wählt man diesen Server über seine Adresse an, d. h. man schreibt 
 dessen Internet-Adresse in die Adresszeile eines Internet-Browsers. Dadurch werden die Programmierungen geladen 
