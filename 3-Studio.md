@@ -1,4 +1,7 @@
-:information_source: Weitergehende Informationen bspw. zur Installation finden Sie im entsprechenden [GitHub-Repository](https://github.com/iqb-berlin/studio-lite) zum **Testcenter**.
+> **[Hier](https://github.com/iqb-berlin/studio-lite)** ist der Link zum GitHub Repository.<br>
+> **[Hier](https://github.com/iqb-berlin/studio-lite/releases)** sind die letzten aktuellen Versionsstände zu finden.<br>
+
+---
 
 :information_source: **Es gibt eine ältere Version des Studios mit dem Namen **Teststudio**. Nach und nach wird diese Version aber ersetzt durch die aktuelle Version **Studio**. Da sich sowohl Aussehen, als auch Funktionsumfang geändert haben, finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Doku-alte-Version-Teststudio) zur Dokumentation der älteren Version **Teststudio**.**
 
