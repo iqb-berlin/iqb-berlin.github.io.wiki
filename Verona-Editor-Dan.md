@@ -1,3 +1,5 @@
+:information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v3.1!
+
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan)** der Link zum GitHub Repository.<br>
 > **[Hier](https://github.com/iqb-berlin/verona-editor-dan/releases)** finden Sie die letzten aktuellen Versionsstände.
 

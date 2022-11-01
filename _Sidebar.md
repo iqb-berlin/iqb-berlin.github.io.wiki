@@ -51,8 +51,8 @@
 [Testtaker‐Xml](Testtaker‐Xml)<br>
 [Schemer-v1.0.0](Schemer-v1.0.0)<br>
 [Unit‐Xml](Unit‐Xml)<br>
-[Verona Editor Aspect v1.30](Verona-Editor-Aspect-v1.30)<br>
-[Verona Editor Dan v3.1](Verona-Editor-Dan-v3.1)<br>
+[Verona Editor Aspect v1.30](Verona-Editor-Aspect)<br>
+[Verona Editor Dan v3.1](Verona-Editor-Dan)<br>
 [Verona Editor PlainText v1.0](Verona-Editor-Plaintext-v1.0)<br>
 [Verona Player Aspect](Verona-Player-Aspect)<br>
 [Verona Player Dan](Verona-Player-Dan)<br>

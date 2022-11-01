@@ -16,6 +16,8 @@
 
 ---
 
+:information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!
+
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.
 
 > **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** sind die letzten aktuellen Versionsstände zu finden.
