@@ -49,7 +49,7 @@
 [Login Anmeldeverfahren](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Anmeldeverfahren)<br>
 [Login Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung)<br>
 [Testtaker‐Xml](Testtaker‐Xml)<br>
-[Schemer-v1.0.0](Schemer-v1.0.0)<br>
+[Schemer](Schemer)<br>
 [Unit‐Xml](Unit‐Xml)<br>
 [Verona Editor Aspect](Verona-Editor-Aspect)<br>
 [Verona Editor Dan](Verona-Editor-Dan)<br>
