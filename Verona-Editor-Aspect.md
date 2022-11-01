@@ -3,12 +3,13 @@
 		<td><a href="#Element_Text">Text</a></td>
 		<td><a href="#Element_Eingabefeld">Eingabefeld</a></td>
 		<td><a href="#Element_Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
-		<td><a href="#Element_Ablegeliste"><b>Ablegeliste</a></td>
+		<td><a href="#Element_Ablegeliste">Ablegeliste</a></td>
 		<td><a href="#Element_Bild">Bild</a></td>
 		<td><a href="#Element_Audio">Audio</a></td>
 		<td><a href="#Element_Video">Video</a></td>
 		<td><a href="#Element_Optionstabelle">Optionstabelle</a></td>
 		<td><a href="#Element_Lückentext">Lückentext</a></td>
+		<td><a href="#Element_Geometrie">Geometrie</a></td>
 	</tr>
 </table>
 
@@ -241,3 +242,12 @@ Nachdem der Lückentext gespeichert wurde, kann durch Markierung der Elemente im
 ![PictureLoad: AE Lückentext Ansicht1](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_01.png)
 
 ![PictureLoad: AE Lückentext Ansicht2](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_02.gif)
+
+### <a name="Element_Geometrie"></a>Element: Geometrie
+
+```yaml
+Dokumentstatus: Review (THuste)
+Stand: 01.11.2022
+todo: - Einbindung GeoGebra --> In Bearbeitung.
+
+```
