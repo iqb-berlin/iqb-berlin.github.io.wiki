@@ -20,7 +20,7 @@
 
 ---
 
-:information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!
+:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!**
 
 ---
 
