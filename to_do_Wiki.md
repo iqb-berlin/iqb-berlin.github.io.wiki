@@ -28,6 +28,4 @@ Stand: 20.10.22
 * Einbundung GeoGebra: Base64 Code kopieren: Str+Shft+B
 
 
-
-
 ### Auf allen Seiten Navileiste vom Schnelleinstieg verwenden
