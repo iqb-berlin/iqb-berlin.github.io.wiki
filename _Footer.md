@@ -1,4 +1,4 @@
-<table border=0>
+<table border=0 align="center">
     <tr>
         <td align="center">
             :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen: 
