@@ -1,5 +1,6 @@
 ![PictureLoad:Einführung1](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png)
 
+![PictureLoad:Einführung1](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/einfuehrung_1.png)
 
 ### [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
