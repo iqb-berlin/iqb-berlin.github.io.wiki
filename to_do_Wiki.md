@@ -23,6 +23,6 @@ Stand: 20.10.22
 	* Booklet-Xml: Bildchen unscharf
 	* Testtaker-Xml: Bildchen unscharf
 	
-### Aspect Editor: Geometrie
+### Testcenter
 
-* Einbindung GeoGebra: Base64 Code kopieren: Str+Shft+B
+* Einbindung GeoGebra
