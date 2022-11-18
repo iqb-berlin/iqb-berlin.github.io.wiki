@@ -21,14 +21,23 @@ In zukünftigen Versionen wird auch eine entsprechende Kodierung der entworfenen
 
 ---
 
-<!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++forward+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Verwaltung-und-Organisation">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Fw_Button_final.png" align="right">
-</a>
-</div>
-<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++home++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
-<div align='center'>
-<a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki">
-<img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Button_Home_final.png">
-</a>
-</div>
+<table border=0 >
+    <tr>
+        <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Backward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_leer_oR.png"/>
+        </td>
+        <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Home++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki">
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Home_oR_01.png"/>
+            </a>
+        </td>
+        <td align="center">
+            <!--+++++++++++++++++++++++++++++++++++Forward++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+            <a href="https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Verwaltung-und-Organisation">
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Navileiste_Vorwaerts_oR_01.png"/>
+            </a>
+        </td>
+     </tr>
+</table>
