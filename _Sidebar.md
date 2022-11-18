@@ -1,5 +1,3 @@
-:information_source: Hier sind animierte Grafiken enthalten. Achten Sie auf das Zeichen: ![PictureLoad:Einführung1](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png)
-
 ### [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
 ---
