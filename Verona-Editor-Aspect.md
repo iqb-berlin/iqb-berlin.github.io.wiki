@@ -14,7 +14,7 @@
 <table>	
 	<tr>
 		<td><a href="#Element_Lückentext">Lückentext</a></td>
-		<td><a href="#Element_Geometrie">Geometrie</a></td>
+		<td><a href="#Element_Geometrie/ GeoGebra">Geometrie/ GeoGebra</a></td>
 	</tr>
 </table>
 
@@ -248,12 +248,13 @@ Nachdem der Lückentext gespeichert wurde, kann durch Markierung der Elemente im
 
 ![PictureLoad: AE Lückentext Ansicht2](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_02.gif)
 
-### <a name="Element_Geometrie"></a>Element: Geometrie
+### <a name="Element_Geometrie/ GeoGebra"></a>Element: Geometrie/ GeoGebra
 
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 01.11.2022
-todo: - Einbindung GeoGebra --> In Bearbeitung.
+**GeoGebra-Funktionen** können ab der **Editor-Version 1.34.0** mittels des **Geometrie-Elementes** in Aufgaben eingebunden werden.
 
-```
+Soll eine **GeoGebra-Funktion** in eine Aufgabe eingebettet werden, ist wie folgt vorzugehen:
 
+Gehen Sie auf die GeoGebra Seite und wählen Sie dort **GeoGebra-Classic**. Entwerfen Sie eine **GeoGebra-Funktionalität** nach Ihren Wünschen. Anschließend müssen Sie den so genannten **Base64-Code** für Ihre **GeoGebra-Funktion** kopieren. In diesem Code ist quasi der GeoGebra-Inhalt Ihrer **GeoGebra-Funktion** verschlüsselt. Mit der Tastenkombination: **STRG+SHFT+B** können Sie diesen Code in die Zwischenablage kopieren. Dazu sollten Sie vor dem Kopieren sicherstellen, dass Sie sich im aktiven Fenster der Entwurfsfläche befinden. Klicken Sie dazu einmal irgendwo in den Bereich Ihres Entwurfsfensters. Anschließend kopieren Sie mittels genannter Kombination den Code. 
+
+Legen Sie nun ein **Geometrie-Element** im Studio in einer Aufgabe an. Dazu öffnen Sie im Elementenbaum die Gruppe **Sonstige** und wählen dort **Geometrie**.
+Im Anschluss öffnet sich ein entsprechendes Fenster zur Eingabe des **Base64-Codes**. Fügen Sie diesen nun aus der Zwischenablage ein. Klicken Sie abschließend auf **Bestätigen**.
