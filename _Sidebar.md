@@ -1,23 +1,4 @@
-<table border=0 >
-    <tr>
-        <td align="center">
-            Hier sind animierte Grafiken enthalten.
-        </td>
-        <td align="center">
-        </td>
-     </tr>
-      <tr>
-        <td align="center">
-            Achten Sie auf dieses Zeichen:
-        </td>
-        <td align="center">
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png"/>
-        </td>
-     </tr>
-     
-</table>
-
----
+:information_source: Hier sind animierte Grafiken enthalten. Achten Sie auf das Zeichen: ![PictureLoad:Einführung1](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png)
 
 ### [Startseite IQB Wiki](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki)
 
