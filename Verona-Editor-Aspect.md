@@ -26,7 +26,7 @@
 
 ---
 
-<table align="left">
+<table>
     <tr>
         <td>
             :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen:
