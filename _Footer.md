@@ -1,1 +1,11 @@
-ssdsdsdsdsdsdsd
+<table border=0 >
+    <tr>
+        <td align="center">
+            :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen: 
+        </td>
+        <td align="center">
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png"/>
+        </td>
+        
+     </tr>
+</table>
