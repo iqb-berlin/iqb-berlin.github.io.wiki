@@ -1,3 +1,16 @@
+<table align="center">
+    <tr>
+        <td>
+            :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen:
+        </td>
+        <td>
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png"/>
+        </td>
+    </tr>
+</table>
+
+---
+
 Im Rahmen der digitalisierten Testung hat das **IQB** zwei webbasierte Anwendungen entwickelt. Die beiden Anwendungen tragen die Namen **Studio**  und **Testcenter**.
 
 ### Studio
