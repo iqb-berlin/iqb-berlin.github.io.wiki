@@ -26,7 +26,7 @@
 
 ---
 
-<table align="center">
+<table align="left">
     <tr>
         <td>
             :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen:
@@ -37,7 +37,7 @@
     </tr>
 	<tr>
         <td>
-            :information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!**
+            :information_source: Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!
         </td>
         <td>
         </td>
