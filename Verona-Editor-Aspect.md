@@ -1,16 +1,3 @@
-<table align="center">
-    <tr>
-        <td>
-            :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen:
-        </td>
-        <td>
-            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png"/>
-        </td>
-    </tr>
-</table>
-
----
-
 <table>
 	<tr>
 		<td><a href="#Element_Text">Text</a></td>
@@ -39,7 +26,23 @@
 
 ---
 
-:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!**
+<table align="center">
+    <tr>
+        <td>
+            :information_source: Hier befinden sich animierte Grafiken. Achten Sie auf dieses Zeichen:
+        </td>
+        <td>
+            <img src="https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Play_Gifs.png"/>
+        </td>
+    </tr>
+	<tr>
+        <td>
+            :information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version v1.30!**
+        </td>
+        <td>
+        </td>
+    </tr>
+</table>
 
 ---
 
