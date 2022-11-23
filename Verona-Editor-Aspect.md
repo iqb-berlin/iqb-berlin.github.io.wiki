@@ -266,7 +266,7 @@ Nachdem der Lückentext gespeichert wurde, kann durch Markierung der Elemente im
 
 ### <a name="Element_Geometrie/ GeoGebra"></a>Element: Geometrie/ GeoGebra
 
-**GeoGebra-Funktionen** können ab der **Editor-Version 1.34.0** mittels des **Geometrie-Elementes** in Aufgaben eingebunden werden.
+:information_source: **GeoGebra-Funktionen** können ab der **Editor-Version 1.34.0** mittels des **Geometrie-Elementes** in Aufgaben eingebunden werden.
 
 Soll eine **GeoGebra-Funktion** in eine Aufgabe eingebettet werden, ist wie folgt vorzugehen:
 
@@ -274,3 +274,5 @@ Gehen Sie auf die GeoGebra Seite und wählen Sie dort **GeoGebra-Classic**. Entw
 
 Legen Sie nun ein **Geometrie-Element** im Studio in einer Aufgabe an. Dazu öffnen Sie im Elementenbaum die Gruppe **Sonstige** und wählen dort **Geometrie**.
 Im Anschluss öffnet sich ein entsprechendes Fenster zur Eingabe des **Base64-Codes**. Fügen Sie diesen nun aus der Zwischenablage ein. Klicken Sie abschließend auf **Bestätigen**.
+
+:information_source: Sollen Aufgaben mit **GeoGebra** in das **Testcenter** geladen werden, muss zu den üblichen **Testdateien** ein zusätzliches Paket mit dem Namen: **GeoGebra.itcr.zip** geladen werden! Diese Datei ist für IQB-interne Mitarbeiter\*innen hier: **i:\EDV\Testcenter** zu finden. Externe Ander*innen wenden sich bitte an die IQB-Supportadresse: iqb-tbadev-support@hu-berlin.de. Das benötigte Paket wird dann umgehend an Sie versandt.
