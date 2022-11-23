@@ -99,6 +99,14 @@
 <tr>
 <td>
 
+#### Warum kann ich mich als Testleitung trotz vorhandener Zugangsdaten nicht anmelden?
+
+> Nach der Eingabe der Logindaten dürfen Sie nicht den Button: **Weiter** verwenden. Dieser ist nur für die Anmeldung der Testpersonen gedacht. Die Testverantwortlichen melden sich bitte mit dem Button: **Weiter als Admin** am **Testcenter** an.
+
+</td></tr>
+<tr>
+<td>
+
 #### Nach der Anmeldung sehe ich keine Inhalte im Testcenter. Was mache ich falsch?
 
 > Eventuell sind keine Inhalte zu sehen, weil die IT keine Arbeitsbereiche für Sie freigegeben hat. Wenden Sie sich dazu bitte an die Administrator\*innen.
