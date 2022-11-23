@@ -49,14 +49,14 @@ Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
 ```
 Allen hier aufgeführten Elementen können weitere Attribute und Werte hinzugefügt werden.
 
-Bsp: Das Element **Testlet** kann die Attribute **id** und **label** enthalten. Diesen Attributen können dann bestimmte Werte zugewiesen werden:
+Bsp: Das Element `Testlet` kann die Attribute `id` und  `label` enthalten. Diesen Attributen können dann bestimmte Werte zugewiesen werden:
 
 ```xml
 <Testlet id="TSL01" label="Testlet01">
 
 ```
 
-:information_source: Elemente, die nicht benötigt werden, können einfach weggelassen werden. Wird bspw. kein **Testlet** benötigt, weil die Aufgaben (Units) einfach hintereinander weg im Element `<Units>` aufgeführt werden sollen, kann das entsprechende Elemente einfach weggelassen werden.
+:information_source: Elemente, die nicht benötigt werden, können einfach weggelassen werden. Wird bspw. kein **Testlet** benötigt, weil die Aufgaben (Units) einfach hintereinander weg im Element `<Units>` aufgeführt werden sollen, kann das entsprechende Element einfach weggelassen werden.
 
 :information_source: Jedes Element verfügt über eine festgelegte Anzahl von möglichen Attributen. Diese möglichen Attribute sind in der Schemadefinition festgelegt. Werden ein oder mehrere Attribute nicht explizit aufgeführt und mit einem Wert versehen, werden für dieses Attribute Standardwerte verwendet.  
 
@@ -237,7 +237,9 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
   <Config key="vordefinierter Attributwert">vordefiniertes Datum</Config>
 </BookletConfig>
 ```
-:information_source: Welche vordefinierten Attributwerte und Daten dem Attribut `key` zugeordnet werden können, ist dem nächsten Abschnitt zu entnehmen. 
+
+:information_source: Welche vordefinierten Attributwerte und Daten dem Attribut `key` zugeordnet werden können, ist dem nächsten Abschnitt zu entnehmen.
+
 ---
 
 ### <a name="Konfiguration"></a>Booklet Konfiguration
@@ -266,6 +268,7 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen, die global für das ge
 ```
 
 :information_source: Nicht vergebene Attribute werden mit Standardwerten beschrieben. Ist ein spezifisches Verhalten gewünscht, müssen die entsprechenden Attribute und die zugehörigen Werte angegeben werden!
+
 ---
 
 **[Hier](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/booklet-config.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
