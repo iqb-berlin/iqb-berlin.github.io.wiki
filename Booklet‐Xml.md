@@ -16,6 +16,8 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
 
 ```xml
+<Booklet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Ort der Schemadefinition">
+
 <?xml version="1.0" encoding="utf-8"?>
 
 <Metadata>
