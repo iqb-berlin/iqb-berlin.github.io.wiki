@@ -115,6 +115,14 @@
 <tr>
 <td>
 
+#### Warum wird mein GeoGebra-Element bei Testwiedergabe nicht angezeigt?
+
+> Eventuell wurde das für GeoGebra benötigte Paket noch nicht in den Arbeitsbereich der durchzuführenden Studie geladen. Lesen Sie dazu mehr am Ende dieses [Kapitels](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testdateien-bearbeiten-und-laden)
+
+</td></tr>
+<tr>
+<td>
+
 #### Meine Testdateien werden beim Laden in das Testcenter abgelehnt. Was kann ich tun?
 
 > **Testdateien können aus verschiedenen Gründen abgelehnt werden:**
