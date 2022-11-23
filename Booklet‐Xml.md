@@ -180,21 +180,21 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
     <td>Frei wählbarer Text. Wird als Text zur Codeeingabe angegeben.</td>
 </tr>
 <tr>
-	<td>Restrictions:</td>
+    <td>Restrictions:</td>
     <td>TimeMax:</td>
     <td>minutes</td>
     <td>Attribut</td>
     <td>Frei wählbarer Wert in Minuten.</td>
 </tr>
 <tr>
-	<td>Restrictions:</td>
+    <td>Restrictions:</td>
     <td>DenyNavigationOnIncomplete:</td>
     <td>presentation</td>
     <td>Attribut</td>
     <td>ON/OFF</td>
 </tr>
 <tr>
-	<td>Restrictions:</td>
+    <td>Restrictions:</td>
     <td>DenyNavigationOnIncomplete:</td>
     <td>response</td>
     <td>Attribut</td>
@@ -205,8 +205,8 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ```xml
 <Restrictions>
-	<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
-	<TimeMax minutes="20"/>
+    <CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
+    <TimeMax minutes="20"/>
     <DenyNavigationOnIncomplete presentation="ON" response="ON"/>
 </Restrictions>
 ```
