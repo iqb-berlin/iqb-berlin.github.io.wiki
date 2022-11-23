@@ -9,9 +9,58 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 > **Die in der Xml-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die Booklet.xml ist [hier](https://github.com/iqb-berlin/testcenter/blob/master/definitions/vo_Booklet.xsd) ersichtlich.**
 
-Nachfolgend werden die Attribute und deren Bedeutung beschrieben. Die Zuordnung der Attribute erfolgt nach Element.
+:information_source: Die Schemadefinition legt fest, welche Elemente und welche Attribute für diese Elemente verwendet werden dürfen.
 
 ### <a name="Attr_Daten"></a>Attribute und Daten
+
+Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+
+<Metadata>
+
+</Metadata>
+
+<BookletConfig>
+
+</BookletConfig>
+
+    <Units>
+
+        <Testlet>
+            
+            <Restrictions>
+
+            </Restrictions>
+            
+            <Unit>
+
+            </Unit>
+
+        </Testlet>
+
+    </Units>
+
+</Booklet>
+
+```
+Allen hier aufgeführten Elementen können weitere Attribute und Werte hinzugefügt werden.
+
+Bsp: Das Element **Testlet** kann die Attribute **id** und **label** enthalten. Diesen Attributen können dann bestimmte Werte zugewiesen werden:
+
+```xml
+<Testlet id="TSL01" label="Testlet01">
+
+```
+
+:information_source: Elemente, die nicht benötigt werden, können einfach weggelassen werden. Wird bspw. kein **Testlet** benötigt, weil die Aufgaben (Units) einfach hintereinander weg im Element `<Units>` aufgeführt werden sollen, kann das entsprechende Elemente einfach weggelassen werden.
+
+:information_source: Jedes Element verfügt über eine festgelegte Anzahl von möglichen Attributen. Diese möglichen Attribute sind in der Schemadefinition festgelegt. Werden ein oder mehrere Attribute nicht explizit aufgeführt und mit einem Wert versehen, werden für dieses Attribute Standardwerte verwendet.  
+
+Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, Attributwerte und Daten aufgeführt.
+
+---
 
 `METADATA`
 
@@ -74,7 +123,7 @@ Nachfolgend werden die Attribute und deren Bedeutung beschrieben. Die Zuordnung 
     <td>Unit:</td>
     <td>alias</td>
     <td>Attribut</td>
-    <td></td>
+    <td>Eindeutiger frei wählbarer Alias</td>
 </tr>
 
 </table>
@@ -135,6 +184,20 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
     <td>Attribut</td>
     <td>Frei wählbarer Wert in Minuten.</td>
 </tr>
+<tr>
+	<td>Restrictions:</td>
+    <td>DenyNavigationOnIncomplete:</td>
+    <td>presentation</td>
+    <td>Attribut</td>
+    <td>ON/OFF</td>
+</tr>
+<tr>
+	<td>Restrictions:</td>
+    <td>DenyNavigationOnIncomplete:</td>
+    <td>response</td>
+    <td>Attribut</td>
+    <td>ON/OFF</td>
+</tr>
 
 </table>
 
@@ -142,6 +205,7 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 <Restrictions>
 	<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
 	<TimeMax minutes="20"/>
+    <DenyNavigationOnIncomplete presentation="ON" response="ON"/>
 </Restrictions>
 ```
 ---
