@@ -234,10 +234,10 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ```xml
 <BookletConfig>
-  <Config key="force_response_complete">OFF</Config>
+  <Config key="vordefinierter Attributwert">vordefiniertes Datum</Config>
 </BookletConfig>
 ```
-
+:information_source: Welche vordefinierten Attributwerte und Daten dem Attribut `key` zugeordnet werden können, ist dem nächsten Abschnitt zu entnehmen. 
 ---
 
 ### <a name="Konfiguration"></a>Booklet Konfiguration
@@ -247,7 +247,7 @@ angegeben werden können. Alle verwendbaren Parameter befinden sich in einer sep
 (booklet-config.json) auf die das Testcenter zugreifen kann. Möchten Sie die Bookletkonfiguration bzgl. spezifisches Eigenschaften ändern, 
 müssen Sie den gewünschten Parameter mit dem gewünschten Wert in der Booklet.xml unter `BookletConfig` angeben. Ein Parameter setzt sich zusammen aus einem Attribut, einem Attributwert und einem entsprechenden Datum. Wie am nachfolgenden Bsp. zu sehen ist, ist `key` das Attribut. Als Attribuwerte können nur vordefinierte Werte verwendet werden. Diese sind der weiter unten aufgeführten Tabelle zu entnehmen. Im nachfolgenden Code wäre der Attributwert bspw. `force_response_complete`. Das Datum ist in diesem Fall `OFF`. Auch das mögliche Datum für den jeweiligen Attributwert, ist der unten aufgeführten Tabelle zu entnehmen. Alle Parameter werden global in der Booklet.xml angelegt. Sie gelten dann für jedes in der Booklet.xml definierte Testlet. Eine Ausnahme stellen die beiden Parameter: `force_response_complete` und `force_presentation_complete` dar. Diese können auch Testletspezifisch angelegt werden. 
 
-Nachfolgend ist eine Bookletkonfiguration zu sehen, die global für das gesamte Booklet und damit für alle Testlets gilt:
+Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen, die global für das gesamte Booklet gilt:
 
 ```xml
 <Booklet>
@@ -261,37 +261,11 @@ Nachfolgend ist eine Bookletkonfiguration zu sehen, die global für das gesamte 
       ...
   </BookletConfig>
 
-	<Units>
-  
-		<Unit id="Startunit" label="Startunit" />
-		
-		<Testlet id="Examples" label="Beispiele">
-			<Restrictions>
-				<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
-			</Restrictions>
-			<Unit id="Unit_Allg_Anweisung" label="Platzhalter Allgemeine Anweisungen" />
-		</Testlet>
-	
-	</Units>
-
 </Booklet>
-```
-Nachfolgend ist zu sehen wie die Parameter: `force_response_complete` und `force_presentation_complete` Testletspezifisch angelegt werden können:
 
-```xml
-	
-    <Testlet id="Examples" label="Beispiele">
-		<Restrictions>
-			<CodeToEnter code="Hase">Bitte 1. Freigabewort eingeben!</CodeToEnter>
-			<DenyNavigationOnIncomplete presentation="ON" response="OFF" />
-		</Restrictions>
-		<Unit id="Unit_Allg_Anweisung" label="Platzhalter Allgemeine Anweisungen" />
-	</Testlet>
-	
 ```
 
-** Werden Parameter nicht in der Bookelt.xml angegeben, gelten die Default-Werte (siehe Tabelle unten)!**
-
+:information_source: Nicht vergebene Attribute werden mit Standardwerten beschrieben. Ist ein spezifisches Verhalten gewünscht, müssen die entsprechenden Attribute und die zugehörigen Werte angegeben werden!
 ---
 
 **[Hier](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/booklet-config.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
