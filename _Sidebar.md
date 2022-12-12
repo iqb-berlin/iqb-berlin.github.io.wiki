@@ -74,4 +74,4 @@
 ---
 
 ### [Softwaretestung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Softwaretestung)
-> Auflistung aller zum Thema erstellten Videos
+> Planung, Entwurf und Durchführung Softwaretestungen
