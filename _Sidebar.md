@@ -2,7 +2,7 @@
 
 ---
 
-### [Schnelleinstieg](Schnelleinstieg)
+### [Schnelleinstieg](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Schnelleinstieg)
 
 ---
 
