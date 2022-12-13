@@ -1,8 +1,7 @@
 <table>
   <tr>
-  <td><a href="#Test2">Booklet Konfiguration</a></td>
-      <td><a href="#test_t">Attribute und Daten</a></td>
-     <td><a href="#testheft">Testheft/ Booklet</a></td>
+    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
+	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
   </tr>
 </table>
 
@@ -12,12 +11,10 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 :information_source: Die Schemadefinition legt fest, welche Elemente und welche Attribute für diese Elemente verwendet werden dürfen.
 
-## <a name="test_t"></a>Attribute und Daten
-
-## <a name="testheft"></a>Testheft / Booklet / Testablauf / Aufgabenfolge
+### <a name="Attr_Daten"></a>Attribute und Daten
 
 Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
-_
+
 ```xml
 <Booklet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Ort der Schemadefinition">
 
@@ -245,7 +242,7 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ---
 
-### <a name="Test2"></a>Booklet Konfiguration
+### <a name="Konfiguration"></a>Booklet Konfiguration
 
 Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml 
 angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei 
@@ -277,4 +274,3 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen, die global für das ge
 **[Hier](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/booklet-config.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
 
 **Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!**
-
