@@ -38,7 +38,8 @@
 [3.2 Aufgabenbearbeitung und Erstellung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.2-Aufgabenbearbeitung-und-Erstellung)<br>
 [3.3 Editor](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.3-Editor)<br>
 [3.4 Player zur Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.4-Player-zur-Vorschau)<br>
-[3.5 Aufgabenkodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.5-Aufgabenkodierung)
+[3.5 Aufgabenkodierung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.5-Aufgabenkodierung)<br>
+[3.6 Testen der Anwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.6-Testen-der-Anwendung)
 
 ---
 
@@ -69,9 +70,3 @@
 
 ### [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos)
 > Auflistung aller zum Thema erstellten Videos
-
-
----
-
-### [Softwaretestung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Softwaretestung)
-> Planung, Entwurf und Durchführung Softwaretestungen
