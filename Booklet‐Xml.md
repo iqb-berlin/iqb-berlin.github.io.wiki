@@ -1,8 +1,8 @@
 <table>
   <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
+    <td><a href="#Attr_Daten">Attribute und Daten</a></td> 
+     <td><a href="#testheft">Testheft/ Booklet</a></td>   
 	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
-     <td><a href="#testheft">Testheft/ Booklet</a></td>
   </tr>
 </table>
 
