@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a></td> 
+    <td><a href="#test">Attribute und Daten</a></td> 
      <td><a href="#testheft">Testheft/ Booklet</a></td>   
 	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
   </tr>
@@ -12,7 +12,7 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 :information_source: Die Schemadefinition legt fest, welche Elemente und welche Attribute für diese Elemente verwendet werden dürfen.
 
-## <a name="Attr_Daten"></a>Attribute und Daten
+## <a name="test"></a>Attribute und Daten
 
 ## <a name="testheft"></a>Testheft / Booklet / Testablauf / Aufgabenfolge
 
