@@ -20,15 +20,15 @@
 
 ### [2 Testcenter](2-Testcenter)
 
-[2.01 Daten und Prozesse](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Daten-und-Prozesse)<br>
-[2.02 Die Sicht der Testperson](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.2-Die-Sicht-der-Testperson)<br>
-[2.03 Verwaltung und Organisation](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.3-Verwaltung-und-Organisation)<br>
-[2.04 Testdateien bearbeiten und laden](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testdateien-bearbeiten-und-laden)<br>
-[2.05 Ergebnisse herunterladen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Ergebnisse-herunterladen)<br>
-[2.06 Player zur Testwiedergabe](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.6-Player-zur-Testwiedergabe)<br>
-[2.07 System Check](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check)<br>
-[2.08 Testleitungskonsole](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole)<br>
-[2.09 Typische Probleme - Troubleshooting](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Typische-Probleme---Troubleshooting)<br>
+[2.1 Daten und Prozesse](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Daten-und-Prozesse)<br>
+[2.2 Die Sicht der Testperson](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.2-Die-Sicht-der-Testperson)<br>
+[2.3 Verwaltung und Organisation](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.3-Verwaltung-und-Organisation)<br>
+[2.4 Testdateien bearbeiten und laden](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testdateien-bearbeiten-und-laden)<br>
+[2.5 Ergebnisse herunterladen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Ergebnisse-herunterladen)<br>
+[2.6 Player zur Testwiedergabe](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.6-Player-zur-Testwiedergabe)<br>
+[2.7 System Check](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check)<br>
+[2.8 Testleitungskonsole](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole)<br>
+[2.9 Typische Probleme - Troubleshooting](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Typische-Probleme---Troubleshooting)<br>
 [2.10 Testen der Anwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.10-Testen-der-Anwendung)
 
 ---
