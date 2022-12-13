@@ -1,7 +1,7 @@
 <table>
   <tr>
-    <td><a href="#AttrDaten">Attribute und Daten</a></td>
-    <td><a href="#Konfiguration">Booklet Konfiguration</a></td>
+    <td><a href="#Attribute-und-Daten">Attribute und Daten</a></td>
+    <td><a href="#Booklet-Konfiguration">Booklet Konfiguration</a></td>
   </tr>
 </table>
 
@@ -11,7 +11,7 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 :information_source: Die Schemadefinition legt fest, welche Elemente und welche Attribute für diese Elemente verwendet werden dürfen.
 
-### <a name="AttrDaten"></a>Attribute und Daten
+### Attribute und Daten
 
 Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
 
@@ -242,7 +242,7 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ---
 
-### <a name="Konfiguration"></a>Booklet Konfiguration
+### Booklet Konfiguration
 
 Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml 
 angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei 
