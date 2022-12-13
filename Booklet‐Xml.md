@@ -2,7 +2,7 @@
   <tr>
     <td><a href="#test_t">Attribute und Daten</a></td> 
      <td><a href="#testheft">Testheft/ Booklet</a></td>   
-	<td><a href="#Konfigurtion">Booklet Konfiguration</a></td>
+	<td><a href="#Test2">Booklet Konfiguration</a></td>
   </tr>
 </table>
 
@@ -245,7 +245,7 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ---
 
-### <a name="Konfigurtion"></a>Booklet Konfiguration
+### <a name="Test2"></a>Booklet Konfiguration
 
 Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml 
 angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei 
