@@ -1,7 +1,7 @@
 <table>
   <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
-	<td><a href="#Konfiguration">Booklet Konfiguration</a></td>
+    <td><a href="#AttrDaten">Attribute und Daten</a></td>
+    <td><a href="#Konfiguration">Booklet Konfiguration</a></td>
   </tr>
 </table>
 
@@ -11,7 +11,7 @@ Die Testheft-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung vo
 
 :information_source: Die Schemadefinition legt fest, welche Elemente und welche Attribute für diese Elemente verwendet werden dürfen.
 
-### <a name="Attr_Daten"></a>Attribute und Daten
+### <a name="AttrDaten"></a>Attribute und Daten
 
 Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
 
