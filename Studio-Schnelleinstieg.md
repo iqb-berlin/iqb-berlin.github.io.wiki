@@ -5,7 +5,6 @@
 ### Entwerfen Sie Ihre erste Aufgabe mit dem Studio
 
 </th>
-
 </tr>
 <tr>
 <td>
