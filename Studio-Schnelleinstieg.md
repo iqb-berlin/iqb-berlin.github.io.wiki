@@ -161,8 +161,6 @@ Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Dies
 Im nächsten Schritt erfolgt die Ausgabe der Aufgabe. Hierbei wird automatisch eine **VOCS-Datei** zur Aufgabe ausgegeben. Diese Datei enthält nun die Kodieranweisung. Wie diese Datei nun zur Auswertung verwendet wird, entnehmen Sie bitte dem Schnelleinstieg: **Auswertung**.
 
 </td></tr>
-
-</td></tr>
 <tr>
 <td>
 
