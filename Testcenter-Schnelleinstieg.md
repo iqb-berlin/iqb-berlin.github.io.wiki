@@ -28,7 +28,7 @@ Das IQB stellt eine weitere Anwendung mit dem Namen: **itc-Toolbox** zur Verfüg
 
 Die Testleitung kann mittels einer weiteren integrierten Funktion des Testcenters den Ablauf einer Testung steuern. Diese Funktion trägt den Namen **Testleitungskonsole**. Mehr Informationen dazu finden Sie [**hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole).
 
-:information_source: Detaillierte Informationen zum **Testcenter** finden Sie im gleichnamigen Kapitel.
+:information_source: Detaillierte Informationen zum Testcenter finden Sie im gleichnamigen Kapitel.
 
 </td></tr>
 <tr>
@@ -74,15 +74,15 @@ Wählen Sie Ihren Arbeitsbereich aus. In diesem Beispiel wird der Arbeitsbereich
 <tr>
 <td>
 
-Nun ist es an der Zeit die Testdateien: **Testtakers-xml**, **Booklet-xml**, **MEA-xml** und die zugehörigen Ressourcen: **MEA-voud** und **Player-html** in das **Testcenter** zu laden. Auf diese Weise wird dem **Testcenter** bekannt gegeben wie der Test ablaufen soll, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter: **Dateien** statt.
+Nun ist es an der Zeit die Testdateien **Testtakers-xml**, **Booklet-xml**, **MEA-xml** und die zugehörigen Ressourcen **MEA-voud** und **Player-html** in das **Testcenter** zu laden. Auf diese Weise wird dem Testcenter bekannt gegeben, welche Booklets angezeigt werden sollen und welche Testpersonen an der Testung teilnehmen. Das Laden der Dateien findet im Arbeitsbereich unter dem Reiter **Dateien** statt.
 
-:information_source: Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihenfolge in welcher Sie die Dateien in das Testcenter laden. Wird dies nicht beachtet, lehnt das Testcenter die Datei mit einem entsprechendem Hinweis ab.
+:information_source: Da alle Testdateien in Abhängigkeit zueinander stehen, beachten Sie beim Laden der Testdateien die Reihenfolge der zu ladenden Dateien in das Testcenter. Wird dies nicht beachtet, lehnt das Testcenter die Dateien mit einem entsprechendem Hinweis ab.
 
 Wurden alle Dateien in das Testcenter geladen, befinden sich abschließend alle für den Test benötigten Dateien gruppiert im Arbeitsbereich:
 
 ![PictureLoad: TC_Laden_Testdateien](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TC_Laden_Testdateien_01.png)
 
-:information_source: Möchten Sie die Dateien nicht einzeln in das **Testcenter** laden, ist es auch möglich diese in einem Zip-Format zu verpacken und die gesamte Zip-Datei zu laden.
+:information_source: Möchten Sie die Dateien nicht einzeln in das Testcenter laden, ist es auch möglich diese in einem Zip-Format zu verpacken und die gesamte Zip-Datei zu laden.
 
 </td></tr>
 <tr>
@@ -94,21 +94,21 @@ Wurden alle Dateien in das Testcenter geladen, befinden sich abschließend alle 
 <tr>
 <td>
 
-In der **Testtaker-Xml** sind Zugangsdaten für 6 Testpersonen angelegt. Um die Testung durchzuführen, müssen Sie sich mit den Zugangsdaten einer dieser Testpersonen am **Testcenter** anmelden. Die Testung wird dann in dem festgelegten Modus für diese Person abgespielt. Wie im Schnelleinstieg "Testdateien" aufgezeigt, wurde der Testmodus für die erste Person von `run-review` in `run-hot-return` geändert. In diesem Modus können Sie nach der Testdurchführung auch die gespeicherten Antworten herunterladen. Melden Sie sich nun einmal mit den Zugangsdaten dieser ersten Person an. Dazu öffnen Sie noch einmal die **Testtaker-Xml** und kopieren oder notieren sich die Zugangsdaten für diese Person.
+In der **Testtaker-Xml** sind Zugangsdaten für 6 Testpersonen angelegt. Um die Testung durchzuführen, müssen Sie sich mit den Zugangsdaten einer dieser Testpersonen am Testcenter anmelden. Die Testung wird dann in dem festgelegten Modus für diese Person abgespielt. Wie im Schnelleinstieg **Testdateien** aufgezeigt, wurde der Testmodus für die erste Person von `run-review` in `run-hot-return` geändert. In diesem Modus können Sie nach der Testdurchführung auch die gespeicherten Antworten herunterladen. Melden Sie sich nun einmal mit den Zugangsdaten dieser ersten Person an. Dazu öffnen Sie noch einmal die **Testtaker-Xml** und kopieren oder notieren sich die Zugangsdaten für diese Person.
 
 ![PictureLoad: Testtaker_Login_kopieren](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testtaker_Login_kopieren_02.png)
 
-Melden Sie sich anschließend vom **Testcenter** ab. Klicken Sie dazu auf das IQB-Logo oben links und melden Sie sich mit den notierten Zugangsdaten erneut an. 
+Melden Sie sich anschließend vom Testcenter ab. Klicken Sie dazu auf das IQB-Logo oben links und melden Sie sich mit den notierten Zugangsdaten erneut an. 
 
-:information_source: Testpersonen melden sich über die Schaltfläche "Weiter" am **Testcenter** an. Die Testleitung verwendet für die Anmeldung die Schaltfläche "Weiter als Admin"!
+:information_source: Testpersonen melden sich über die Schaltfläche **Weiter** am Testcenter an. Die Testleitung verwendet für die Anmeldung die Schaltfläche **Weiter als Admin**!
 
-Nach der Anmeldung wird das zu dieser Person angegebene Booklet in der **Testtaker-Xml** mithilfe der eindeutigen Booklet-ID eingebunden und im **Testcenter** zur Auswahl angezeigt. Das Booklet trägt dann den Namen der unter `Label` in der **Booklet-Xml** eingetragen ist.
+Nach der Anmeldung wird das zu dieser Person angegebene Booklet in der **Testtaker-Xml** mithilfe der eindeutigen Booklet-ID eingebunden und im Testcenter zur Auswahl angezeigt. Das Booklet trägt dann den Namen der unter `Label` in der **Booklet-Xml** eingetragen ist.
 
 ![PictureLoad: Bookletaufruf](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Bookletaufruf_02.png)
 
 Nach Auswahl des Booklets muss zuerst das Freigabewort für das Testlet eingegeben werden. Sobald dieses eingegeben wurde, beginnt die Zeit von 10 Minuten abzulaufen und es wird die im Testlet befindliche Aufgabe: **MEA** angezeigt. Nach Ablauf dieser Zeit wird das Testlet gesperrt.
 
-Nachdem das Freigabewort erfolgreich eingegeben wurde, wird Ihnen die erste und einzige Aufgabe in diesem Testlet angezeigt, nämlich unsere Aufgabe "MEA". Der im **Testcenter** angezeigte Name entspricht dem Attribut `label`, welches in der **Booklet-Xml** zur Aufgabe vergeben werden kann.
+Nachdem das Freigabewort erfolgreich eingegeben wurde, wird Ihnen die erste und einzige Aufgabe in diesem Testlet angezeigt, nämlich unsere Aufgabe "MEA". Der im Testcenter angezeigte Name entspricht dem Attribut `label`, welches in der **Booklet-Xml** zur Aufgabe vergeben werden kann.
 
 ```xml
 <Testlet id="MET" label="Mein erstes Testheft">
@@ -123,7 +123,7 @@ Nachdem das Freigabewort erfolgreich eingegeben wurde, wird Ihnen die erste und 
 </Testlet>
 ```
 
-Wählen Sie nun in der angezeigten Aufgabe "Aufgabe 1" ein Optionsfeld aus und merken Sie sich dieses. In diesem Beispiel wird einmal das erste Optionsfeld gewählt. Anschließend kann der Test beendet werden. Dies kann auf verschiedenen Wegen erfolgen. Entweder betätigen Sie einen der beiden Pfeile (rechts/ links) im Navigationsmenu oben rechts und verlassen damit das zeitbeschränkte Testlet oder Sie klicken einmal auf das IQB-Logo oben links. In beiden Fällen erscheint ein Hinweis, dass ein zeitbeschränkter Bereich verlassen werden soll und das Testlet anschließend gesperrt wird. Bestätigen Sie diesen Hinweis mit "Test beenden". 
+Wählen Sie nun in der angezeigten Aufgabe **Aufgabe 1** ein Optionsfeld aus und merken Sie sich dieses. In diesem Beispiel wird einmal das erste Optionsfeld gewählt. Anschließend kann der Test beendet werden. Dies kann auf verschiedenen Wegen erfolgen. Entweder betätigen Sie einen der beiden Pfeile (rechts/ links) im Navigationsmenu oben rechts und verlassen damit das zeitbeschränkte Testlet oder Sie klicken einmal auf das IQB-Logo oben links. In beiden Fällen erscheint ein Hinweis, dass ein zeitbeschränkter Bereich verlassen werden soll und das Testlet anschließend gesperrt wird. Bestätigen Sie diesen Hinweis mit **Test beenden**. 
 
 :information_source: Es handelt sich an dieser Stelle um ein sehr vereinfachtest Beispiel mit nur einer Aufgabe. Würden sich weitere Aufgaben im Testlet befinden, könnten Sie über das Navigationsmenu oben rechts zur nächsten Aufgabe wechseln und müssten den Test noch nicht an dieser Stelle beenden. Probieren Sie es aus und legen Sie weitere Aufgaben in Ihrem Testlet oder außerhalb des Testlets an. Verwenden Sie dazu auch gerne die aufgeführten Beispiele am Ende des vorherigen Kapitels.
 
@@ -143,18 +143,18 @@ Wählen Sie nun in der angezeigten Aufgabe "Aufgabe 1" ein Optionsfeld aus und m
 <tr>
 <td>
 
-Wurde eine Testung in einem entsprechenden Modus (nicht jeder Modus speichert Antworten) durchgeführt, werden alle gegebenen Antworten personenspezifisch gespeichert. Sie finden die gegebenen Antworten dann in dem Arbeitsbereich in welchem sich auch die Testdateien befinden. Melden Sie sich dazu wieder als Testleitung (Schaltfläche "Weiter als Admin") an und wechseln Sie in Ihren Arbeitsbereich. Dort gehen Sie zum Reiter "Ergebnisse/Antworten". Dort sollten Sie nun den Namen der hier verwendeten Login-Gruppe finden. Vielleicht erinnern Sie sich noch? Der Name der Login-Gruppe wurde in der **Testtakers-Xml** angegeben. In diesem Beispiel wurde der vom **Studio** automatisch erzeugte Name in **MEG** umbenannt.
+Wurde eine Testung in einem entsprechenden Modus (nicht jeder Modus speichert Antworten) durchgeführt, werden alle gegebenen Antworten personenspezifisch gespeichert. Sie finden die gegebenen Antworten dann in dem Arbeitsbereich in welchem sich auch die Testdateien befinden. Melden Sie sich dazu wieder als Testleitung (Schaltfläche **Weiter als Admin**) an und wechseln Sie in Ihren Arbeitsbereich. Dort gehen Sie zum Reiter **Ergebnisse/Antworten**. Dort sollten Sie nun den Namen der hier verwendeten Login-Gruppe finden. Vielleicht erinnern Sie sich noch? Der Name der Login-Gruppe wurde in der **Testtakers-Xml** angegeben. In diesem Beispiel wurde der vom **Studio** automatisch erzeugte Name in **MEG** umbenannt.
 
 ![PictureLoad: Testtakers Group-ID](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Testtakers_Group-ID.png)
 
 ![PictureLoad: Download Antworten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Download_Antworten.png)
 
 
-Um die Datei der gespeicherten Antworten zu öffnen, setzen Sie den Haken vor der Login-Gruppe **MEG** und betätigen Sie die Schaltfläche: "Antworten". Die Datei wird dann im angegebenen Verzeichnis gespeichert. Anschließend kann diese Datei mit Excel geöffnet werden.
+Um die Datei der gespeicherten Antworten zu öffnen, setzen Sie den Haken vor der Login-Gruppe **MEG** und betätigen Sie die Schaltfläche **Antworten**. Die Datei wird dann im angegebenen Verzeichnis gespeichert. Anschließend kann diese Datei mit Excel geöffnet werden.
 
 ![PictureLoad: gespeicherte Anworten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten.png)
 
-In der Spalte "Responses" befinden sich nun die gespeicherten Zustände der Aufgabenelemente, in diesem Fall des Optionsfelds mit der ID: **. Da das Optionsfeld aus mehreren Teilen besteht, wie bspw. einer Überschrift, mehreren Zeilen für die Optionen, sind auch all diese Teile in dieser Spalte aufgeführt. Damit es nun etwas übersichtlicher wird und nur die Teile des Aufgabenelements angezeigt werden, die in diesem Fall interessant sind, nämlich die eigentlichen Optionsfelder, ist es möglich diese Datei nachträglich zu bearbeiten. Hierfür kann die eingangs schon erwähnte Anwendung **itc-Toolbox** verwendet werden. Wird die Datei mittels dieser Anwendung gewandelt, sieht das Ergebnis wie folgt aus:
+In der Spalte **Responses** befinden sich nun die gespeicherten Zustände der Aufgabenelemente, in diesem Fall des Optionsfelds mit der ID **radio_3**. Da das Optionsfeld aus mehreren Teilen besteht, wie bspw. einer Überschrift und mehreren Zeilen für die Optionen, sind auch all diese Teile in dieser Spalte aufgeführt. Damit es nun etwas übersichtlicher wird und nur die Teile des Aufgabenelements angezeigt werden die in diesem Fall interessant sind, ist es möglich diese Datei nachträglich zu bearbeiten. Hierfür kann die eingangs schon erwähnte Anwendung **itc-Toolbox** verwendet werden. Wird die Datei mittels **itc-Toolbox** gewandelt, sieht das Ergebnis wie folgt aus:
 
 ![PictureLoad: gespeicherte Anworten Wandlung itc](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/gespeicherte_Antworten_itc_02.png)
 
