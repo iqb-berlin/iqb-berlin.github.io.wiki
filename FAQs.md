@@ -15,7 +15,9 @@
 <tr>
 <th align=left>
 
-### <a name="Allgemein"></a>A L L G E M E I N
+<a name="Allgemein"></a>
+
+### A L L G E M E I N
 
 </th>    
 </tr>
@@ -52,7 +54,9 @@
 <tr>
 <th align=left>
 
-### <a name="Testcenter"></a>T E S T C E N T E R
+<a name="Testcenter"></a>
+
+### T E S T C E N T E R
 
 </th>    
 </tr>
@@ -245,7 +249,9 @@
 <tr>
 <th align=left>
 
-### <a name="Studio"></a>T E S T S T U D I O
+<a name="Studio"></a>
+
+### T E S T S T U D I O
 
 </th>    
 </tr>
@@ -261,7 +267,9 @@
 <tr>
 <th align=left>
 
-### <a name="itc"></a>I T C - T o o l b o x
+<a name="itc"></a>
+
+### I T C - T o o l b o x
 
 </th>    
 </tr>

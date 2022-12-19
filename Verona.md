@@ -5,7 +5,9 @@
   </tr>
 </table>
 
-## <a name="Allgem"></a>Allgemeines
+<a name="Allgem"></a>
+
+## Allgemeines
 
 In Deutschland gibt es für internationale (z. B. PISA) und einheitliche nationale 
 Erhebungen (z. B. Bildungstrend) jeweils zentrale Einrichtungen oder Firmen zur 
@@ -31,7 +33,9 @@ beschrieben.
 
 Da die Testsysteme eine Anpassung erfahren müssten, wenn Aufgabenformate geändert werden, kommt ein Player mit einer definierten Schnittstelle zum Einsatz. Der zu verwendende Player wird in der jeweiligen Unit definiert und mit der Unit geladen. Dieser spielt dann die in der Unit definierten Aufgabenformate ab. Die dazu gehörige Schnittstelle des Players gewährleistet eine Kompatibilität zu den Anwendungen, die bereits für die Vera Papierstudien genutzt wurden und weiterhin werden. Der Player wird daher auch Verona-Player und die Schnittstelle auch Verona-Schnittstelle genannt. Ändert sich ein Aufgabenformat, muss somit nur noch ein dazu passender Player geladen werden, der dieses Format auch abspielen kann. Durch den modularen Aufbau des Testcenters entfällt somit eine Anpassung der gesamten Testumgebung, wenn sich Aufgabenformate ändern. Stattdessen wird einfach der entsprechende Player für das Format geladen und in die Oberfläche des Testcenters intergriert.
 
-## <a name="TechnDetails"></a>Technische Details
+<a name="TechnDetails"></a>
+
+## Technische Details
 
 Dieser Abschnitt richtet sich an technisch Interessierte. Hier erhalten Sie einen tieferen Einblick in die techn. Funktionsweisen und die techn. Strukturen.
 
