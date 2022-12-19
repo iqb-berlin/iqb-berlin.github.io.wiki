@@ -159,7 +159,7 @@ Legt die X-/ Y-Position eines Elements innerhalb einer Zelle (Zeile, Spalte) fes
 **B:** `Z-Index:` <br>
 Werden Elemente übereinander gestapelt kann mit diesem Index festgelegt werden, an welcher Stelle im Stapel sich das Element befinden soll. 
 
-### Element: Text
+### Element Text
 
 **A:** `Anzahl der Spalten:` <br>
 Es ist möglich den im Textelement enthaltenen Text in Spalten anzuordnen. Um den Text sinnvoll einer Spalte zuordnen zu können, müssen an den gewünschten Stellen im Text Zeilenumbrüche vorhanden sein.
