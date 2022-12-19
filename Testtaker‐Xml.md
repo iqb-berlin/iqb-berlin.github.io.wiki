@@ -1,8 +1,8 @@
 <table>
   <tr>
-    <td><a href="#Attr_Daten">Attribute und Daten</a></td>    
-	<td><a href="#CustomText">Custom Text Konfigurationen</a></td>
-	<td><a href="#Einr_Tlk">Einrichten der Testleitkonsole</a></td>
+    <td><a href="#Attribute-und-Daten">Attribute und Daten</a></td>    
+	<td><a href="#Custom-Text-Konfiguration">Custom Text Konfigurationen</a></td>
+	<td><a href="#Einrichten-der-Testleitungskonsole">Einrichten der Testleitkonsole</a></td>
   </tr>
 </table>
 
@@ -10,7 +10,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 
 > **Die in der XML-Datei angelegten Attribute und Elemente sind nicht frei wählbar, sondern orientieren sich an einer Schema-Definition. Diese gibt vor, welche Elemente und Attribute verwendet werden dürfen. Die Schema Definition für die `Testtakers.xml` ist [hier](https://github.com/iqb-berlin/testcenter/blob/master/definitions/vo_Testtakers.xsd) ersichtlich.**
 
-### <a name="Attr_Daten"></a>Attribute und Daten
+### Attribute und Daten
 
 `METADATA`
 
@@ -132,7 +132,7 @@ Die Testtaker-Definition besteht aus einer XML-Datei. Hinweise zur Bearbeitung v
 </CustomTexts>
 ```
 
-### <a name ="CustomText"></a>Custom Text Konfigurationen
+### Custom Text Konfigurationen
 
 Diese Anwendung ermöglicht es zur Laufzeit Änderungen an Texten durchzuführen. 
 Dies kann notwendig sein, wenn Standardtitel, Eingabeaufforderungen oder Erklärungen nicht zur spezifischen Umgebung, in welcher das **Testcenter** ausgeführt wird, passen. Welche Textteile innerhalb des **Testcenters** ersetzt werden sollen, wird mit dem Attribut: `key` festgelegt. Dazu werden dem Attribut: `key` definierte Atributwerte zugewiesen. Die möglichen Attributwerte entnehmen Sie bitte der Tabelle weiter unten. Nach Festlegung, welcher Text innerhalb des **Testcenters** auf diese Weise verändert werden soll, kann der gewünschte Text dann als Datum (gefasst in Hochkommata) angegeben werden. Nachfolgend ein Bsp..
@@ -161,13 +161,13 @@ Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt wer
 
 ---
 
-**[Hier](https://pages.cms.hu-berlin.de/iqb/testcenter/dist/custom-texts.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.**
+[**Hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/dist/custom-texts.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
 
 :information_source: Achten Sie bei der Verwendung auf die richtige Schreibweise und beachten Sie die Groß-/Kleinschreibung.
 
 ---
 
-### <a name="Einr_Tlk"></a>Einrichten der Testleitkonsole
+### Einrichten der Testleitkonsole
 
 Die Testleitung kann in der `Testtaker.xml` über den Login: `Monitor-Group` (mehr Informationen zum Thema Modi der Testdurchführung finden Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung) festlegen welche Gruppen der Testleitkonsole hinzugefügt werden sollen. Dazu wird in der entsprechenden Gruppe ein Login: `Monitor-Group` angelegt. Nachfolgend finden Sie zwei Beispiele wie Gruppen angelegt werden können:
 
