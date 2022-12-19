@@ -1,6 +1,6 @@
 <table>
 	<tr>
-		<td><a href="#Element_Text">Text</a></td>
+		<td><a href="#Element:-Text">Text</a></td>
 		<td><a href="#Element_Eingabefeld">Eingabefeld</a></td>
 		<td><a href="#Element_Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
 		<td><a href="#Element_Ablegeliste">Ablegeliste</a></td>
@@ -20,9 +20,9 @@
 
 ---
 
-> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect)** ist der Link zum GitHub Repository.<br>
-> **[Hier](https://github.com/iqb-berlin/verona-modules-aspect/releases)** sind die letzten aktuellen Versionsstände zu finden.<br>
-> **[Hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Aspect-Editor-Videos)** sind Videos zu finden.
+> [**Hier**](https://github.com/iqb-berlin/verona-modules-aspect) ist der Link zum GitHub Repository.<br>
+> [**Hier**](https://github.com/iqb-berlin/verona-modules-aspect/releases) sind die letzten aktuellen Versionsstände zu finden.<br>
+> [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Aspect-Editor-Videos) sind Videos zu finden.
 
 ---
 
@@ -159,7 +159,7 @@ Legt die X-/ Y-Position eines Elements innerhalb einer Zelle (Zeile, Spalte) fes
 **B:** `Z-Index:` <br>
 Werden Elemente übereinander gestapelt kann mit diesem Index festgelegt werden, an welcher Stelle im Stapel sich das Element befinden soll. 
 
-### <a name="Element_Text"></a>Element: Text
+### Element: Text
 
 **A:** `Anzahl der Spalten:` <br>
 Es ist möglich den im Textelement enthaltenen Text in Spalten anzuordnen. Um den Text sinnvoll einer Spalte zuordnen zu können, müssen an den gewünschten Stellen im Text Zeilenumbrüche vorhanden sein.
