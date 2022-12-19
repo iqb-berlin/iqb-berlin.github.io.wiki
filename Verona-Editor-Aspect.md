@@ -1,12 +1,12 @@
 <table>
 	<tr>
-		<td><a href="#Element-Text">Text</a></td>
-		<td><a href="#Element-Eingabefeld">Eingabefeld</a></td>
-		<td><a href="#Element-Optionsfeld-(Bild)">Optionsfeld (Bild)</a></td>
-		<td><a href="#Element-Ablegeliste">Ablegeliste</a></td>
-		<td><a href="#Element-Bild">Bild</a></td>
-		<td><a href="#Element-Audio">Audio</a></td>
-		<td><a href="#Element-Video">Video</a></td>
+		<td><a href="#Element_Text">Text</a></td>
+		<td><a href="#Element_Eingabefeld">Eingabefeld</a></td>
+		<td><a href="#Element_Optionsfeld (Bild)">Optionsfeld (Bild)</a></td>
+		<td><a href="#Element_Ablegeliste">Ablegeliste</a></td>
+		<td><a href="#Element_Bild">Bild</a></td>
+		<td><a href="#Element_Audio">Audio</a></td>
+		<td><a href="#Element_Video">Video</a></td>
 		<td><a href="#Element_Optionstabelle">Optionstabelle</a></td>
 	</tr>
 </table>
@@ -159,14 +159,18 @@ Legt die X-/ Y-Position eines Elements innerhalb einer Zelle (Zeile, Spalte) fes
 **B:** `Z-Index:` <br>
 Werden Elemente übereinander gestapelt kann mit diesem Index festgelegt werden, an welcher Stelle im Stapel sich das Element befinden soll. 
 
-### Element Text
+<a name="Element_Text"></a>
+
+### Element: Text
 
 **A:** `Anzahl der Spalten:` <br>
 Es ist möglich den im Textelement enthaltenen Text in Spalten anzuordnen. Um den Text sinnvoll einer Spalte zuordnen zu können, müssen an den gewünschten Stellen im Text Zeilenumbrüche vorhanden sein.
 
 ![PictureLoad: AE Text,Spalten](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Text_Spalten.gif)
 
-### <a name="Element_Eingabefeld"></a>Element: Eingabefeld
+<a name="Element_Eingabefeld"></a>#
+
+### Element: Eingabefeld
 
 **A:** `Muster:` <br>
 Hier können reguläre Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
@@ -183,7 +187,9 @@ Siehe Beschreibungen zu den Basis-Parameter.
 **A:** `Tastatur einblenden:` <br>
 Siehe Beschreibungen zu den Basis-Parameter.
 
-### Element Optionsfeld (Bild)
+<a name="Element_Optionsfeld (Bild)"></a>
+
+### Element: Optionsfeld (Bild)
 
 Dieses Element unterteilt sich noch einmal in "einfach" und "komplex". Ein "einfaches" Optionsfeld bietet die Möglichkeit einzelne Felder anzulegen und anschließend die Ausrichtung (Spalte, Zeile) dieser Felder festzulegen. In "komplexen" Optionsfeldern können die Felder nur in Spalten angeordnet werden. Der jeweiligen Spalte können dann noch zusätzlich Bilder hinzugefügt werden. Nachfolgend wird gezeigt wie ein Bild für ein komplexes Optionsfeld einer Spalte zugeordnet werden kann.
 
@@ -191,7 +197,9 @@ Dieses Element unterteilt sich noch einmal in "einfach" und "komplex". Ein "einf
 
 ![PictureLoad: Optionsfeld komplex Spalteneinstellungen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Optionsfeld_Bild_02.gif)
 
-### Element Ablegeliste
+<a name="Element_Ablegeliste"></a>
+
+### Element: Ablegeliste
 
 **Gut zu wissen:** Wie können Bilder eingefügt werden?
 
@@ -206,12 +214,16 @@ Es ist möglich ein oder mehrere Listen miteinander zu verbinden. Sind Listen mi
 
 > Die ID muss in gleicher Schreibweise (auch Groß-/ Kleinschreibung beachten) angegeben werden wie sie im Eigenschaftenbereich der jeweiligen Liste zu finden ist! Es reicht nicht aus die ID hinter das Pluszeichen zu setzen. Das Pluszeichen muss auch betätigt werden damit die ID final übernommen wird.
 
-### Element Bild
+<a name="Element_Bild"></a>
+
+### Element: Bild
 
 **A:** `Skalieren:` <br>
 Ist diese Funktion aktiv und ist genügend Platz für ein Bild vorhanden, kann das Bild aufskaliert werden. Es kann dann auch seine ursprüngliche Größe überschreiten. Eventuell leidet darunter aber die Qualität des Bildes.
 
-### Element Audio
+<a name="Element_Audio"></a>
+
+### Element: Audio
 
 Hier ist eine Vielzahl spezifischer Parameter zu finden. Wie bereits erwähnt sind die meisten jedoch selbsterklärend und werden daher an dieser Stelle nicht beschrieben.
 
@@ -221,7 +233,9 @@ Hier kann ein Audio angegeben werden, welches zuvor abgespielt werden muss. Sola
 **A:** `Symbol Schraubenschlüssel: Verhalten: Minimale Anzahl Durchläufe:` <br>
 Hierüber kann festgelegt werden wie oft das Audio mindestens abgespielt werden muss, damit der Player bei der Wiedergabe "Presentation complete" meldet.
 
-### Element Video
+<a name="Element_Video"></a>
+
+### Element: Video
 
 **A:** `Symbol Schraubenschlüssel: Verhalten: Abspielbar nach:` <br>
 Hier kann ein Video angegeben werden, welches zuvor abgespielt werden muss. Solange dieses nicht abgespielt wird, ist der Play-Button inaktiv.
@@ -230,6 +244,7 @@ Hier kann ein Video angegeben werden, welches zuvor abgespielt werden muss. Sola
 Hierüber kann festgelegt werden wie oft das Video mindestens abgespielt werden muss, damit der Player bei der Wiedergabe "Presentation complete" meldet.
 
 <a name="Element_Optionstabelle"></a>
+
 ### Element: Optionstabelle
 
 **Gut zu wissen:** Ändern der Zeilen-ID und hinzufügen von Bildern:
@@ -246,7 +261,9 @@ Bilder können einzelnen Spalten zugewiesen werden. Sollen Bilder eingefügt wer
 **A:** `Anteil der ersten Spalte:`
 Hier kann das Verhältnis der ersten Spalte in Bildanteilen angegeben werden.
 
-### <a name="Element_Lückentext"></a>Element: Lückentext
+<a name="Element_Lückentext"></a>
+
+### Element: Lückentext
 
 **A:** Symbol: Schraubenschlüssel: <br>
 Hier wird ein Lückentext erstellt. Die Lücken im Text können mit bestimmten Elementen besetzt werden.
@@ -265,7 +282,9 @@ Nachdem der Lückentext gespeichert wurde, kann durch Markierung der Elemente im
 
 ![PictureLoad: AE Lückentext Ansicht2](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Lückentext_Part_02.gif)
 
-### <a name="Element_Geometrie/ GeoGebra"></a>Element: Geometrie/ GeoGebra
+<a name="Element_Geometrie/ GeoGebra"></a>
+
+### Element: Geometrie/ GeoGebra
 
 :information_source: **GeoGebra-Funktionen** können ab der **Editor-Version 1.34.0** mittels des **Geometrie-Elementes** in Aufgaben eingebunden werden.
 
