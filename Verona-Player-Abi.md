@@ -1,6 +1,7 @@
-> **[Hier](https://github.com/iqb-berlin/verona-player-abi)** der Link zum GitHub Repository.<br>
-> **[Hier](https://github.com/iqb-berlin/verona-player-abi/releases)** finden Sie die letzten aktuellen Versionsstände.
+Dieser Player ist für Befragungen im Rahmen der Evaluation eines IQB-Projektes entstanden. Zwei Anforderungen standen dabei im Vordergrund:
+* eine vorher nicht bekannte Anzahl von Unterformularen soll möglich sein
+* die Syntax soll so simpel sein, dass sie leicht automatisch erzeugt werden kann (z. B. Excel-Funktionen; hohe Anzahl von Fragen und komplexe Rotation)
 
-## Einbinden des Players in das Testcenter
-
-Die in das Testcenter geladenen Units enthalten Informationen darüber, welcher Player für diese Units verwendet werden muss. Damit der entsprechende Player auch im Testcenter "geladen" werden kann, verlangt das Testcenter zu einer Unit.xml oder Unit.voud immer die Ressourcendatei für den in der Unit definierten Player. Sie finden die aktuellste Ressourcendatei (Version des Players) über den obigen Link.
+Weitere Informationen:
+* [aktuelle Veröffentlichungen](https://github.com/iqb-berlin/verona-player-abi/releases) (Releases)
+* [Dokumentation](https://github.com/iqb-berlin/verona-player-abi/wiki) (Wiki)
