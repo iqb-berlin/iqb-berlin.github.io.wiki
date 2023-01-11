@@ -18,7 +18,7 @@
 
 ---
 
-### [2 Testcenter](2-Testcenter)
+### [2 Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter)
 
 [2.1 Daten und Prozesse](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Daten-und-Prozesse)<br>
 [2.2 Die Sicht der Testperson](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.2-Die-Sicht-der-Testperson)<br>
@@ -33,7 +33,7 @@
 
 ---
 
-### [3 Studio](3-Studio)
+### [3 Studio](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3-Studio)
 
 [3.1 Verwaltung und Organisation](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.1-Verwaltung-und-Organisation)<br>
 [3.2 Aufgabenbearbeitung und Erstellung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/3.2-Aufgabenbearbeitung-und-Erstellung)<br>
@@ -43,7 +43,7 @@
 
 ---
 
-### [Direkt zu anderen Seiten](Direkt-zu-anderen-Seiten)
+### [Direkt zu anderen Seiten](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Direkt-zu-anderen-Seiten)
 
 [Arbeiten mit Xml‐Dateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Booklet‐Xml)<br>
