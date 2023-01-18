@@ -271,9 +271,9 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigu
 	<Testlet id="Testlet1" label="Testlet 1">
 	
         <Restrictions>
-        <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
-        <TimeMax minutes="10"/>
-        <DenyNavigationOnIncomplete presentation="OFF" response="OFF" />   
+            <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
+            <TimeMax minutes="10"/>
+            <DenyNavigationOnIncomplete presentation="OFF" response="OFF" />   
         </Restrictions>
 
         <Unit id="Aufgabe1" label="Erste Aufgabe" labelshort="1"/>
@@ -286,8 +286,8 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigu
     <Testlet id="Testlet2" label="Testlet 2">
 	
         <Restrictions>
-        <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
-        <TimeMax minutes="10"/> 
+            <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
+            <TimeMax minutes="10"/> 
         </Restrictions>
 
         <Unit id="Aufgabe3" label="Erste Aufgabe" labelshort="3"/>
