@@ -47,6 +47,7 @@ Die Struktur der Elemente einer **Booklet-Xml** sieht wie folgt aus:
 </Booklet>
 
 ```
+
 Allen hier aufgeführten Elementen können weitere Attribute und Werte hinzugefügt werden.
 
 Bsp: Das Element `Testlet` kann die Attribute `id` und  `label` enthalten. Diesen Attributen können dann bestimmte Werte zugewiesen werden:
@@ -153,11 +154,11 @@ Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, At
 
 ```xml
 <Testlet id="Examples" label="Beispiele">
-	
+ 
 </Testlet>
 ```
 
-Ein _Testlet_ ist eine Gruppe von Units mit gemeinsamen Restriktionen, beispielsweise einer gemeinsamen Zeitbegrenzung. _Testlets_ können auch rekursiv geschachtelt werden, mit anderen Worten: Ein Testlet kann weitere Testlets enthalten. 
+Ein _Testlet_ ist eine Gruppe von Units mit gemeinsamen Restriktionen, beispielsweise einer gemeinsamen Zeitbegrenzung. _Testlets_ können auch rekursiv geschachtelt werden, mit anderen Worten: Ein Testlet kann weitere Testlets enthalten.
 
 Die Testlets der obersten Ebene werden auch Test_blöcke_ genannt.
 
@@ -166,14 +167,14 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 <table>
 
 <tr>
-	<td>Restrictions:</td>
+ <td>Restrictions:</td>
     <td>CodeToEnter:</td>
     <td>code</td>
     <td>Attribut</td>
     <td>Frei wählbarer Code.</td>
 </tr>
 <tr>
-	<td>Restrictions:</td>
+ <td>Restrictions:</td>
     <td>CodeToEnter:</td>
     <td>>xxx<</td>
     <td>Datum</td>
@@ -210,6 +211,7 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
     <DenyNavigationOnIncomplete presentation="ON" response="ON"/>
 </Restrictions>
 ```
+
 ---
 
 `BOOKLETCONFIG`
@@ -231,7 +233,6 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 </table>
 
-
 ```xml
 <BookletConfig>
   <Config key="vordefinierter Attributwert">vordefiniertes Datum</Config>
@@ -244,10 +245,10 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 
 ### Booklet Konfiguration
 
-Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml 
-angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei 
-(booklet-config.json) auf die das Testcenter zugreifen kann. Möchten Sie die Bookletkonfiguration bzgl. spezifisches Eigenschaften ändern, 
-müssen Sie den gewünschten Parameter mit dem gewünschten Wert in der Booklet.xml unter `BookletConfig` angeben. Ein Parameter setzt sich zusammen aus einem Attribut, einem Attributwert und einem entsprechenden Datum. Wie am nachfolgenden Bsp. zu sehen ist, ist `key` das Attribut. Als Attribuwerte können nur vordefinierte Werte verwendet werden. Diese sind der weiter unten aufgeführten Tabelle zu entnehmen. Im nachfolgenden Code wäre der Attributwert bspw. c. Das Datum ist in diesem Fall `OFF`. Auch das mögliche Datum für den jeweiligen Attributwert, ist der unten aufgeführten Tabelle zu entnehmen. Alle Parameter werden global in der Booklet.xml angelegt. Sie gelten dann für jedes in der Booklet.xml definierte Testlet. Eine Ausnahme stellen die beiden Parameter: `force_response_complete` und `force_presentation_complete` dar. Diese können auch Testletspezifisch angelegt werden. 
+Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml
+angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei
+(booklet-config.json) auf die das Testcenter zugreifen kann. Möchten Sie die Bookletkonfiguration bzgl. spezifisches Eigenschaften ändern,
+müssen Sie den gewünschten Parameter mit dem gewünschten Wert in der Booklet.xml unter `BookletConfig` angeben. Ein Parameter setzt sich zusammen aus einem Attribut, einem Attributwert und einem entsprechenden Datum. Wie am nachfolgenden Bsp. zu sehen ist, ist `key` das Attribut. Als Attribuwerte können nur vordefinierte Werte verwendet werden. Diese sind der weiter unten aufgeführten Tabelle zu entnehmen. Im nachfolgenden Code wäre der Attributwert bspw. c. Das Datum ist in diesem Fall `OFF`. Auch das mögliche Datum für den jeweiligen Attributwert, ist der unten aufgeführten Tabelle zu entnehmen. Alle Parameter werden global in der Booklet.xml angelegt. Sie gelten dann für jedes in der Booklet.xml definierte Testlet. Eine Ausnahme stellen die beiden Parameter: `force_response_complete` und `force_presentation_complete` dar. Diese können auch Testletspezifisch angelegt werden.
 
 Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigurationen werden hier die beiden Parameter: `force_response_complete` und `force_presentation_complete` global für alle Units und Testlets gesetzt. Die beiden Parameter können aber auch für einzelne Testlets die global gesetzten Werte überschreiben. So kann für einzelne Testlets ein anderes Verhalten erzwungen werden.
 
