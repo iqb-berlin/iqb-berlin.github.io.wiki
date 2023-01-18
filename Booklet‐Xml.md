@@ -261,15 +261,13 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigu
       <Config key="force_response_complete">ON</Config>
       <Config key="force_presentation_complete">ON</Config>
       <Config key="unit_navibuttons">ARROWS_ONLY</Config>
-      ...
   </BookletConfig>
 
   <Units>
     
     <Unit id="Start" label="Willkommen" labelshort="•"/>
-	
-	<Testlet id="Testlet1" label="Testlet 1">
-	
+    
+    <Testlet id="Testlet1" label="Testlet 1">
         <Restrictions>
             <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
             <TimeMax minutes="10"/>
@@ -284,7 +282,7 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigu
     <Unit id="ZWU" label="Zwischenunit" labelshort="•"/>
 
     <Testlet id="Testlet2" label="Testlet 2">
-	
+    
         <Restrictions>
             <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
             <TimeMax minutes="10"/> 
