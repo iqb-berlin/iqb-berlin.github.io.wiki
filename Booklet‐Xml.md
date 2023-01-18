@@ -247,9 +247,9 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
 Es ist möglich Booklets zu konfigurieren. Hierfür stehen einige Parameter (Attribute) zur Verfügung, die in der Booklet.xml 
 angegeben werden können. Alle verwendbaren Parameter befinden sich in einer separaten Konfiguraionsdatei 
 (booklet-config.json) auf die das Testcenter zugreifen kann. Möchten Sie die Bookletkonfiguration bzgl. spezifisches Eigenschaften ändern, 
-müssen Sie den gewünschten Parameter mit dem gewünschten Wert in der Booklet.xml unter `BookletConfig` angeben. Ein Parameter setzt sich zusammen aus einem Attribut, einem Attributwert und einem entsprechenden Datum. Wie am nachfolgenden Bsp. zu sehen ist, ist `key` das Attribut. Als Attribuwerte können nur vordefinierte Werte verwendet werden. Diese sind der weiter unten aufgeführten Tabelle zu entnehmen. Im nachfolgenden Code wäre der Attributwert bspw. `force_response_complete`. Das Datum ist in diesem Fall `OFF`. Auch das mögliche Datum für den jeweiligen Attributwert, ist der unten aufgeführten Tabelle zu entnehmen. Alle Parameter werden global in der Booklet.xml angelegt. Sie gelten dann für jedes in der Booklet.xml definierte Testlet. Eine Ausnahme stellen die beiden Parameter: `force_response_complete` und `force_presentation_complete` dar. Diese können auch Testletspezifisch angelegt werden. 
+müssen Sie den gewünschten Parameter mit dem gewünschten Wert in der Booklet.xml unter `BookletConfig` angeben. Ein Parameter setzt sich zusammen aus einem Attribut, einem Attributwert und einem entsprechenden Datum. Wie am nachfolgenden Bsp. zu sehen ist, ist `key` das Attribut. Als Attribuwerte können nur vordefinierte Werte verwendet werden. Diese sind der weiter unten aufgeführten Tabelle zu entnehmen. Im nachfolgenden Code wäre der Attributwert bspw. c. Das Datum ist in diesem Fall `OFF`. Auch das mögliche Datum für den jeweiligen Attributwert, ist der unten aufgeführten Tabelle zu entnehmen. Alle Parameter werden global in der Booklet.xml angelegt. Sie gelten dann für jedes in der Booklet.xml definierte Testlet. Eine Ausnahme stellen die beiden Parameter: `force_response_complete` und `force_presentation_complete` dar. Diese können auch Testletspezifisch angelegt werden. 
 
-Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen, die global für das gesamte Booklet gilt:
+Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigurationen werden hier die beiden Parameter: `force_response_complete` und `force_presentation_complete` global für alle Units und Testlets gesetzt. Die beiden Parameter können aber auch für einzelne Testlets die globalen gesetzten Werte überschreiben. So kann für einzelne Testlets ein anderes Verhalten erzwungen werden.
 
 ```xml
 <Booklet>
@@ -258,10 +258,44 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen, die global für das ge
   </Metadata>
 
   `<BookletConfig>`
-      <Config key="force_response_complete">OFF</Config>
+      <Config key="force_response_complete">ON</Config>
+      <Config key="force_presentation_complete">ON</Config>
       <Config key="unit_navibuttons">ARROWS_ONLY</Config>
       ...
   </BookletConfig>
+
+  <Units>
+    
+    <Unit id="Start" label="Willkommen" labelshort="•"/>
+	
+	<Testlet id="Testlet1" label="Testlet 1">
+	
+        <Restrictions>
+        <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
+        <TimeMax minutes="10"/>
+        <DenyNavigationOnIncomplete presentation="OFF" response="OFF" />   
+        </Restrictions>
+
+        <Unit id="Aufgabe1" label="Erste Aufgabe" labelshort="1"/>
+        <Unit id="Aufgabe2" label="Zweite Aufgabe" labelshort="2"/>
+
+    </Testlet>
+
+    <Unit id="ZWU" label="Zwischenunit" labelshort="•"/>
+
+    <Testlet id="Testlet2" label="Testlet 2">
+	
+        <Restrictions>
+        <CodeToEnter code="Hase">Bitte gib das Freigabewort ein.</CodeToEnter>
+        <TimeMax minutes="10"/> 
+        </Restrictions>
+
+        <Unit id="Aufgabe3" label="Erste Aufgabe" labelshort="3"/>
+        <Unit id="Aufgabe4" label="Zweite Aufgabe" labelshort="4"/>
+
+    </Testlet>
+
+    <Unit id="Ende" label="Verabschiedung" labelshort="•"/>
 
 </Booklet>
 
