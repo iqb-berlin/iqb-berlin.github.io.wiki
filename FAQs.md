@@ -241,6 +241,14 @@
 > Bitte prüfen, ob für Chrome eine Erweiterung mit dem Namen "Urban VPN proxy Unblocker" installiert ist. Falls ja diese bitte entfernen und noch einmal probieren.
 
 </td></tr>
+<tr>
+<td>
+
+#### Ein Booklet kann bei einer Testdurchführung nicht geöffnet werden, es erscheint die folgende Meldung: *root element to Booklet should be: booklet*
+
+> Eventuell ist die verwendete Booklet-Xml beschädigt oder beinhaltet ein so genanntes BOM (byte order mark). Dieses BOM kann weitere Metadaten zu der Datei enthalten. Ist ein solches BOM in der Booklet-Xml angelegt, erscheint die Fehlermeldung im Testcenter, da das BOM nicht gelesen werden kann. Außerdem kann die Datei beschädigt sein, weil sie bspw. mit Word oder einem anderen nicht geeigneten Instrument verändert wurde. Verwenden Sie für die Bearbeitung der Xml-Datei nur geeignete Editoren wie bspw. Notepadd++. Arbeiten Sie bereits mit einem geeigneten Editor,achten Sie auf die Einstellungen zur Zeichenkodierung. Hier darf die Option: UTF-8-BOM nicht aktiv sein.
+
+</td></tr>
 </table>
 
 
