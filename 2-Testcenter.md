@@ -13,22 +13,13 @@ Das IQB bietet folgende [Video-Präsentationen](https://github.com/iqb-berlin/iq
 
 **Installation**
 
-Das IQB hat alle Programmierungen unter der Open Source-Lizenz [MIT](https://opensource.org/licenses/MIT) veröffentlicht und erleichtert die Installation durch Containervirtualisierung (Docker). Für die Installation muss man einen Linux-Server bereitstellen und dieser Server muss dann über 
-eine Internet-Adresse erreichbar sein. Die Installation sollte erfahrenes IT-Fachpersonal durchführen. 
-Die Dokumentation hierzu setzt Wissen vor allem zur Virtualisierungssoftware Docker voraus. 
-Es ist weiterhin Wissen zu Datensicherheit nötig, denn sobald ein Server öffentlich verfügbar ist, müssen Maßnahmen 
-gegen Angriffe durch Schadsoftware ergriffen werden. Das IQB ist bemüht, die Installationspakete und die eigentlichen Anwendungen gut abzusichern, 
-übernimmt aber im Schadensfall keine Verantwortung.
+Das IQB hat alle Programmierungen unter der Open Source-Lizenz [MIT](https://opensource.org/licenses/MIT) veröffentlicht und erleichtert die Installation durch Containervirtualisierung (Docker). Für die Installation muss man einen Linux-Server bereitstellen und dieser Server muss dann über eine Internet-Adresse erreichbar sein. Die Installation sollte erfahrenes IT-Fachpersonal durchführen. Die Dokumentation hierzu setzt Wissen vor allem zur Virtualisierungssoftware Docker voraus. Es ist weiterhin Wissen zur Datensicherheit nötig, denn sobald ein Server öffentlich verfügbar ist, müssen Maßnahmen gegen Angriffe durch Schadsoftware ergriffen werden. Das IQB ist bemüht, die Installationspakete und die eigentlichen Anwendungen gut abzusichern,übernimmt aber im Schadensfall keine Verantwortung.
 
 **Verwaltung der Tests**
 
-Nach der Installation ist zunächst ein Systemadmin-Konto für die Verwaltung von Tests angelegt. 
-Außerdem ist ein Arbeitsbereich angelegt mit einem Beispieltest. Im ersten Schritt sind über ein Verwaltungsportal die Testinhalte 
-(Aufgaben, Testabläufe usw., z. B. als XML-Dateien) in das Testcenter zu laden. Nach der Durchführung des Tests, können über
-dieses Verwaltungsportal die Ergebnisse heruntergeladen werden (Csv-Dateien). Die Texte dieses Wikis sind vor allem für Personen gedacht, 
-die diese Verwaltungsaufgaben ausführen.
+Nach der Installation ist zunächst ein System-Administrator-Konto für die Verwaltung von Arbeitsbereichen und Benutzer\*innen angelegt. Außerdem ist ein Arbeitsbereich angelegt mit einem Beispieltest. Im ersten Schritt legt der Systemadministrator Zugänge für die Benutzer\*innen an und weist diesen Arbeitsbereiche zu. In diesen Arbeitsbereich können die Beutzer\*innen dann, die für einen Test erforderlichen Testdateien (Aufgaben, Testabläufe usw. als XML-Dateien) laden. Hierfür steht eine entsprechende Verwaltungsoberfläche zur Verfügung, die die entsprechenden Bedienelemente zum Laden, Löschen usw. bereitstellt. Nach der Durchführung einer Testung, können über diese Verwaltungsoberfläche die Ergebnisse heruntergeladen werden (Csv-Dateien).
 
-Man kann eine Installation des IQB-Testcenters weitgehend anpassen. Begrüßungsnachrichten, Hintergrundfarbe, Logo auf der Startseite und selbst der Name der Anwendung kann an eigene Wünsche angepasst werden.
+:information_source: Benutzer\*innen können mittels spezieller Parameter in einzelnen Testdateien Anpassungen der Anwendung vornehmen. Hier können dann bspw. Begrüßungsnachrichten, Hintergrundfarben, das Logo auf der Startseite und selbst der Name der Anwendung bzgl. eigener Wünsche angepasst werden.
 
 **Durchführung von Tests oder Befragungen**
 
