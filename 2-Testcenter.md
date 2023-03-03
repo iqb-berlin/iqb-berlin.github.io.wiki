@@ -23,9 +23,7 @@ Nach der Installation ist zunächst ein Systemadministrator-Konto für die Verwa
 
 **Durchführung von Tests oder Befragungen**
 
-Durch Eingabe der Internet-Adresse des Testcenter-Servers erhält man ein Anmeldeformular. 
-Eine Testperson muss über Zugangsdaten verfügen und es startet dann das für diese Person vorbereitete Testheft,
-d.h. die Abfolge von Aufgaben bzw. Fragen (Units). Folgende besonderen Funktionen sind im IQB-Testcenter derzeit umgesetzt:
+Durch Eingabe der Adresse des installierten Testcenters, erhält man ein Anmeldeformular. Zur Testdurchführung müssen sich hier die Testpersonen mit entsprechenden Zugangsdaten anmelden, um eine für sie eingerichtete Testung zu starten. Die gültigen Anmeldedaten werden in einer der Testdateien, der so genannten **Testtaker.xml**, hinterlegt. Nach erfolgreicher Anmeldung startet dann das für diese Person vorbereitete Testheft, d.h. die Abfolge von Aufgaben bzw. Fragen (Units). Folgende besonderen Funktionen sind im IQB-Testcenter derzeit umgesetzt:
 
 * Verschiedene Varianten der Anmeldung: Anmeldung über einen Link, zweistufige Anmeldung zur Vereinfachung der Durchführung, 
 spezieller Modus für das Ausprobieren eines Tests (Review) usw.
