@@ -20,7 +20,7 @@ Die Texte sind weniger gedacht für:
 * IT-Personal für Server und Systemadministration: Das einführende Kapitel könnte zwar die wichtigsten Prozesse und Begriffe klären, aber für die Installation und serverseitige Konfiguration sind vertiefte technische Informationen erforderlich. Diese sind an den Orten zu finden, wo die Installationspakete (sog. Docker-Setups) und die Programmierungen veröffentlicht sind. Bitte nutzen Sie die [GitHub-Startseite des IQB](https://iqb-berlin.github.io/), um derartige Informationen zu finden.
 * Entscheidungsebene: Das einführende Kapitel könnte zwar die wichtigsten Prozesse und Begriffe klären, aber für Entscheidungen für oder gegen den Einsatz der IQB-Programmierungen wird das nicht ausreichen. Das IQB bietet hierzu Beratung an: Von einem kurzen Telefongespräch bis zur längeren Präsentation im Rahmen einer Gremiensitzung würden wir gern das TBA-System vorstellen. Bitte wenden Sie sich bei allgemeinen TBA-Fragen an die Leiterin des TBA-Projektes am IQB Frau [Jenny Kölm](mailto:jenny.koelm@iqb.hu-berlin.de), bei eher technischen Aspekten an den Leiter des IT-Teams am IQB Herrn [Martin Mechtel](mailto:mechtel@iqb.hu-berlin.de).
 
-Für die 
+Für die [Integration der IQB-Programmierungen steht ein separater Text](https://github.com/iqb-berlin/iqb-berlin.github.io/raw/master/assets/IQB%20Integration%20Player-Testcenter.pdf) zur Verfügung.
 
 ## Kontakt
 * Für Anfragen zur Nutzung der IQB-Web-Anwendungen wenden Sie sich bitte an die Support-Adresse [iqb-tbadev-support@hu-berlin.de](mailto:iqb-tbadev-support@hu-berlin.de). Wir sind auch dankbar für Hinweise zu diesen Dokumentationen und fügen auch gern Erfahrungen Dritter hier ein.
