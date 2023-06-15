@@ -161,7 +161,7 @@ Hier werden zwei Texte festgelegt, die innerhalb des System-Checks angezeigt wer
 
 ---
 
-[**Hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/dist/custom-texts.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
+[**Hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/custom-texts.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
 
 :information_source: Achten Sie bei der Verwendung auf die richtige Schreibweise und beachten Sie die Groß-/Kleinschreibung.
 
