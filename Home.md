@@ -3,7 +3,7 @@
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) veröffentlicht mit diesem Wiki Informationen und Anleitungen zur Nutzung der IQB-Webanwendungen zum computerbasierten Testen. Diese Anwendungen sind im Quellcode veröffentlicht und können über die Lizenz [MIT](https://opensource.org/licenses/MIT) genutzt werden. Die Installation und Nutzung ist also kostenfrei und ohne Zustimmung des IQB möglich. 
+Das [Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.hu-berlin.de) veröffentlicht mit diesem Wiki Informationen und Anleitungen zur Nutzung der IQB-Webanwendungen zum computerbasierten Testen. Diese Anwendungen sind im Quellcode veröffentlicht und können über die Lizenz [MIT](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Copyright,-Lizenz) genutzt werden. Die Installation und Nutzung ist also kostenfrei und ohne Zustimmung des IQB möglich. 
 
 Bitte nutzen Sie die Navigationsliste im rechten Seitenbereich, um die gewünschten Themen zu finden. Diese Liste bleibt stets geöffnet, so dass Sie gut zu anderen Seiten zurückfinden. Jeweils im Seitenfuß finden Sie Pfeile, mit denen Sie zu weiteren Themen geleitet werden.
 
