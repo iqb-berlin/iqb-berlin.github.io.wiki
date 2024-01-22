@@ -68,7 +68,7 @@ Da das Testcenter derzeit keine Skalierung (Kubernetes o. ä.) unterstützt, wä
 * Serverausstattung des Testcenters: 8 CPUs, 16 GB RAM (virtueller Cloud-Server bei Ionos)
 * Gesamtgröße des Content: klein (), mittel (), groß ()
 
-Größe Content | Users | Version | Ladezeit Median | Errors
+Größe Content | Users | Version | Ladezeit Median sec | Errors
 -- | --: | -- | --: | --:
 70 kB |   |   |    |
   |100 |   |   |  
