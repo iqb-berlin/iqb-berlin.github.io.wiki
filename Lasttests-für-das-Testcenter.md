@@ -1,13 +1,31 @@
-# Ziel
+# Vorüberlegungen
 
-Bei der technischen Vorbereitung einer Lernstandserhebung muss abgeschätzt werden, wieviele Schülerinnen und Schüler mit einer bestimmten Software-/Hardwarekonstellation in welchem Zeitraum den fraglichen Test absolvieren können. Diese Abschätzung führt dann in Folge zu Entscheidungen auf institutioneller (welche Abteilungen/Firmen müssen eingebunden werden?), finanzieller (Server kosten Geld!) und administrativen Ebene (wo groß kann/muss das Zeitfenster sein?). Es müssen Verträge geschlossen werden, Schulen frühzeitig informaiert  und besteht eine der Schlüsselfragen darin eingesetzt werden soll, muss 
+## Ziel
 
-Ein Lasttest muss valide die Belastbarkeit einer Testcenter-Installation ermitteln, um 
+Bei der technischen Vorbereitung einer Lernstandserhebung muss abgeschätzt werden, wieviele Schülerinnen und Schüler mit einer bestimmten Software-/Hardwarekonstellation in welchem Zeitraum den fraglichen Test absolvieren können. Diese Abschätzung führt dann in Folge zu Entscheidungen auf institutioneller (welche Abteilungen/Firmen müssen eingebunden werden?), finanzieller (Server kosten Geld!) und administrativen Ebene (wie groß kann/muss das Zeitfenster sein?). Es müssen Verträge geschlossen werden, Schulen frühzeitig informiert und Serversysteme installiert und konfiguriert werden.
 
-* Diejenigen, die unser System einsetzen wollen, benötigen bei der Entscheidung für die (server-)systemseitige Konfiguration bzw. Ausstattung eine Abschätzung, wieviele Testpersonen bewältigt werden können. Ohne Lasttest wäre das reine Spekulation.
-* Die Belastbarkeit ist eine der Schlüsseleigenschaften bei der technischen Vorbereitung von Vergleichstests. Die Länder fragen kaum nach speziellen Features, sondern nur, ob eine bestimmte Anzahl von Testpersonen mit einer solchen Testcenter-Installation abgedeckt werden kann. Leider wird dann meist die Gesamtpopulation genommen, also z. B. in Schleswig Holstein 20.000, in NRW 300.000 Schülerinnen und Schüler eines Jahrganges.
-    Es bietet sich die Möglichkeit, das Lastverhalten weiter zu verbessern. Vermutete Verbesserungen reichen nicht, sondern man muss belastbare Indikatoren haben.
-    Unbeabsichtigt könnte ein Release das Lastverhalten negativ beeinflussen. Das muss man feststellen können.
+Ein Lasttest muss also valide die Belastbarkeit einer Testcenter-Installation aus Sicht der Verantwortlichen einer Lernstandserhebung ermitteln. Da es keine Standard-Lernstandserhebung gibt, muss ein Lasttest stets konkret bezogen auf die Datenmenge eines bestimmten Leistungstests bzw. einer Befragung sein. Außerdem dienen Lasttests der Verbesserung der Programmierung, denn Performance und Stabilität sind Qualitätsmerkmale einer Software. Hier müssen dann verschiedene Szenarien vorgesehen werden.
+
+## Beschreibung des Ladeverhaltens
+
+Die kritische Phase bei einer Lernstandserhebung mit dem Testcenter ist das Laden der Testinhalte. Um Verzögerungen während des Testablaufens zu verhindern (dies würde die Vergleichbarkeit der Ergebnisse gefährden), müssen die Testinhalte (auch Bilder, Audio-/Videosequenzen) geladen werden, bevor der Testperson etwas präsentiert wird. Das Testcenter kann jedoch auch so konfiguriert werden, dass die ersten Seiten angezeigt werden können, nachdem der erste Block geladen wurde (lazy loading). Diese Ladestrategie muss jedoch mit Bedacht gewählt werden: Es muss genügend Zeit im ersten Block zugebracht werden, damit das Betreten des nächsten Blockes nicht verzögert wird.
+
+Alle Testinhalte sollen also zu Beginn vom Server geladen werden. Vorher muss noch eine Anmeldung am Testsystem erfolgreich sein, damit das richtige Testheft zugewiesen wird und die Antworten der richtigen Person zugeordnet werden. Nach dem Ladevorgang präsentiert der Browser nach und nach alle Aufgaben, wobei die Antworten bzw. der Status der Bearbeitung sofort an den Server geschickt werden. Mit Blick auf den Lasttest stellt jedoch die Phase der Bearbeitung und des Speicherns der Antworten einen relativ geringen Anteil an der Belastung des Servers dar. Im Vergleich zum anfänglichen Laden sind das sehr kleine Datenpakete. Für einen Lasttest wird also die anfängliche Ladephase simuliert: Aufruf der Startseite, Eingeben der Login-Daten, Laden der Testinhalte.
+
+Die Testinhalte bestehen aus mehreren Dateien. Technisch ist jedoch sichergestellt, dass pro Testperson nur eine Datei abgerufen wird - Inhalte werden also nacheinander und nicht parallel abgerufen. Dieses sequentielle Laden verhindert, dass wenige Testpersonen viele parallele Ladevorgänge auslösen und früh alles geladen haben, andere Testpersonen jedoch durch die Begrenzung der Netzverbindungen keine Ladevorgänge auslösen können und sehr lange auf die Testinhalte warten.
+
+## Indikatoren
+
+Die Serverkapazität soll über folgende Kennwerte ermittelt werden:
+
+* Zeit bis Abschluss des Ladevorganges: Obwohl es für einen frühen Start der Bearbeitung die Option des Ladens im Hintergrund gibt (lazy loading), ist für den Lasttest zu ermitteln, wie lange es dauert, bis alle Testinhalte geladen sind.
+* Anzahl Fehler: Mit steigender Last erhöht sich der Anteil der gescheiterten Datei-Abrufe. Wenn der Server überlastet ist, lehnt er weitere Verbindungen ab. Die Programmierung des Testcenters versucht die Verbindungsaufnahme mehrfach (5 x, retry mit progressiver Verzögerung), und ein Fehler wird erst dann an die Testperson gemeldet, wenn alle Versuche fehlgeschlagen sind. Dann kann die Testperson ggf. nach einer Pause mit einem Neuladen der Webseite den Ladevorgang neu anstoßen. Als Fehler gilt hier, wenn die 5 Ladeversuche gescheitert sind und also die Testperson eine Fehlermeldung bekommt.
+
+Für eine Ermittlung dieser beiden Indikatoren müssen sehr viele Testpersonen simuliert werden. Alle Werte (Ladezeit und Fehleranzahl) werden dann über den Median zu einem Wert zusammengefasst. Dadurch wird die Wirkung extremer Messwerte (Ausreißer) abgeschwächt.
+
+## Warum reicht nicht ein Standard-Test für Webserver?
+
+Man könnte annehmen, dass es sich beim IQB-Testcenter um eine Webseite handelt und einen üblichen Lasttest beauftragen. Auch hier wird berichtet, wieviele Personen gleichzeitig
 
 Architektur
 Server: Angreifer
