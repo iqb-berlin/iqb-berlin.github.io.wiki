@@ -55,7 +55,69 @@ Es werden zwei Parameter der Testung variiert:
 
 Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. Hier ist die Fragestellung natürlich nicht, eine spezifische Lernstandserhebung vorzubereiten, sondern Versionen des Testcenters auf Veränderungen des Lastverhaltens zu prüfen. Die Serverausstattung wird bewusst nicht variiert.
 
-# Vergleich Versionen 14 und 15
+## Interpretation
+
+Da das Testcenter derzeit keine Skalierung (Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
+
+* Aufsetzen mehrerer getrennter Server, Aufteilen der Testpopulation mit Zuweisen des Servers
+* Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel
+* Festlegung, ob ein Neuladen der Seite bei Fehlermeldung zumutbar ist - entsprechende Instruierung der Testdurchführung bzw. Hotline
+
+# Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
 * Serverausstattung des Testcenters: 8 CPUs, 16 GB RAM (virtueller Cloud-Server bei Ionos)
-* Gesamtgröße des Content: klein (70 kB), mittel (20 MB), groß (38 MB)
+* Gesamtgröße des Content: klein (), mittel (), groß ()
+
+Größe Content | Users | Version | Ladezeit Median | Errors
+-- | --: | -- | --: | --:
+38 MB |   |   |    |
+  |100 |   |   |  
+  |  | 14.13 | 94 | 0
+  |  | 15-rc9 | 5 | 0
+  |500 |   |   |  
+  |  | 14.13 | 379 | 0
+  |  | 15-rc9 | 11 | 112
+  |1.000 |   |   |  
+  |  | 14.13 | 787 | 2
+  |  | 15-rc9 | 17 | 91
+  |2.000 |   |   |  
+  |  | 14.13 | 1.433 | 320
+  |  | 15-rc9 | 21 | 1.704
+  |5.000 |   |   |  
+  |  | 15-rc9 | 197 | 3.314
+20 MB |   |   |    |
+  |100 |   |   |  
+  |  | 14.13 | 20 | 0
+  |  | 15-rc9 | 4 | 0
+  |500 |   |   |  
+  |  | 14.13 | 91 | 0
+  |  | 15-rc9 | 10 | 0
+  |1.000 |   |   |  
+  |  | 14.13 | 163 | 0
+  |  | 15-rc9 | 12 | 0
+  |2.000 |   |   |  
+  |  | 14.13 | 378 | 3
+  |  | 15-rc9 | 18 | 0
+  |5.000 |   |   |  
+  |  | 14.13 | 567 | 2.274
+  |  | 15-rc9 | 53 | 352
+  |10.000 |   |   |  
+  |  | 15-rc9 | 136 | 1.337
+70 kB |   |   |    |
+  |100 |   |   |  
+  |  | 14.13 | 13 | 0
+  |  | 15-rc9 | 4 | 0
+  |500 |   |   |  
+  |  | 14.13 | 53 | 0
+  |  | 15-rc9 | 8 | 0
+  |1.000 |   |   |  
+  |  | 14.13 | 102 | 0
+  |  | 15-rc9 | 17 | 0
+  |2.000 |   |   |  
+  |  | 14.13 | 232 | 0
+  |  | 15-rc9 | 23 | 0
+  |5.000 |   |   |  
+  |  | 14.13 | 355 | 2.008
+  |  | 15-rc9 | 46 | 0
+  |10.000 |   |   |  
+  |  | 15-rc9 | 96 | 25
