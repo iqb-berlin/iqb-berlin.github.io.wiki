@@ -63,7 +63,7 @@ Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes
 * Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel; dies ist übrigens die billigste Variante der Kapazitätserhöhung - es muss nicht mehr Hardware beschafft und installiert werden
 * Festlegung, ob ein Neuladen der Seite bei Fehlermeldung zumutbar ist - entsprechende Instruierung der Testdurchführung bzw. Hotline
 
-Grundsätzlich müssen bei der Interpretation bzw. bei der Festlegung der gewünschten Personenzahlen wieder in den Blick genommen werden, dass der Server nur eine Komponente der Infrastruktur ist (neben 
+Grundsätzlich muss bei der Interpretation bzw. bei der Festlegung der gewünschten Personenzahlen wieder in den Blick genommen werden, dass der Server nur eine Komponente der Infrastruktur ist neben anderen: neben der Verbindungsqualität, der Infrastruktur in der Schule (WLAN-Access-Points) sowie der Endgeräte.
 
 # Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
