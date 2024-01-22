@@ -4,7 +4,7 @@
 
 Bei der technischen Vorbereitung einer Lernstandserhebung muss abgeschätzt werden, wieviele Schülerinnen und Schüler mit einer bestimmten Software-/Hardwarekonstellation ggf. verteilt über Tage oder Wochen den fraglichen Test absolvieren können. Diese Abschätzung führt dann in Folge zu Entscheidungen auf institutioneller (welche Abteilungen/Firmen müssen eingebunden werden?), finanzieller (Server kosten Geld!) und administrativen Ebene (wie groß kann/muss das Zeitfenster sein?). Es müssen Verträge geschlossen werden, Schulen frühzeitig informiert und Serversysteme installiert und konfiguriert werden.
 
-Ein Lasttest muss also die Belastbarkeit einer Testcenter-Installation aus Sicht der Verantwortlichen einer Lernstandserhebung ermitteln. Da es keine Standard-Lernstandserhebung gibt, muss ein Lasttest stets konkret bezogen auf die Datenmenge eines bestimmten Leistungstests bzw. einer Befragung sein. Außerdem dienen Lasttests der Verbesserung der Programmierung, denn Performance und Stabilität sind Qualitätsmerkmale einer Software. Hier müssen dann verschiedene Szenarien vorgesehen werden.
+Unter einem Lasttest versteht man die Belastbarkeit auf der Serverseite. Klar muss hierbei sein, dass die Verbindungsqualität sowie die Infrastruktur in der Schule sowie die Leistungsfähigkeit der Endgeräte ausgeblendet werden. Ein Lasttest muss also hier die Belastbarkeit einer Testcenter-Installation aus Sicht der Verantwortlichen einer Lernstandserhebung ermitteln. Da es keine Standard-Lernstandserhebung gibt, muss ein Lasttest stets konkret bezogen auf die Datenmenge eines bestimmten Leistungstests bzw. einer Befragung sein. Außerdem dienen Lasttests der Verbesserung der Programmierung, denn Performance und Stabilität sind Qualitätsmerkmale einer Software. Hier müssen dann verschiedene Szenarien vorgesehen werden.
 
 ## Beschreibung des Ladeverhaltens
 
@@ -60,8 +60,10 @@ Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. H
 Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
 
 * Aufsetzen mehrerer getrennter Server, Aufteilen der Testpopulation mit Zuweisen des Servers
-* Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel
+* Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel; dies ist übrigens die billigste Variante der Kapazitätserhöhung - es muss nicht mehr Hardware beschafft und installiert werden
 * Festlegung, ob ein Neuladen der Seite bei Fehlermeldung zumutbar ist - entsprechende Instruierung der Testdurchführung bzw. Hotline
+
+Grundsätzlich müssen bei der Interpretation bzw. bei der Festlegung der gewünschten Personenzahlen wieder in den Blick genommen werden, dass der Server nur eine Komponente der Infrastruktur ist (neben 
 
 # Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
