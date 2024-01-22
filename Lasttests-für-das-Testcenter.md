@@ -57,7 +57,7 @@ Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. H
 
 ## Interpretation
 
-Da das Testcenter derzeit keine Skalierung (Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
+Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
 
 * Aufsetzen mehrerer getrennter Server, Aufteilen der Testpopulation mit Zuweisen des Servers
 * Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel
@@ -66,7 +66,6 @@ Da das Testcenter derzeit keine Skalierung (Kubernetes o. ä.) unterstützt, wä
 # Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
 * Serverausstattung des Testcenters: 8 CPUs, 16 GB RAM (virtueller Cloud-Server bei Ionos)
-* Gesamtgröße des Content: klein (), mittel (), groß ()
 
 Größe Content | Users | Version | Ladezeit Median sec | Errors
 -- | --: | -- | --: | --:
