@@ -1,3 +1,8 @@
+```yaml
+Status: Entwurf (MM)
+Stand: 22.1.2024     
+```
+
 # Vorüberlegungen
 
 ## Ziel
