@@ -1,8 +1,5 @@
-```yaml
-Dokumentstatus: Review (THuste)
-Stand: 12.10.2022
-todo: - In Bearbeitung
-      
-```
+Unter `Schemer` verstehen wir eine Komponente zum Editieren des Kodierschemas. Diese Komponente ist z. B. in der Webanwendung `Studio` eingebaut und wird auch in der Webanwendung `Kodierbox` Dienste leisten.
 
-:information_source: **Nachfolgende Beschreibungen beziehen sich auf die Version vX.XX!**
+Ein Schemer ist ein Verona-Modul, d. h. das Einbauen in eine Webanwendung kann dynamisch erfolgen: Möchte man eine andere Version nutzen, kann man diese in die Anwendung laden und einer Aufgabe zuweisen. Die Definition der [Schnittstelle finden Sie hier](https://verona-interfaces.github.io/schemer/).
+
+Die Programmierung am IQB steht am Anfang. Wir haben die Datenstruktur für ein [IQB-Kodierschema spezifiziert](https://pages.cms.hu-berlin.de/iqb/ci_cd/responses/) und haben [Abläufe und Begriffe beschrieben](https://github.com/iqb-berlin/responses/wiki). Sobald die Erprobungen fortgeschritten sind, folgt hier eine ausführliche Beschreibung.
