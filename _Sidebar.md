@@ -47,6 +47,7 @@
 
 [Arbeiten mit Xml‐Dateien](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml‐Dateien)<br>
 [Booklet-Xml](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Booklet‐Xml)<br>
+[Kapazität eines Servers prüfen (Lasttest)](Lasttests-f%C3%BCr-das-Testcenter)<br>
 [Login Anmeldeverfahren](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Anmeldeverfahren)<br>
 [Login Modi der Testdurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Login-Modi-der-Testdurchf%C3%BChrung)<br>
 [Testtaker‐Xml](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Testtaker‐Xml)<br>
