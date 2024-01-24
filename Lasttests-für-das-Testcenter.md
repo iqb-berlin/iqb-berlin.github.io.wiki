@@ -1,12 +1,12 @@
-# Vorüberlegungen
+## Vorüberlegungen
 
-## Ziel
+### Ziel
 
 Bei der technischen Vorbereitung einer Lernstandserhebung muss abgeschätzt werden, wieviele Schülerinnen und Schüler mit einer bestimmten Software-/Hardwarekonstellation ggf. verteilt über Tage oder Wochen den fraglichen Test absolvieren können. Diese Abschätzung führt dann in Folge zu Entscheidungen auf institutioneller (welche Abteilungen/Firmen müssen eingebunden werden?), finanzieller (Server kosten Geld!) und administrativen Ebene (wie groß kann/muss das Zeitfenster sein?). Es müssen Verträge geschlossen werden, Schulen frühzeitig informiert und Serversysteme installiert und konfiguriert werden.
 
 Unter einem Lasttest versteht man die Belastbarkeit auf der Serverseite. Klar muss hierbei sein, dass die Verbindungsqualität sowie die Infrastruktur in der Schule sowie die Leistungsfähigkeit der Endgeräte ausgeblendet werden. Ein Lasttest muss also hier die Belastbarkeit einer Testcenter-Installation aus Sicht der Verantwortlichen einer Lernstandserhebung ermitteln. Da es keine Standard-Lernstandserhebung gibt, muss ein Lasttest stets konkret bezogen auf die Datenmenge eines bestimmten Leistungstests bzw. einer Befragung sein. Außerdem dienen Lasttests der Verbesserung der Programmierung, denn Performance und Stabilität sind Qualitätsmerkmale einer Software. Hier müssen dann verschiedene Szenarien vorgesehen werden.
 
-## Beschreibung des Ladeverhaltens
+### Beschreibung des Ladeverhaltens
 
 Die kritische Phase bei einer Lernstandserhebung mit dem Testcenter ist das Laden der Testinhalte. Um Verzögerungen während des Testablaufens zu verhindern (dies würde die Vergleichbarkeit der Ergebnisse gefährden), müssen die Testinhalte (auch Bilder, Audio-/Videosequenzen) geladen werden, bevor der Testperson etwas präsentiert wird. Das Testcenter kann jedoch auch so konfiguriert werden, dass die ersten Seiten angezeigt werden können, nachdem der erste Block geladen wurde (lazy loading). Diese Ladestrategie muss jedoch mit Bedacht gewählt werden: Es muss genügend Zeit im ersten Block zugebracht werden, damit das Betreten des nächsten Blockes nicht verzögert wird.
 
@@ -14,7 +14,7 @@ Alle Testinhalte sollen also zu Beginn vom Server geladen werden. Vorher muss no
 
 Die Testinhalte bestehen aus mehreren Dateien. Technisch ist jedoch sichergestellt, dass pro Testperson nur eine Datei gleichzeitig abgerufen wird - Inhalte werden also nacheinander und nicht parallel abgerufen. Dieses serielle Laden verhindert, dass wenige Testpersonen viele parallele Ladevorgänge auslösen und früh alles geladen haben, andere Testpersonen jedoch durch die Begrenzung der Netzverbindungen keine Ladevorgänge auslösen können und sehr lange auf die Testinhalte warten.
 
-## Indikatoren
+### Indikatoren
 
 Die Serverkapazität wird zum Schluss über die Anzahl von Testpersonen ausgedrückt, die gleichzeitig einen Test starten und nach einer zumutbaren Wartezeit mit der Beantwortung beginnen können. Es gibt also zwei relevante und miteinander verbundene Indikatoren: **Anzahl Testpersonen und Ladezeit**. Je mehr Testpersonen einen Test starten, desto größer ist die Ladezeit. Das bedeutet praktisch, dass für mehrere Testpersonen-Szenarien (500, 1.000, 2.000 usw.) die Ladezeiten ermittelt werden und dann in der Gegenüberstellung bewertet wird, bei welcher Anzahl der Testpersonen die Ladezeit noch akzeptabel ist.
 
@@ -22,9 +22,9 @@ Ein Lasttest weist üblicherweise außerdem die **Fehlerrate** aus. Mit steigend
 
 Nach der Ermittlung der Werte für viele Testpersonen werden diese dann über den Median zu einem Wert zusammengefasst. Der Median eignet sich besser als der Mittelwert, weil die Wirkung extremer Messwerte (Ausreißer) abgeschwächt wird.
 
-# Methodik des Lasttests
+## Methodik des Lasttests
 
-## Warum reicht nicht ein Standard-Test für Webserver?
+### Warum reicht nicht ein Standard-Test für Webserver?
 
 Man könnte annehmen, dass es sich beim IQB-Testcenter um eine Webseite handelt und einen üblichen Lasttest beauftragen. Auch hier wird berichtet, wieviele Personen gleichzeitig Zugriff haben. Aus folgenden Gründen sind Standard-Tests jedoch problematisch:
 
@@ -32,7 +32,7 @@ Man könnte annehmen, dass es sich beim IQB-Testcenter um eine Webseite handelt 
 * Es wird pro Besucher zugelassen, dass mehrere Ladevorgänge angestoßen werden (eine Webseite hat üblicherweise mehrere Elemente wie z. B. Bilder). Wenn dies passiert, belastet ein Besucher den Server mehrfach. Das ist beim Testcenter nicht der Fall, so dass die Kapazität des Testcenters systematisch unterschätzt wird.
 * Es wird ein praktisch unendlich aktiver Besucher simuliert. Dadurch kann nicht ermittelt werden, wann ein Testheft geladen wurde und eine einmal gestartete Testperson behindert weiterhin die anderen - es gibt keine Entlastung nach der Ladephase zugunsten anderer Testpersonen. Dadurch wird die Kapazität des Testcenters systematisch unterschätzt und es fehlt die wichtige Information über die Ladezeit.
 
-## Eigenprogrammierung
+### Eigenprogrammierung
 
 Leider sind die verfügbaren Open Source-Systeme (z. B. Locust, Tsung) zum Bauen eines Lasttests stets auf den oben beschriebenen Standardfall ausgerichtet. Es sind viele Zufallsfaktoren eingebaut, so dass sich ein streng serielles Laden kaum realisieren lässt. Das IQB verwendet daher eine eigene Programmierung für Lasttests, die die Aufrufe in der Startphase korrekt nachstellt:
 
@@ -46,7 +46,7 @@ Der Server, der die Last erzeugt, muss hierfür sehr viele Prozesse gleichzeitig
 
 Im Moment ist die Programmierung auf die Anforderungen des IQB ausgerichtet. Nach der Diskussion mit Fachleuten auf dem Gebiet des Lasttests und weiterer Erprobung würden wir die Software so ausbauen, dass sie einfach durch Dritte installiert und genutzt werden kann (MIT-Lizenz). Auf der Liste der gewünschten Features stehen noch Einbeziehung von Daten aus dem Monitoring des angegriffenen Systems (Docker stats bzw. Informationen über CPU-Auslastung, RAM usw.), Automatisierung des Uploads des Testcenter-Content und einfache Parametrisierung der Testläufe.
 
-## Szenarien
+### Szenarien
 
 Es werden zwei Parameter der Testung variiert:
 
@@ -55,7 +55,7 @@ Es werden zwei Parameter der Testung variiert:
 
 Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. Hier ist die Fragestellung natürlich nicht, eine spezifische Lernstandserhebung vorzubereiten, sondern Versionen des Testcenters auf Veränderungen des Lastverhaltens zu prüfen. Die Serverausstattung wird bewusst nicht variiert.
 
-## Interpretation
+### Interpretation
 
 Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
 
@@ -65,7 +65,7 @@ Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes
 
 Grundsätzlich muss bei der Interpretation bzw. bei der Festlegung der gewünschten Personenzahlen wieder in den Blick genommen werden, dass der Server nur eine Komponente der Infrastruktur ist neben anderen: neben der Verbindungsqualität, der Infrastruktur in der Schule (WLAN-Access-Points) sowie der Endgeräte.
 
-# Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
+## Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
 * Serverausstattung des Testcenters: 8 CPUs, 16 GB RAM (virtueller Cloud-Server bei Ionos)
 
