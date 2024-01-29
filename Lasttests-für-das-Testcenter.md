@@ -53,17 +53,22 @@ Es werden zwei Parameter der Testung variiert:
 * gleichzeitige Anzahl der Testpersonen: 100, 1.000, 2.000, 5.000, 10.000, 20.000; hierbei erfolgt real eine Streckung der Login-Anfragen: maximal 100 Anmeldungen pro Sekunde (sonst wird ein DoS-Angriffszenario simuliert)
 * Gesamtgröße des Content: klein (70 kB), mittel (20 MB), groß (38 MB)
 
-Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. Hier ist das Ziel natürlich nicht, eine spezifische Lernstandserhebung vorzubereiten, sondern Versionen des Testcenters auf Veränderungen des Lastverhaltens zu prüfen. Die Serverausstattung wird bewusst nicht variiert.
+Das IQB betreibt zwei konstante Server, damit die Lasttests vergleichbar sind. Hier ist das Ziel nicht, eine spezifische Lernstandserhebung vorzubereiten, sondern Versionen des Testcenters auf Veränderungen des Lastverhaltens zu prüfen. Die Serverausstattung wird bewusst nicht variiert.
 
-### Interpretation
+### Strategien bei unbefriedigenden Lasttest-Ergebnissen
 
-Da das Testcenter derzeit noch keine Skalierung (Lastverteilung über Kubernetes o. ä.) unterstützt, wären die Optionen bei unbefriedigenden Lasttest-Ergebnissen folgende:
+Um die Lücke zwischen der erforderlichen Kapazität und den ermittelten Werten zu verringern, bieten sich folgende Strategien an:
 
-* Aufsetzen mehrerer getrennter Server, Aufteilen der Testpopulation mit Zuweisen des Servers
-* Strecken des Testzeitraumes: ein Lasttest nimmt quasi einen gleichzeitigen Beginn aller Testpersonen an - da bringt schon die Verteilung über den Tag (4 Unterrichtsstunden) sehr viel; dies ist übrigens die billigste Variante der Kapazitätserhöhung - es muss nicht mehr Hardware beschafft und installiert werden
-* Festlegung, ob ein Neuladen der Seite bei Fehlermeldung zumutbar ist - entsprechende Instruierung der Testdurchführung bzw. Hotline
+* Verringerung der Testheft-Größe:
+  * Sind alle Bilder, Audio- und Videosequenzen unverzichtbar?
+  * Könnte man die Auflösung von Bildern, Audio- und Videosequenzen verringern bei vertretbarem Qualitätsverlust?
+  * Könnte man ein Testheft aufteilen in mehrere Testhefte?
+* Streckung des Testzeitraumes: Bereits eine Teilung der Testpopulation und dann Versatz um eine (Unterrichts-)Stunde würde die tägliche Kapazität verdoppeln; entsprechend wäre der Gewinn bei der Ausdehnung der Testung auf eine Woche
 
-Grundsätzlich muss bei der Interpretation bzw. bei der Festlegung der gewünschten Personenzahlen wieder in den Blick genommen werden, dass der Server nur eine Komponente der Infrastruktur ist neben anderen: neben der Verbindungsqualität, der Infrastruktur in der Schule (WLAN-Access-Points) sowie der Endgeräte.
+Bevor man nun die teure Serverkapazität erhöht sollte man sicherstellen, dass die anderen Infrastruktur-Komponenten noch Reserven haben. Wenn die Anbindung der Schulen an das Internet, die Verteilung in der Schule (WLAN-Access-Points) sowie die Endgeräte keinen Engpass bilden, sollten mehr Server bereitgestellt werden:
+
+* Aufsetzen mehrerer getrennter Server jeweils mit einer Testcenter-Installation; Aufteilen der Testpopulation mit fixer Zuweisung des Servers; späteres manuelles Zusammenführen der Antwortdaten,
+* (derzeit noch nicht verfügbar) Installation des Testcenters auf einem System mit Lastverteilung (z. B. Kubernetes), wodurch die Administration erleichtert wird; Achtung: Auch in diesem Fall muss eine höhere Serverausstattung bereitgestellt werden.
 
 ## Vergleich Testcenter Versionen 14 und 15 (Dezember 2023)
 
