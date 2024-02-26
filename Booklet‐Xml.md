@@ -97,6 +97,34 @@ Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, At
   <Description>Sekundarstufe I Englisch Ansichtsaufgaben</Description>
 </Metadata>
 ```
+---
+
+`BOOKLETCONFIG`
+
+<table>
+
+<tr>
+    <td>Config:</td>
+    <td>key</td>
+    <td>Attribut</td>
+    <td>Vordefinierter Wert. Ermöglicht eine Booklet Konfiguration. Die möglichen zu verwendenden Werte sind im nächsten Abschnitt zu finden.</td>
+</tr>
+<tr>
+    <td>Config:</td>
+    <td>>xxx<</td>
+    <td>Datum</td>
+    <td>Vordefinierter Wert. Die möglichen zu verwendenden Werte sind im nächsten Abschnitt zu finden.</td>
+</tr>
+
+</table>
+
+```xml
+<BookletConfig>
+  <Config key="vordefinierter Attributwert">vordefiniertes Datum</Config>
+</BookletConfig>
+```
+
+:information_source: Welche vordefinierten Attributwerte und Daten dem Attribut `key` zugeordnet werden können, ist dem nächsten Abschnitt zu entnehmen.
 
 ---
 
@@ -134,7 +162,9 @@ Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, At
 ```xml
 <Unit id="Unit_Start" label="Beispielhafte Startseite" labelshort="1" alias=""/>
 ```
-`Testlet`
+---
+
+`TESTLET`
 
 <table>
 
@@ -212,36 +242,6 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
     <DenyNavigationOnIncomplete presentation="ON" response="ON"/>
 </Restrictions>
 ```
-
----
-
-`BOOKLETCONFIG`
-
-<table>
-
-<tr>
-    <td>Config:</td>
-    <td>key</td>
-    <td>Attribut</td>
-    <td>Vordefinierter Wert. Ermöglicht eine Booklet Konfiguration. Die möglichen zu verwendenden Werte sind im nächsten Abschnitt zu finden.</td>
-</tr>
-<tr>
-    <td>Config:</td>
-    <td>>xxx<</td>
-    <td>Datum</td>
-    <td>Vordefinierter Wert. Die möglichen zu verwendenden Werte sind im nächsten Abschnitt zu finden.</td>
-</tr>
-
-</table>
-
-```xml
-<BookletConfig>
-  <Config key="vordefinierter Attributwert">vordefiniertes Datum</Config>
-</BookletConfig>
-```
-
-:information_source: Welche vordefinierten Attributwerte und Daten dem Attribut `key` zugeordnet werden können, ist dem nächsten Abschnitt zu entnehmen.
-
 ---
 
 ### Booklet Konfiguration
