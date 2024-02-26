@@ -192,14 +192,14 @@ Zeitbegrenzungen (Restrictions/TimeMax) in geschachtelten Testlets werden ignori
     <td>DenyNavigationOnIncomplete:</td>
     <td>presentation</td>
     <td>Attribut</td>
-    <td>ON/OFF</td>
+    <td>ON/OFF/ALWAYS</td>
 </tr>
 <tr>
     <td>Restrictions:</td>
     <td>DenyNavigationOnIncomplete:</td>
     <td>response</td>
     <td>Attribut</td>
-    <td>ON/OFF</td>
+    <td>ON/OFF/ALWAYS</td>
 </tr>
 
 </table>
