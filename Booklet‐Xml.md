@@ -134,13 +134,13 @@ Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, At
 
 <tr>
     <td>Unit:</td>
-    <td>ID</td>
+    <td>id</td>
     <td>Attribut</td>
     <td>Frei wählbarer Wert. Wert muss in gleicher Schreibweise auch in der entsprechenden Unit unter ID aufgeführt sein!</td>
 </tr>
 <tr>
     <td>Unit:</td>
-    <td>Label</td>
+    <td>label</td>
     <td>Attribut</td>
     <td>Frei wählbarer Wert zur Bezeichnung der Unit.</td>
 </tr>
@@ -170,13 +170,13 @@ Nachfolgend werden die oben gezeigten Elemente und deren mögliche Attribute, At
 
 <tr>
     <td>Testlet:</td>
-    <td>ID</td>
+    <td>id</td>
     <td>Attribut</td>
     <td>Frei wählbarer Wert.</td>
 </tr>
 <tr>
     <td>Testlet:</td>
-    <td>Label</td>
+    <td>label</td>
     <td>Attribut</td>
     <td>Frei wählbarer Wert zur Bezeichnung des Testlets.</td>
 </tr>
