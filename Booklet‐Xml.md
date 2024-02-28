@@ -306,3 +306,10 @@ Nachfolgend ist bsph. eine Bookletkonfiguration zu sehen. In der Booklet Konfigu
 [**Hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/booklet-config.html) finden Sie eine Übersicht über die verwendbaren Parameter (Attribute) und deren Bedeutung.
 
 :information_source: Achten Sie bei der Verwendung dieser Parameter auf die richtige Schreibweise (Groß-/Kleinschreibung)!
+
+```yaml
+Dokumentstatus: Aktualisierungen (THuste)
+Stand: 28.02.2024
+todo: - Parameter für das adaptive Testen auflisten
+
+```

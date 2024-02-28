@@ -89,7 +89,7 @@
 
 #### Ist es möglich jeden PC vor einer Testdurchführung auf Eignung bzgl. der Performance zu prüfen?
 
-> Das Testcenter bietet einen sogenannten **System-Check** an. Dieser kann auf jedem, während einer Testung zum Einsatz kommenden PC, ausgeführt werden. Er liefert die entsprechenden Eckdaten die eine Aussage über eine ausreichende Performance zulassen. Mehr dazu finden Sie auch im gleichnamigen [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-System-Check).
+> Das Testcenter bietet einen sogenannten **System-Check** an. Dieser kann auf jedem, während einer Testung zum Einsatz kommenden PC, ausgeführt werden. Er liefert die entsprechenden Eckdaten die eine Aussage über eine ausreichende Performance zulassen. Mehr dazu finden Sie auch im gleichnamigen [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-System-Check).
 
 </td></tr>
 <tr>
@@ -129,7 +129,7 @@
 
 #### Warum wird mein GeoGebra-Element bei Testwiedergabe nicht angezeigt?
 
-> Eventuell wurde das für GeoGebra benötigte Paket noch nicht in den Arbeitsbereich der durchzuführenden Studie geladen. Lesen Sie dazu mehr am Ende dieses [Kapitels](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testdateien-bearbeiten-und-laden)
+> Eventuell wurde das für GeoGebra benötigte Paket noch nicht in den Arbeitsbereich der durchzuführenden Studie geladen. Lesen Sie dazu mehr am Ende dieses [Kapitels](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Testdateien-bearbeiten-und-laden)
 
 </td></tr>
 <tr>
@@ -140,7 +140,7 @@
 > **Testdateien können aus verschiedenen Gründen abgelehnt werden:**
 >
 > Es erscheint ein rotes Ausrufezeichen und der Vermerk eines nicht gefundenen Bestandteils.
-> * Beachten Sie: Alle Dateien stehen zueinander in Abhängigkeiten. Wenn Sie eine Datei laden in welcher auf eine andere Datei verwiesen wird, diese aber noch nicht im Testcenter ist, wird eine entsprechende Fehlermeldung erzeugt. Beachten Sie dazu auch das folgende [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Testdateien-berabeiten-und-laden).<br>
+> * Beachten Sie: Alle Dateien stehen zueinander in Abhängigkeiten. Wenn Sie eine Datei laden in welcher auf eine andere Datei verwiesen wird, diese aber noch nicht im Testcenter ist, wird eine entsprechende Fehlermeldung erzeugt. Beachten Sie dazu auch das folgende [Kapitel](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Testdateien-bearbeiten-und-laden).<br>
 >
 > Es erscheint ein rotes Ausrufezeichen mit dem Vermerk: Error [xxx].
 > * Es wurde ein Syntaxfehler (Validierung) in Ihrer Datei gefunden. Es ist nicht möglich wahllos Daten und Attribute in Ihrer Testdatei zu verwenden! Jede Testdatei muss sich nach bestimmten Vorgaben richten. Diese Vorgaben werden in der sogenannten **Schema-Definitionen** festgelegt. Mehr zu diesem Thema finden Sie auch [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Arbeiten-mit-Xml%E2%80%90Dateien).
@@ -214,7 +214,7 @@
 
 #### Kann ich den Test überwachen oder steuern?
 
-> Ja. Das **Testcenter** stellt die sogenannte **Testleitungskonsole** zur Verfügung. Diese wird mittels Festlegung eines entsprechenden **Testmodi** in der **Testtakers.xml** getartet. Mehr dazu erfahren Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-Testleitungskonsole).
+> Ja. Das **Testcenter** stellt die sogenannte **Testleitungskonsole** zur Verfügung. Diese wird mittels Festlegung eines entsprechenden **Testmodi** in der **Testtakers.xml** getartet. Mehr dazu erfahren Sie [hier](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Testleitungskonsole).
 
 </td></tr>
 <tr>

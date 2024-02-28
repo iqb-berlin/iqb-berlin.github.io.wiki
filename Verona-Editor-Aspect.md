@@ -46,6 +46,14 @@
 
 ---
 
+```yaml
+
+Dokumentstatus: Aktualisierungen (THuste)
+Stand: 28.02.2024
+todo: - neue Funktionen im Editor aufzeigen, auch Abschnittstrigger und Zustandsvariablen bzgl. Markierunge etc.
+
+```
+
 ## Überblick
 
 An dieser Stelle soll ein allgemeiner Überblick bzgl. Aufbau, Bedienung und Funktion des Aspect Editors stattfinden. 
