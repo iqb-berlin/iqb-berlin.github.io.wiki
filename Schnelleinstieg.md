@@ -1,7 +1,8 @@
 <table align="left">
     <tr>
         <td>
-            :information_source: Da es an dieser Stelle nur ein schneller Einblick in die generelle Handhabung der IQB-Anwendungen zum digitalisierten Testen erfolgen soll, spiegeln nachfolgend geführte Bilder und Texte eventuell nicht die aktuellsten Versionsständen der Anwendungen wider. Menuführung, Texte und Schaltflächen können in neueren Versionen anders aussehen. Es sollte dennoch möglich sein die Beschreibungen praktisch umzusetzen.
+            :information_source: 
+            **Da es an dieser Stelle nur ein schneller Einblick in die generelle Handhabung der IQB-Anwendungen zum digitalisierten Testen erfolgen soll, spiegeln nachfolgend geführte Bilder und Texte eventuell nicht die aktuellsten Versionsständen der Anwendungen wider. Menuführung, Texte und Schaltflächen können in neueren Versionen anders aussehen. Es sollte dennoch möglich sein die Beschreibungen praktisch umzusetzen.**
         </td>
     </tr>
 </table>
