@@ -67,7 +67,7 @@ Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher
 <table align="left">
     <tr>
         <td>
-           :information_source: <b>Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieses Wikis.</b>
+           :information_source: <b> Detailliertere Informationen zu den Anwendungen finden Sie in den gleichnamigen Kapiteln dieses Wikis. </b>
         </td>
     </tr>
 </table>
