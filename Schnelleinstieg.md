@@ -16,7 +16,7 @@ Das **Studio** übernimmt den eigentlichen Aufgabenentwurf. Hierfür ist ein **E
 
 ### Testcenter
 
-Das **Testcenter** wird für die Studiendurchführung und Auswertung verwendet. Zur Durchführung einer Studie werden die zuvor vom **Studio** ausgegebenen **Testdateien** in das **Testcenter** geladen. Auch hier ist eine entsprechende Organsiation der **Testdateien** in Arbeitsbereiche und Gruppen möglich. Die Auswertung erfolgt abschließend mit der Ausgabe der gespeicherten Antworten in einem bestimmten Dateiformat (CSV) aus dem **Testcenter**.
+Das **Testcenter** wird für die Studiendurchführung und Auswertung verwendet. Zur Durchführung einer Studie werden die zuvor vom **Studio** ausgegebenen **Testdateien** in das **Testcenter** geladen. Auch hier ist eine entsprechende Organisation der **Testdateien** in Arbeitsbereiche und Gruppen möglich. Die Auswertung erfolgt abschließend mit der Ausgabe der gespeicherten Antworten in einem bestimmten Dateiformat (CSV) aus dem **Testcenter**.
 
 Lernen Sie doch die beiden Anwendung **Studio** und **Testcenter** einmal näher kennen. Auch zu den **Testdateien** und zur **Auswertung** können Sie an dieser Stelle mehr erfahren. Klicke Sie dazu einfach auf die gewünschte Kachel.
 

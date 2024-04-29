@@ -33,7 +33,7 @@ Eingabe der Adresse des Studios in einen Browser.
 
 Melden Sie sich anschließend mit Ihren Zugangsdaten am Studio an.
 
-:information_source: Die Zugangsdaten erhalten Sie von Ihren Adminstrator\*innen.
+:information_source: Die Zugangsdaten erhalten Sie von Ihren Administrator\*innen.
 
 </td></tr>
 <tr>
@@ -86,7 +86,7 @@ In diesem Beispiel befinden sich bereits einige Aufgaben im geöffneten Arbeitsb
 <tr>
 <td>
 
-Bevor Sie mit dem Aufgabentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufgabenansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können. In diesem Beispiel soll einmal der Aspect-Editor in der aktuellsten Version zum Einsatz kommen.
+Bevor Sie mit dem Aufgabenentwurf starten, müssen Sie festlegen mit welchem Editor Sie die Aufgabe entwerfen möchten. Jeder vom IQB angebotene Editor verfügt über spezifische Eigenschaften und Funktionen. Wählen Sie den Aspect-Editor, wenn Sie Ihre Aufgabe mittels vorgefertigter Elemente entwerfen wollen und wenn sich die Aufgabenansicht dynamisch an andere Bildschirmgrößen anpassen soll. Wählen Sie den Editor für Text, wenn Sie Ihre Aufgabe mittels einer Scriptsprache entwerfen möchten und auf eine dynamische Ansicht verzichten können. In diesem Beispiel soll einmal der Aspect-Editor in der aktuellsten Version zum Einsatz kommen.
 
 Ist der Editor ausgewählt, muss auch ein zum Editor passender Player gewählt werden. Der Player gibt die Aufgabe mit Ihren Aufgabenelementen dann sowohl in der Vorschau als auch später bei der Testdurchführung im **Testcenter** wieder. In diesem Fall muss also ein Aspect-Player gewählt werden. An dieser Stelle wird die aktuellste Version gewählt.
 
@@ -134,7 +134,7 @@ Sie können die Aufgabe vor der finalen Ausgaben durch das **Studio** in einer V
 
 ![PictureLoad: TS_Vorschau](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Vorschau_01.gif)
 
-Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Aufgaben im Verbund betrachten, ist dies ebensfall möglich. Klicken Sie dazu auf "Aufgabenfolgen": 
+Befinden sich mehrere Aufgaben in Ihrem Arbeitsbereich und möchten Sie diese Aufgaben im Verbund betrachten, ist dies ebenfalls möglich. Klicken Sie dazu auf "Aufgabenfolgen": 
 
 ![PictureLoad: TS_Aufgabenfolgen](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/TS_Aufgabenfolgen_01.png)
 
@@ -150,9 +150,9 @@ Im nachfolgenden Formular können Sie anschließend die Aufgaben wählen, die im
 <tr>
 <td>
 
-In den Eigenschaften der Aufgabe: **MEA01** wurde in diesem Fall ein **Schemer-Modul** ausgewählt. Dieses Modul wird zum Anlegen einer Kodierwanweisung verwendet. Legen Sie nun einmal eine Kodierwanweisung für die Aufgabe: **MEA01** an. 
+In den Eigenschaften der Aufgabe: **MEA01** wurde in diesem Fall ein **Schemer-Modul** ausgewählt. Dieses Modul wird zum Anlegen einer Kodierwanweisung verwendet. Legen Sie nun einmal eine Kodieranweisung für die Aufgabe: **MEA01** an. 
 
-Jedes im Editor angelegte Aufgabenelement erhält eine eindeutige ID. Diese ID wird an das **Schemer-Modul** gemeldet. Der **Schemer** legt automatisch eine Variable an, die die entsprechende Elementen-ID erhält. Für diese Variable kann dann eine Kodierwanweisung angelegt werden. 
+Jedes im Editor angelegte Aufgabenelement erhält eine eindeutige ID. Diese ID wird an das **Schemer-Modul** gemeldet. Der **Schemer** legt automatisch eine Variable an, die die entsprechende Elementen-ID erhält. Für diese Variable kann dann eine Kodieranweisung angelegt werden. 
 
 Sie haben der Aufgabe in vorherigen Schritten ein Optionsfeld hinzugefügt. Diese Optionsfeld hat automatisch die ID: **radio_3** im Editor zugewiesen bekommen. Im **Schemer** ist nun eine Variable mit diesem Namen zu finden. Legen Sie nun eine einfache Kodieranweisung für diese Variable an. Hier könnten Sie nun bspw. festlegen, dass das Optionsfeld mit dem Wert 1 die richtige Antwort auf eine Frage darstellt.
 
@@ -198,7 +198,7 @@ Nach dem erfolgreichen Export finden Sie nun die folgenden Dateien am Speicheror
 
 * die beiden Steuerdateien: **Testtaker1.xml**, **Booklet1.xml**
 * die beiden Dateien zur Aufgabe "MEA01": **MEA01.xml**, **MEA01.voud**
-* die Playerressource: **iqb-player-aspect@1.26-Html**
+* die Player-Ressource: **iqb-player-aspect@1.26-Html**
 * die Kodieranweisung: **MEA01.vocs**
 
 :information_source: Hiermit ist der Aufgabenentwurf mit dem **Studio** abgeschlossen! Im nächsten Kapitel erfahren Sie mehr zu den Testdateien und deren Inhalten.

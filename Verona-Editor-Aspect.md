@@ -70,7 +70,7 @@ Der Editor ist wie folgt aufgebaut:
 **Links:** Aufgabenelemente
 * Aufgabenelemente gruppiert nach Funktion
 
-**Rechts:** Eigenschaftenbereich der Elemente
+**Rechts:** Eigenschaftsbereich der Elemente
 * Aufführung der Eigenschaften eines Elements, aufgeteilt in Gruppen (spez. Parameter des Elements, Positionierung und Dimensionierung, Gestaltung) 
 * Grundlegende Funktionen wie Duplizieren und Löschen eines Elements
 
@@ -112,7 +112,7 @@ Nach der Auswahl eines Elements, linke Maustaste, wird es im Abschnitt angelegt.
 
 :information_source: Zu beachten ist: Das **Studio** und auch der Editor haben noch einmal optische Veränderungen erfahren. Die nachfolgenden Bilder können bzgl. Optik vom aktuellen Stand des Editors und des Studios abweichen. Funktional hat sich aber nichts geändert.
 
-Im Eigenschaftenbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftenfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftenbereich sind diesen 3 Reitern entsprechend zugeordnet.
+Im Eigenschaftsbereich sind die Eigenschaften eines Elements zu finden. Das Eigenschaftsfenster unterteilt sich in 3 Gruppen oder Reiter (hier gekennzeichnet mit A,B,C). Die nachfolgend beschriebenen Parameter im Eigenschaftsbereich sind diesen 3 Reitern entsprechend zugeordnet.
 
 ![PictureLoad: AE Eigenschaften](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/AE_Eigenschaften_Tabs_02.gif)
 
@@ -144,16 +144,16 @@ Wird dieser Parameter aktiviert, kann bei der späteren Testdurchführung im **T
 **A:** `Schreibschutz:` <br>
 Dieser Parameter ist eigentlich selbsterklärend. Er weist allerdings einige Besonderheiten auf, die an dieser Stelle genannt werden sollten.
  
-Wird dieser Parameter aktiviert, werden Eingaben mittels Tastatur nicht angenommen. Auch wenn der Parameter: `Tastatur einblenden` aktiviert ist, wird die virtuelle Tastatur nicht eingeblendet. Einzige Eingabemöglichkeit stellt die Auswahl einer *Eingabehilfe* dar. Ist eine Eingabehilfe aktiviert, wird diese auch bei Schreibschutz eingeblendet und entsprechende Zeichen können in das Feld eingegeben werden. Hintergrund: Auf diese Weise ist es möglich nur bestimmte gewünschte Eingaben für ein Inputfeld zuzulassen. <br>
+Wird dieser Parameter aktiviert, werden Eingaben mittels Tastatur nicht angenommen. Auch wenn der Parameter: `Tastatur einblenden` aktiviert ist, wird die virtuelle Tastatur nicht eingeblendet. Einzige Eingabemöglichkeit stellt die Auswahl einer *Eingabehilfe* dar. Ist eine Eingabehilfe aktiviert, wird diese auch bei Schreibschutz eingeblendet und entsprechende Zeichen können in das Feld eingegeben werden. Hintergrund: Auf diese Weise ist es möglich nur bestimmte gewünschte Eingaben für ein Eingabefeld zuzulassen. <br>
 
 **A:** `Tastatur einblenden:` <br>
-Dieser Parameter wird hauptsächlich für die Nutzung an einem Tablet verwendet. Es kann gewünscht sein, dass Eingaben über die Tablet eigene Tastatur nicht erlaubt sind. Bspw. können die Automatismen bzgl. Groß-/ Kleinschreibung, die auf einer Tablet-Tastatur zum Einsatz kommen können, während einer Deutsch Rechtschreibtestung problematisch sein. Das IQB hat für diesen Zweck eine eigene Tastur programmiert, die an dieser Stelle einmal als IQB-Tastatur bezeichnet werden soll. Ist diese Tastatur aktiv, wird die Tastatur nur an Geräten angezeigt an denen keine "echte" Tastatur erkannt wird. An einem Tablet ohne angeschlossene Tastatur würde somit die Tablet eigene Tastatur unterdrückt und nur die IQB-Tastatur angezeigt werden. Ist an einem Tablet zusätzlich noch eine "echte" Tastatur angeschlossen, wird bei einem Klick in das entsprechende Eingabefeld zuerst die IQB-Tastatur angezeigt. Erfolgt ein Tastendruck auf der "echten" Tastatur, wird diese erkannt und die IQB-Tastatur wird wieder ausgeblendet.
+Dieser Parameter wird hauptsächlich für die Nutzung an einem Tablet verwendet. Es kann gewünscht sein, dass Eingaben über die Tablet eigene Tastatur nicht erlaubt sind. Bspw. können die Automatismen bzgl. Groß-/ Kleinschreibung, die auf einer Tablet-Tastatur zum Einsatz kommen können, während einer Deutsch Rechtschreibtestung problematisch sein. Das IQB hat für diesen Zweck eine eigene Tastatur programmiert, die an dieser Stelle einmal als IQB-Tastatur bezeichnet werden soll. Ist diese Tastatur aktiv, wird die Tastatur nur an Geräten angezeigt an denen keine "echte" Tastatur erkannt wird. An einem Tablet ohne angeschlossene Tastatur würde somit die Tablet eigene Tastatur unterdrückt und nur die IQB-Tastatur angezeigt werden. Ist an einem Tablet zusätzlich noch eine "echte" Tastatur angeschlossen, wird bei einem Klick in das entsprechende Eingabefeld zuerst die IQB-Tastatur angezeigt. Erfolgt ein Tastendruck auf der "echten" Tastatur, wird diese erkannt und die IQB-Tastatur wird wieder ausgeblendet.
 
 **A:** `Eingabehilfe:` <br>
 Es können verschiedene Eingabehilfen aus einer Liste gewählt werden. Wurde eine Eingabehilfe gewählt, wird diese auch bei Elementen mit Schreibschutz eingeblendet.
 
 **B:** `Feste Abmessungen: Mindestbreite:` <br>
-Legt die Mindestbreite eines Elements fest. Wird im dynamischen Abschnitt das Wiedergaberfenster oder der Bildschirm verkleinert, verkleinert sich dieses Element nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint eine horizontale Bildlaufleiste, über diese kann im Element navigiert werden.
+Legt die Mindestbreite eines Elements fest. Wird im dynamischen Abschnitt das Wiedergabefenster oder der Bildschirm verkleinert, verkleinert sich dieses Element nur bis zu diesem festgelegten Wert. Ist das Fenster kleiner als dieser Wert erscheint eine horizontale Bildlaufleiste, über diese kann im Element navigiert werden.
 
 **B:** `Mindesthöhe:` <br>
 Gleich wie Mindestbreite, nur bezogen auf die Höhe des Elements.
@@ -181,7 +181,7 @@ Es ist möglich den im Textelement enthaltenen Text in Spalten anzuordnen. Um de
 ### Element: Eingabefeld
 
 **A:** `Muster:` <br>
-Hier können reguläre Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingaberfeld erlaubt sind.
+Hier können reguläre Ausdrücke eingetragen werden. Mittels dieser kann dann bestimmt werden, welche Eingaben im Eingabefeld erlaubt sind.
 
 **A:** `Minimallänge:` <br>
 Werden weniger Zeichen eingegeben, als hier festgelegt ist, erscheint eine Warnung.
@@ -220,7 +220,7 @@ Zu beachten ist dabei: Eingefügte Bilder überdecken den Text der Vorbelegung, 
 **A:** `Verbundene Ablegeliste:` <br>
 Es ist möglich ein oder mehrere Listen miteinander zu verbinden. Sind Listen miteinander verbunden, können Inhalte via drag-and-drop von einer in die andere Liste bewegt werden. Zur Verbindung muss die ID der jeweiligen Liste eingetragen und anschließend das Pluszeichen betätigt werden.
 
-> Die ID muss in gleicher Schreibweise (auch Groß-/ Kleinschreibung beachten) angegeben werden wie sie im Eigenschaftenbereich der jeweiligen Liste zu finden ist! Es reicht nicht aus die ID hinter das Pluszeichen zu setzen. Das Pluszeichen muss auch betätigt werden damit die ID final übernommen wird.
+> Die ID muss in gleicher Schreibweise (auch Groß-/ Kleinschreibung beachten) angegeben werden wie sie im Eigenschaftsbereich der jeweiligen Liste zu finden ist! Es reicht nicht aus die ID hinter das Pluszeichen zu setzen. Das Pluszeichen muss auch betätigt werden damit die ID final übernommen wird.
 
 <a name="Element_Bild"></a>
 
@@ -303,4 +303,4 @@ Gehen Sie auf die GeoGebra Seite und wählen Sie dort **GeoGebra-Classic**. Entw
 Legen Sie nun ein **Geometrie-Element** im Studio in einer Aufgabe an. Dazu öffnen Sie im Elementenbaum die Gruppe **Sonstige** und wählen dort **Geometrie**.
 Im Anschluss öffnet sich ein entsprechendes Fenster zur Eingabe des **Base64-Codes**. Fügen Sie diesen nun aus der Zwischenablage ein. Klicken Sie abschließend auf **Bestätigen**.
 
-:information_source: Sollen Aufgaben mit **GeoGebra** in das **Testcenter** geladen werden, muss zu den üblichen **Testdateien** ein zusätzliches Paket mit dem Namen: **GeoGebra.itcr.zip** geladen werden! Diese Datei ist für IQB-interne Mitarbeiter\*innen hier: **i:\EDV\Testcenter** zu finden. Externe Ander*innen wenden sich bitte an die IQB-Supportadresse: iqb-tbadev-support@hu-berlin.de. Das benötigte Paket wird dann umgehend an Sie versandt.
+:information_source: Sollen Aufgaben mit **GeoGebra** in das **Testcenter** geladen werden, muss zu den üblichen **Testdateien** ein zusätzliches Paket mit dem Namen: **GeoGebra.itcr.zip** geladen werden! Diese Datei ist für IQB-interne Mitarbeiter\*innen hier: **i:\EDV\Testcenter** zu finden. Externe Anwender\*innen wenden sich bitte an die IQB-Supportadresse: iqb-tbadev-support@hu-berlin.de. Das benötigte Paket wird dann umgehend an Sie versandt.

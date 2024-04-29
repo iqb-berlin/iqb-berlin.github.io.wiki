@@ -14,7 +14,7 @@
 <tr>
 <td>
 
-:information_source: Im Schnelleinstig zum **Studio** wurde die Aufgabe **MEA01** angelegt. Nachfolgend wird die Aufgabe aber als nur **MEA** benannt, lassen Sie sich davon nicht verwirren.
+:information_source: Im Schnelleinstieg zum **Studio** wurde die Aufgabe **MEA01** angelegt. Nachfolgend wird die Aufgabe aber als nur **MEA** benannt, lassen Sie sich davon nicht verwirren.
 
 :information_source: An dieser Stelle wird nicht auf die VOCS-Datei eingegangen. Diese Datei enthält die Kodieranweisung und wird im Schnelleinstieg: Auswertung verwendet.
 
@@ -153,7 +153,7 @@ Nachfolgend ist die generierte **Testtaker-Xml** durch das **Studio** zu sehen. 
 
 > [**Hier**](https://github.com/iqb-berlin/iqb-berlin.github.io/blob/master/assets/Ref_Testtaker_Xml_01.md) können Sie den Code kopieren.
 
-:heavy_exclamation_mark: Gruppen-ID und Name der Testperson dürfen im Testcenter nur einmal vorkommen. Befindet sich in einem anderen Arbeitsbereich ein Duplikat, ist das Laden der Testtaker-Xml in das Testcenter nicht möglich und wird mit einer entsprechenden Fehlermeldung abgelehnt. Daher sollten auch keine "Klarbezeichner" gewählt werden, sondern immer eine Kombination aus Buchstaben und Zahlen. Dies verringert die Wahrscheinlichkeit von Duplikaten.
+:heavy_exclamation_mark: Gruppen-ID und Name der Testperson dürfen im Testcenter nur einmal vorkommen. Befindet sich in einem anderen Arbeitsbereich ein Duplikat, ist das Laden der Testtaker-Xml in das Testcenter nicht möglich und wird mit einer entsprechenden Fehlermeldung abgelehnt. Daher sollten auch keine "Klartexte" gewählt werden, sondern immer eine Kombination aus Buchstaben und Zahlen. Dies verringert die Wahrscheinlichkeit von Duplikaten.
 
 
 </td></tr>
@@ -166,7 +166,7 @@ Nachfolgend ist die generierte **Testtaker-Xml** durch das **Studio** zu sehen. 
 <tr>
 <td>
 
-Jeder Testmodus weist spezifische Eigenschaften auf. So werden bspw. Anworten einer Testung im Modus: `run-review` nicht gespeichert, im Modus: `run-hot-return` oder `run-hot-restart` aber schon. Eine Übersicht der verfügbaren Modi und deren Funktionen finden Sie [**hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/test-mode.html).
+Jeder Testmodus weist spezifische Eigenschaften auf. So werden bspw. Antworten einer Testung im Modus: `run-review` nicht gespeichert, im Modus: `run-hot-return` oder `run-hot-restart` aber schon. Eine Übersicht der verfügbaren Modi und deren Funktionen finden Sie [**hier**](https://pages.cms.hu-berlin.de/iqb/testcenter/pages/test-mode.html).
 
 Da mit den hier verwendeten Dateien später im **Testcenter** eine Testung gestartet werden soll und abschließend auch eine Auswertung der gegebenen Antworten erfolgen soll, sollten Sie für eine der Testpersonen den Modus: von `run-review` auf `run-hot-return` ändern und die Änderung anschließend speichern. Die Testung läuft dann wie eine "heiße" Testung ab. Zur Erinnerung: Im Review-Modus werden keine Antworten gespeichert und es könnte daher auch keine Auswertung erfolgen.
 

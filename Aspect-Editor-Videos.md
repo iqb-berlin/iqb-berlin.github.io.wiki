@@ -1,4 +1,4 @@
-Hier finden Sie Videos zu älteren Versionen des Editors (1.19 und 1.30) intergriert in die ältere Anwendung **Teststudio** und Videos zu einer neueren Version des Editors (1.32) integriert in die aktuelle Anwendung **Studio**. Hier befinden sich auch noch Videos zum **Studio** selbst, zum Kodierer etc..
+Hier finden Sie Videos zu älteren Versionen des Editors (1.19 und 1.30) integriert in die ältere Anwendung **Teststudio** und Videos zu einer neueren Version des Editors (1.32) integriert in die aktuelle Anwendung **Studio**. Hier befinden sich auch noch Videos zum **Studio** selbst, zum Kodierer etc..
 
 <table border=1>
 <tr>
