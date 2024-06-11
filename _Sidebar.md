@@ -20,10 +20,5 @@
 
 ---
 
-### [FAQs](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/FAQs)
-> Allgemein, Testcenter, Studio
-
----
-
 ### [Videos](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/Videos)
 > Auflistung aller zum Thema erstellten Videos
