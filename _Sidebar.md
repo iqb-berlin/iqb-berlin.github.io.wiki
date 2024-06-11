@@ -8,14 +8,6 @@
 
 ### [1 Einführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1-Einführung)
 
-[1.1 Überblick](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.1-Überblick)<br>
-[1.2 Stand der Entwicklung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2-Stand-der-Entwicklung)<br>
-[1.3 Glossar](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.3-Glossar)<br>
-[1.4 Studie durchführen Schritt für Schritt](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.4-Studie-durchführen-Schritt-für-Schritt)<br>
-[1.5 Copyright, Lizenz](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Copyright,-Lizenz)<br>
-[1.6 Herausforderung VERA](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.6-Herausforderung-VERA)<br>
-[1.7 Technische Details](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.7-Technische-Details)
-
 ---
 
 ### [2 Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter)
