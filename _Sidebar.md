@@ -8,29 +8,9 @@
 
 ### [1 Einführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1-Einführung)
 
-[1.1 Überblick](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.1-Überblick)<br>
-[1.2 Stand der Entwicklung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2-Stand-der-Entwicklung)<br>
-[1.3 Glossar](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.3-Glossar)<br>
-[1.4 Studie durchführen Schritt für Schritt](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.4-Studie-durchführen-Schritt-für-Schritt)<br>
-[1.5 Copyright, Lizenz](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.5-Copyright,-Lizenz)<br>
-[1.6 Herausforderung VERA](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.6-Herausforderung-VERA)<br>
-[1.7 Technische Details](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.7-Technische-Details)
-
 ---
 
 ### [2 Testcenter](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2-Testcenter)
-
-[2.1 Daten und Prozesse](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.1-Daten-und-Prozesse)<br>
-[2.2 Die Sicht der Testperson](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.2-Die-Sicht-der-Testperson)<br>
-[2.3 Verwaltung und Organisation](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.3-Verwaltung-und-Organisation)<br>
-[2.4 Studiendurchführung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.4-Studiendurchführung)<br>
-[2.5 Testdateien bearbeiten und laden](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.5-Testdateien-bearbeiten-und-laden)<br>
-[2.6 Ergebnisse herunterladen](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.6-Ergebnisse-herunterladen)<br>
-[2.7 Player zur Testwiedergabe](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.7-Player-zur-Testwiedergabe)<br>
-[2.8 System Check](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.8-System-Check)<br>
-[2.9 Testleitungskonsole](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.9-Testleitungskonsole)<br>
-[2.10 Typische Probleme - Troubleshooting](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.10-Typische-Probleme---Troubleshooting)<br>
-[2.11 Testen der Anwendung](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/2.11-Testen-der-Anwendung)
 
 ---
 
